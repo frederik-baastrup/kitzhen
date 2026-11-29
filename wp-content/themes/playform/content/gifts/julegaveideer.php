@@ -19,6 +19,6 @@ return [
 	'seo'         => '',
 	'faq'         => [
 		[ 'Hvad er en god julegave til en, der elsker at lave mad?', 'Gode bud er en skarp kniv, en kaffekværn, et stegetermometer eller en støbejernsgryde – ting, der bliver brugt ofte. Har modtageren meget i forvejen, er forbrugsvenlige og pæne ting til bordet et sikkert valg.' ],
-		[ 'Kan jeg nå at få gaven inden jul?', 'Det afhænger af butikken. Leveringstiden står ved hvert produkt, og de fleste butikker oplyser deres sidste bestillingsdato før jul på deres egen side. Bestil i god tid, hvis du er i tvivl.' ],
+		[ 'Kan jeg nå at få gaven inden jul?', 'Det afhænger af butikken. Leveringstiden står ved hvert produkt, og butikkernes sidste bestillingsdato før jul står på deres egne sider. Bestil i god tid, hvis du er i tvivl.' ],
 	],
 ];
