@@ -124,21 +124,50 @@ function playform_gift_products( array $s ): array {
 		if ( isset( $s['min'] ) || isset( $s['max'] ) ) {
 			$mq[] = [ 'key' => '_price', 'value' => [ (float) ( $s['min'] ?? 0 ), (float) ( $s['max'] ?? 1e7 ) ], 'type' => 'DECIMAL', 'compare' => 'BETWEEN' ];
 		}
-		$more = get_posts(
+		$brands = array_map( 'mb_strtolower', (array) ( $s['brands'] ?? [] ) );
+		if ( $brands && ( $s['only_brands'] ?? true ) ) {
+			$mq[] = [ 'key' => '_pf_brand', 'value' => (array) $s['brands'], 'compare' => 'IN' ];
+		}
+		$pool = get_posts(
 			[
 				'post_type'      => 'product',
 				'post_status'    => 'publish',
 				'fields'         => 'ids',
-				'posts_per_page' => $n * 4,
+				'posts_per_page' => 300,
 				'post__not_in'   => $ids ?: [ 0 ],
-				'tax_query'      => [ [ 'taxonomy' => 'product_cat', 'field' => 'slug', 'terms' => array_map( 'trim', explode( ',', $s['kategori'] ) ) ] ],
+				'tax_query'      => [ [ 'taxonomy' => 'product_cat', 'field' => 'slug', 'terms' => array_map( 'trim', explode( ',', $s['kategori'] ) ), 'include_children' => true ] ],
 				'meta_query'     => $mq,
 				'orderby'        => 'rand',
 			]
 		);
-		// Butikkernes egne tilbud først, ellers tilfældigt udvalg (skifter to gange i døgnet).
-		usort( $more, static fn( $a, $b ) => (float) get_post_meta( $b, '_pf_sale_percent', true ) <=> (float) get_post_meta( $a, '_pf_sale_percent', true ) );
-		$ids = array_merge( $ids, array_slice( $more, 0, $n - count( $ids ) ) );
+		// Ikke gaver: reservedele, filtre, rengøring, småting og opbevaring (+ afsnittets egen 'not').
+		$not = '~\b(reservedel\w*|erstatning\w*|refill|pakning\w*|afkalk\w*|rens\w*|filter|filtre|kaffefilter|ophæng|holder|stativ|krog\w*|pose[nr]?|poser|engangs\w*|pakke med|\d+\s?stk|tilbehørssæt|adapter|ledning|dæksel|låg til|pære)\b~iu';
+		$own = ! empty( $s['not'] ) ? '~' . $s['not'] . '~iu' : '';
+		$scored = [];
+		foreach ( $pool as $pid ) {
+			$name = get_the_title( $pid );
+			if ( preg_match( $not, $name ) || ( $own && preg_match( $own, $name ) ) ) {
+				continue;
+			}
+			$brand = mb_strtolower( (string) get_post_meta( $pid, '_pf_brand', true ) );
+			$bi    = $brands ? array_search( $brand, $brands, true ) : false;
+			$score = ( false !== $bi ? 100 - $bi : 0 )                                   // ønskede mærker først (i listens rækkefølge)
+				+ min( 20, 4 * (int) get_post_meta( $pid, '_pf_shop_count', true ) ) // sælges af flere butikker
+				+ ( get_post_meta( $pid, '_pf_shop_sale', true ) ? 8 : 0 );               // butikkens eget tilbud
+			$scored[ $pid ] = [ $score, $brand ];
+		}
+		uasort( $scored, static fn( $x, $y ) => $y[0] <=> $x[0] );
+		$per = [];
+		foreach ( $scored as $pid => [ , $brand ] ) {
+			if ( count( $ids ) >= $n ) {
+				break;
+			}
+			if ( ( $per[ $brand ] ?? 0 ) >= 2 ) { // højst 2 af samme mærke pr. afsnit
+				continue;
+			}
+			$per[ $brand ] = ( $per[ $brand ] ?? 0 ) + 1;
+			$ids[]         = $pid;
+		}
 	}
 	set_transient( $ckey, $ids, 12 * HOUR_IN_SECONDS );
 	return $ids;
