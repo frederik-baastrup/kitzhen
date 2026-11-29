@@ -165,6 +165,25 @@ add_filter(
 	},
 	20
 );
+/** Højtiderne: navn i heroen og overlinjen. */
+function playform_gift_occasions(): array {
+	return [
+		'jul'          => [ 'name' => 'Julegaver', 'eyebrow' => 'Julegaveidéer' ],
+		'morsdag'      => [ 'name' => 'Mors dag', 'eyebrow' => 'Gaveidéer til mors dag' ],
+		'farsdag'      => [ 'name' => 'Fars dag', 'eyebrow' => 'Gaveidéer til fars dag' ],
+		'valentin'     => [ 'name' => 'Valentinsdag', 'eyebrow' => 'Gaveidéer til valentinsdag' ],
+		'konfirmation' => [ 'name' => 'Konfirmation', 'eyebrow' => 'Konfirmationsgaver' ],
+		'foedselsdag'  => [ 'name' => 'Fødselsdag', 'eyebrow' => 'Fødselsdagsgaver' ],
+		'bryllup'      => [ 'name' => 'Bryllup', 'eyebrow' => 'Bryllupsgaver' ],
+	];
+}
+
+add_filter(
+	'template_include',
+	static fn( string $t ): string => playform_gift_current() ? get_template_directory() . '/template-parts/gift-page.php' : $t,
+	20
+);
+
 add_filter(
 	'body_class',
 	static fn( array $c ): array => playform_gift_current() ? array_merge( $c, [ 'page-gift' ] ) : $c
@@ -269,7 +288,7 @@ add_shortcode(
 			playform_faq_schema( $g['faq'] );
 		}
 		echo '<p class="gift__empty" hidden>Ingen gaveidéer i det budget i dette afsnit – vælg et andet budget.</p>';
-		echo '<script>(function(){var b=document.querySelectorAll(".gift__budget button");b.forEach(function(x){x.addEventListener("click",function(){var m=+x.dataset.max;b.forEach(function(y){y.setAttribute("aria-pressed",y===x)});document.querySelectorAll(".gift__section").forEach(function(sec){var v=0;sec.querySelectorAll(".gcard").forEach(function(c){var ok=!m||+c.dataset.price<=m;c.hidden=!ok;if(ok)v++});sec.hidden=!v});});});})();</script>';
+		echo '<script>(function(){var b=document.querySelectorAll(".gift__budget button,.gift-hero__budget button");b.forEach(function(x){x.addEventListener("click",function(){var m=+x.dataset.max;b.forEach(function(y){y.setAttribute("aria-pressed",+y.dataset.max===m)});if(x.closest(".gift-hero")){document.getElementById("gaver").scrollIntoView({behavior:"smooth"})}document.querySelectorAll(".gift__section").forEach(function(sec){var v=0;sec.querySelectorAll(".gcard").forEach(function(c){var ok=!m||+c.dataset.price<=m;c.hidden=!ok;if(ok)v++});sec.hidden=!v});});});})();</script>';
 		echo '<p class="gift__note">Vi har ikke selv afprøvet produkterne. Forslagene er valgt ud fra kategori, pris og lager hos de butikker, vi samarbejder med, og prisen kan ændre sig. Køber du via et link, får vi en lille provision – det koster ikke dig noget.</p>';
 		if ( $items && function_exists( 'playform_json_ld' ) ) {
 			playform_json_ld( [ '@type' => 'ItemList', 'name' => $g['title'], 'itemListElement' => $items ] );

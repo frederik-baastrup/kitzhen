@@ -1796,3 +1796,14 @@ body { background: #F9FAF9; }
 	.gift__grid { display: grid; grid-auto-flow: column; grid-auto-columns: 62%; grid-template-columns: none; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; padding-bottom: 6px; }
 	.gift__grid .gcard { scroll-snap-align: start; }
 }
+/* Gavesidernes hero: som kampagnesiderne, i juleudgave (mørk granskov + guld). */
+.gift-hero { --camp-eyebrow: #E9C46A; --camp-btn: #E9C46A; --camp-btn-ink: #14110B; background: #0F2219; }
+.gift-hero::before { background: radial-gradient(ellipse 70% 85% at 50% 50%, rgba(15,34,25,.55) 0%, rgba(9,20,14,.95) 100%); }
+.gift-hero .camp-hero__name { font-size: clamp(46px, 7.4vw, 104px); }
+.gift-hero__budget { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 26px; }
+.gift-hero__budget button { font: inherit; font-size: 15px; font-weight: 600; min-height: 44px; padding: 0 20px; border-radius: 999px; border: 1.5px solid rgba(255,255,255,.45); background: rgba(255,255,255,.06); color: #fff; cursor: pointer; transition: background-color .2s ease, border-color .2s ease; }
+.gift-hero__budget button:hover, .gift-hero__budget button[aria-pressed="true"] { border-color: #E9C46A; background: rgba(233,196,106,.16); }
+.gift-hero .camp-hero__btn { margin-top: 16px; }
+.gift-hero__trust { margin: 22px 0 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; font-size: 13.5px; color: rgba(255,255,255,.7); }
+.gift-hero__trust span::before { content: "✓"; margin-right: 6px; color: #E9C46A; }
+.page-gift .gift { padding-top: 28px; }
