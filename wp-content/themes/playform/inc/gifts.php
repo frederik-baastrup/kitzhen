@@ -97,7 +97,7 @@ add_action(
 
 /** Produkt-id'er til et afsnit: faste EAN'er først, derefter kategori + prisinterval. Caches 12 timer. */
 function playform_gift_products( array $s ): array {
-	$n    = max( 1, min( 16, (int) ( $s['antal'] ?? 8 ) ) );
+	$n    = max( 1, min( 24, (int) ( $s['antal'] ?? 20 ) ) );
 	$ckey = 'pf_gift_' . md5( wp_json_encode( $s ) );
 	$ids  = get_transient( $ckey );
 	if ( is_array( $ids ) ) {
