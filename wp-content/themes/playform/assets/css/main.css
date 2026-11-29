@@ -1762,3 +1762,23 @@ body { background: #F9FAF9; }
 	.offers--compact .offer .btn-out::after { width: 14px; height: 14px; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l6 6-6 6'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l6 6-6 6'/%3E%3C/svg%3E") center / contain no-repeat; }
 	.offers--compact .offer:active { background: var(--soft, #f4f4f4); }
 }
+
+/* Gaveidé-sider (inc/gifts.php) */
+.page-gift .page-wrap { max-width: 1180px; }
+.page-gift .page-wrap > h1, .gift__intro, .gift__meta, .gift__short, .gift__section > h2, .gift__section > p, .gift__seo, .gift__faq, .gift__note { max-width: 820px; }
+.gift__meta { font-size: 14px; opacity: .7; margin: -8px 0 20px; }
+.gift__ad { font-weight: 600; }
+.gift__short { border: 1px solid rgba(0,0,0,.1); border-radius: 16px; padding: 20px 24px; margin: 28px 0 40px; }
+.gift__short h2 { font-size: 20px; margin: 0 0 10px; }
+.gift__short ul { margin: 0; padding-left: 18px; }
+.gift__short li { margin: 6px 0; }
+.gift__section { margin: 48px 0; scroll-margin-top: 100px; }
+.gift__section .guide-products { margin-top: 20px; }
+.gift__more { margin: 56px 0; }
+.gift__cards { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+.gift__cards a { display: block; height: 100%; border: 1px solid rgba(0,0,0,.1); border-radius: 14px; padding: 16px 18px; text-decoration: none; color: inherit; }
+.gift__cards a:hover { border-color: var(--accent); }
+.gift__cards span { display: block; font-size: 14px; opacity: .7; margin-top: 4px; }
+.gift__faq details { border-bottom: 1px solid rgba(0,0,0,.1); padding: 12px 0; }
+.gift__faq summary { cursor: pointer; font-weight: 600; }
+.gift__note { font-size: 14px; opacity: .7; margin-top: 40px; }

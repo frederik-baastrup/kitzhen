@@ -1,0 +1,277 @@
+<?php
+/**
+ * Gaveidé-sider (jul, mors dag, fars dag, konfirmation …) – 29. nov. 2026.
+ *
+ * Én fil pr. side i content/gifts/<slug>.php. Siden ligger på roden (/julegaveideer/, /julegave-til-ham/)
+ * som en WordPress-side med shortcoden [playform_gaver]; alt indhold læses fra filen ved visning,
+ * så rettelser i filen slår igennem med det samme. Produkterne vælges automatisk fra feedsne
+ * (kategori + prisinterval + på lager + billede, evt. faste EAN'er) og caches 12 timer.
+ *
+ * Filens felter:
+ *   'title'       H1, fx 'Julegaver til kaffeelskeren'
+ *   'seo_title'   sidetitel; {year} = årstal, {n} = antal gaveidéer
+ *   'description' metabeskrivelse
+ *   'occasion'    'jul' | 'morsdag' | 'farsdag' | 'konfirmation' | 'valentin' | 'foedselsdag' | 'bryllup'
+ *   'hub'         true = oversigtsside for højtiden (viser kort til de andre sider med samme occasion)
+ *   'intro'       1–2 afsnit (HTML) øverst
+ *   'sections'    [ [ 'h' => overskrift, 'text' => HTML, 'kategori' => 'a,b', 'min' => 0, 'max' => 500,
+ *                     'antal' => 4, 'eans' => [ ... ] ], ... ]
+ *   'seo'         lang tekst (HTML, h2/h3) nederst
+ *   'faq'         [ [ spørgsmål, svar ], ... ]
+ *   'related'     [ slug, ... ] ekstra sider at linke til
+ *   'order'       sortering i oversigten (lavt først)
+ */
+
+defined( 'ABSPATH' ) || exit;
+
+/** Alle gaveidé-sider, slug => definition. */
+function playform_gifts(): array {
+	static $all = null;
+	if ( null === $all ) {
+		$all = [];
+		foreach ( glob( get_template_directory() . '/content/gifts/*.php' ) ?: [] as $file ) {
+			$def = require $file;
+			if ( is_array( $def ) && ! empty( $def['title'] ) ) {
+				$all[ basename( $file, '.php' ) ] = $def + [ 'occasion' => 'jul', 'order' => 50, 'sections' => [], 'faq' => [], 'related' => [] ];
+			}
+		}
+		uasort( $all, static fn( $a, $b ) => [ empty( $a['hub'] ), $a['order'] ] <=> [ empty( $b['hub'] ), $b['order'] ] );
+	}
+	return $all;
+}
+
+/** Definitionen for den side, der vises nu (eller null). */
+function playform_gift_current(): ?array {
+	if ( ! is_page() ) {
+		return null;
+	}
+	$slug = (string) get_post_field( 'post_name', get_queried_object_id() );
+	$all  = playform_gifts();
+	return isset( $all[ $slug ] ) ? $all[ $slug ] + [ 'slug' => $slug ] : null;
+}
+
+function playform_gift_url( string $slug ): string {
+	return home_url( user_trailingslashit( $slug ) );
+}
+
+/** Opretter siderne, der mangler (kaldes ved udrulning). Eksisterende sider får kun shortcoden, hvis den mangler. */
+function playform_seed_gifts(): void {
+	foreach ( playform_gifts() as $slug => $g ) {
+		$page = get_page_by_path( $slug, OBJECT, 'page' );
+		if ( ! $page ) {
+			wp_insert_post(
+				[
+					'post_type'    => 'page',
+					'post_status'  => 'publish',
+					'post_name'    => $slug,
+					'post_title'   => $g['title'],
+					'post_excerpt' => (string) ( $g['description'] ?? '' ),
+					'post_content' => '[playform_gaver]',
+				]
+			);
+			continue;
+		}
+		$upd = [];
+		if ( false === strpos( $page->post_content, '[playform_gaver' ) ) {
+			$upd['post_content'] = '[playform_gaver]';
+		}
+		if ( ! empty( $g['description'] ) && $page->post_excerpt !== $g['description'] ) {
+			$upd['post_excerpt'] = $g['description'];
+		}
+		if ( $upd ) {
+			wp_update_post( [ 'ID' => $page->ID ] + $upd );
+		}
+	}
+}
+add_action(
+	'init',
+	static function () {
+		$ver = md5( implode( ',', array_keys( playform_gifts() ) ) . filemtime( __FILE__ ) );
+		if ( get_option( 'playform_gifts_seeded' ) !== $ver ) {
+			playform_seed_gifts();
+			update_option( 'playform_gifts_seeded', $ver, false );
+		}
+	},
+	30
+);
+
+/** Produkt-id'er til et afsnit: faste EAN'er først, derefter kategori + prisinterval. Caches 12 timer. */
+function playform_gift_products( array $s ): array {
+	$n    = max( 1, min( 12, (int) ( $s['antal'] ?? 4 ) ) );
+	$ckey = 'pf_gift_' . md5( wp_json_encode( $s ) );
+	$ids  = get_transient( $ckey );
+	if ( is_array( $ids ) ) {
+		return $ids;
+	}
+	$base = [
+		[ 'key' => '_pf_in_stock', 'value' => 1, 'type' => 'NUMERIC' ],
+		[ 'key' => '_pf_image', 'value' => '', 'compare' => '!=' ],
+	];
+	$ids = [];
+	if ( ! empty( $s['eans'] ) ) {
+		$ids = get_posts(
+			[
+				'post_type'      => 'product',
+				'post_status'    => 'publish',
+				'fields'         => 'ids',
+				'posts_per_page' => $n,
+				'meta_query'     => array_merge( $base, [ [ 'key' => '_pf_ean', 'value' => array_map( 'strval', (array) $s['eans'] ), 'compare' => 'IN' ] ] ),
+			]
+		);
+	}
+	if ( count( $ids ) < $n && ! empty( $s['kategori'] ) ) {
+		$mq = $base;
+		if ( isset( $s['min'] ) || isset( $s['max'] ) ) {
+			$mq[] = [ 'key' => '_price', 'value' => [ (float) ( $s['min'] ?? 0 ), (float) ( $s['max'] ?? 1e7 ) ], 'type' => 'DECIMAL', 'compare' => 'BETWEEN' ];
+		}
+		$more = get_posts(
+			[
+				'post_type'      => 'product',
+				'post_status'    => 'publish',
+				'fields'         => 'ids',
+				'posts_per_page' => $n * 4,
+				'post__not_in'   => $ids ?: [ 0 ],
+				'tax_query'      => [ [ 'taxonomy' => 'product_cat', 'field' => 'slug', 'terms' => array_map( 'trim', explode( ',', $s['kategori'] ) ) ] ],
+				'meta_query'     => $mq,
+				'orderby'        => 'rand',
+			]
+		);
+		// Butikkernes egne tilbud først, ellers tilfældigt udvalg (skifter to gange i døgnet).
+		usort( $more, static fn( $a, $b ) => (float) get_post_meta( $b, '_pf_sale_percent', true ) <=> (float) get_post_meta( $a, '_pf_sale_percent', true ) );
+		$ids = array_merge( $ids, array_slice( $more, 0, $n - count( $ids ) ) );
+	}
+	set_transient( $ckey, $ids, 12 * HOUR_IN_SECONDS );
+	return $ids;
+}
+
+/** Antal gaveidéer på siden (til titlen). */
+function playform_gift_count( array $g ): int {
+	$n = 0;
+	foreach ( $g['sections'] as $s ) {
+		$n += count( playform_gift_products( $s ) );
+	}
+	return $n;
+}
+
+// Sidetitel og -layout.
+add_filter(
+	'document_title_parts',
+	static function ( array $parts ): array {
+		$g = playform_gift_current();
+		if ( $g && ! empty( $g['seo_title'] ) ) {
+			$parts['title'] = strtr( $g['seo_title'], [ '{year}' => wp_date( 'Y' ), '{n}' => (string) playform_gift_count( $g ) ] );
+		}
+		return $parts;
+	},
+	20
+);
+add_filter(
+	'body_class',
+	static fn( array $c ): array => playform_gift_current() ? array_merge( $c, [ 'page-gift' ] ) : $c
+);
+
+add_shortcode(
+	'playform_gaver',
+	static function (): string {
+		$g = playform_gift_current();
+		if ( ! $g ) {
+			return '';
+		}
+		ob_start();
+		$top   = [];
+		$items = [];
+		echo '<p class="gift__meta"><span>Opdateret ' . esc_html( wp_date( 'j. F Y' ) ) . '</span> · <span>Priser og lager hver dag fra de butikker, vi samarbejder med</span> · <span class="gift__ad">Reklamelinks</span></p>';
+		echo '<div class="gift__intro">' . wp_kses_post( $g['intro'] ?? '' ) . '</div>';
+
+		// Afsnittene renderes først i en buffer, så "Kort fortalt" kan stå øverst.
+		$body = '';
+		foreach ( $g['sections'] as $i => $s ) {
+			$ids = playform_gift_products( $s );
+			if ( ! $ids ) {
+				continue;
+			}
+			$id_attr = 'gave-' . ( $i + 1 );
+			ob_start();
+			echo '<section class="gift__section" id="' . esc_attr( $id_attr ) . '"><h2>' . esc_html( $s['h'] ) . '</h2>';
+			echo wp_kses_post( $s['text'] ?? '' );
+			echo '<div class="grid grid--4 guide-products">';
+			foreach ( $ids as $id ) {
+				$p = wc_get_product( $id );
+				if ( ! $p ) {
+					continue;
+				}
+				playform_product_card( $p );
+				$items[] = [ '@type' => 'ListItem', 'position' => count( $items ) + 1, 'url' => get_permalink( $id ), 'name' => $p->get_name() ];
+			}
+			echo '</div>';
+			if ( ! empty( $s['kategori'] ) ) {
+				$term = get_term_by( 'slug', trim( explode( ',', $s['kategori'] )[0] ), 'product_cat' );
+				if ( $term ) {
+					echo '<p class="guide-products__more"><a href="' . esc_url( get_term_link( $term ) ) . '">Se alle ' . esc_html( mb_strtolower( $term->name ) ) . ' →</a></p>';
+				}
+			}
+			echo '</section>';
+			$body .= (string) ob_get_clean();
+			$first = wc_get_product( $ids[0] );
+			if ( $first ) {
+				$top[] = [ $s['h'], $id_attr, $first ];
+			}
+		}
+
+		// Kort fortalt: ét forslag pr. afsnit med pris – det korte svar, Google og AI-assistenter kan citere.
+		if ( $top ) {
+			echo '<div class="gift__short"><h2>Kort fortalt</h2><ul>';
+			foreach ( $top as [ $h, $anchor, $p ] ) {
+				echo '<li><a href="#' . esc_attr( $anchor ) . '"><strong>' . esc_html( $h ) . ':</strong></a> <a href="' . esc_url( get_permalink( $p->get_id() ) ) . '">' . esc_html( function_exists( 'playform_clean_name' ) ? playform_clean_name( $p->get_name() ) : $p->get_name() ) . '</a> – ' . wp_kses_post( wc_price( (float) $p->get_price() ) ) . '</li>';
+			}
+			echo '</ul></div>';
+		}
+		echo $body; // phpcs:ignore
+
+		// Oversigt: kort til de andre sider for samme højtid.
+		$others = array_filter(
+			playform_gifts(),
+			static fn( $o, $slug ) => $slug !== $g['slug'] && ( $o['occasion'] === $g['occasion'] || in_array( $slug, $g['related'], true ) ),
+			ARRAY_FILTER_USE_BOTH
+		);
+		if ( $others ) {
+			echo '<section class="gift__more"><h2>' . ( empty( $g['hub'] ) ? 'Flere gaveidéer' : 'Find gaven efter modtager og budget' ) . '</h2><ul class="gift__cards">';
+			foreach ( $others as $slug => $o ) {
+				echo '<li><a href="' . esc_url( playform_gift_url( $slug ) ) . '"><strong>' . esc_html( $o['title'] ) . '</strong>';
+				if ( ! empty( $o['description'] ) ) {
+					echo '<span>' . esc_html( wp_trim_words( $o['description'], 16 ) ) . '</span>';
+				}
+				echo '</a></li>';
+			}
+			echo '</ul></section>';
+		}
+
+		if ( ! empty( $g['seo'] ) ) {
+			echo '<div class="gift__seo">' . wp_kses_post( $g['seo'] ) . '</div>';
+		}
+		if ( $g['faq'] ) {
+			echo '<section class="gift__faq"><h2>Spørgsmål og svar</h2>';
+			foreach ( $g['faq'] as [ $q, $a ] ) {
+				echo '<details><summary>' . esc_html( $q ) . '</summary><p>' . esc_html( $a ) . '</p></details>';
+			}
+			echo '</section>';
+			playform_faq_schema( $g['faq'] );
+		}
+		echo '<p class="gift__note">Vi har ikke selv afprøvet produkterne. Forslagene er valgt ud fra kategori, pris og lager hos de butikker, vi samarbejder med, og prisen kan ændre sig. Køber du via et link, får vi en lille provision – det koster ikke dig noget.</p>';
+		if ( $items && function_exists( 'playform_json_ld' ) ) {
+			playform_json_ld( [ '@type' => 'ItemList', 'name' => $g['title'], 'itemListElement' => $items ] );
+		}
+		return (string) ob_get_clean();
+	}
+);
+
+// I WordPress' sitemap via siderne selv; i sæsonen kan kampagnebaren/forsiden linke til oversigten:
+/** Oversigtssiden for en højtid (fx 'jul') eller ''. */
+function playform_gift_hub( string $occasion = 'jul' ): string {
+	foreach ( playform_gifts() as $slug => $g ) {
+		if ( ! empty( $g['hub'] ) && $g['occasion'] === $occasion ) {
+			return $slug;
+		}
+	}
+	return '';
+}
