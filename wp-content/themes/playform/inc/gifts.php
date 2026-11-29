@@ -97,7 +97,7 @@ add_action(
 
 /** Produkt-id'er til et afsnit: faste EAN'er først, derefter kategori + prisinterval. Caches 12 timer. */
 function playform_gift_products( array $s ): array {
-	$n    = max( 1, min( 12, (int) ( $s['antal'] ?? 4 ) ) );
+	$n    = max( 1, min( 16, (int) ( $s['antal'] ?? 8 ) ) );
 	$ckey = 'pf_gift_' . md5( wp_json_encode( $s ) );
 	$ids  = get_transient( $ckey );
 	if ( is_array( $ids ) ) {
@@ -182,6 +182,17 @@ add_shortcode(
 		$items = [];
 		echo '<p class="gift__meta"><span>Opdateret ' . esc_html( wp_date( 'j. F Y' ) ) . '</span> · <span>Priser og lager hver dag fra de butikker, vi samarbejder med</span> · <span class="gift__ad">Reklamelinks</span></p>';
 		echo '<div class="gift__intro">' . wp_kses_post( $g['intro'] ?? '' ) . '</div>';
+		$nav = '';
+		foreach ( $g['sections'] as $i => $s ) {
+			$nav .= '<a href="#gave-' . ( $i + 1 ) . '">' . esc_html( $s['h'] ) . '</a>';
+		}
+		echo '<div class="gift__bar"><nav class="gift__nav" aria-label="Spring til">' . $nav . '</nav>' // phpcs:ignore
+			. '<div class="gift__budget" role="group" aria-label="Budget"><span>Budget:</span>'
+			. '<button type="button" data-max="0" aria-pressed="true">Alle</button>'
+			. '<button type="button" data-max="200">Under 200 kr</button>'
+			. '<button type="button" data-max="500">Under 500 kr</button>'
+			. '<button type="button" data-max="1000">Under 1.000 kr</button>'
+			. '</div></div>';
 
 		// Afsnittene renderes først i en buffer, så "Kort fortalt" kan stå øverst.
 		$body = '';
@@ -194,13 +205,13 @@ add_shortcode(
 			ob_start();
 			echo '<section class="gift__section" id="' . esc_attr( $id_attr ) . '"><h2>' . esc_html( $s['h'] ) . '</h2>';
 			echo wp_kses_post( $s['text'] ?? '' );
-			echo '<div class="grid grid--4 guide-products">';
+			echo '<div class="grid grid--4 guide-products gift__grid">';
 			foreach ( $ids as $id ) {
 				$p = wc_get_product( $id );
 				if ( ! $p ) {
 					continue;
 				}
-				playform_product_card( $p );
+				playform_gift_card( $p, $g['slug'] );
 				$items[] = [ '@type' => 'ListItem', 'position' => count( $items ) + 1, 'url' => get_permalink( $id ), 'name' => $p->get_name() ];
 			}
 			echo '</div>';
@@ -257,6 +268,8 @@ add_shortcode(
 			echo '</section>';
 			playform_faq_schema( $g['faq'] );
 		}
+		echo '<p class="gift__empty" hidden>Ingen gaveidéer i det budget i dette afsnit – vælg et andet budget.</p>';
+		echo '<script>(function(){var b=document.querySelectorAll(".gift__budget button");b.forEach(function(x){x.addEventListener("click",function(){var m=+x.dataset.max;b.forEach(function(y){y.setAttribute("aria-pressed",y===x)});document.querySelectorAll(".gift__section").forEach(function(sec){var v=0;sec.querySelectorAll(".gcard").forEach(function(c){var ok=!m||+c.dataset.price<=m;c.hidden=!ok;if(ok)v++});sec.hidden=!v});});});})();</script>';
 		echo '<p class="gift__note">Vi har ikke selv afprøvet produkterne. Forslagene er valgt ud fra kategori, pris og lager hos de butikker, vi samarbejder med, og prisen kan ændre sig. Køber du via et link, får vi en lille provision – det koster ikke dig noget.</p>';
 		if ( $items && function_exists( 'playform_json_ld' ) ) {
 			playform_json_ld( [ '@type' => 'ItemList', 'name' => $g['title'], 'itemListElement' => $items ] );
@@ -274,4 +287,16 @@ function playform_gift_hub( string $occasion = 'jul' ): string {
 		}
 	}
 	return '';
+}
+
+/** Produktkort med direkte knap til butikken (ét klik færre end via produktsiden). */
+function playform_gift_card( WC_Product $p, string $page ): void {
+	$offers = class_exists( '\Playform\Feeds\Frontend' ) ? \Playform\Feeds\Frontend::offers( $p->get_id() ) : [];
+	$best   = $offers[0] ?? null;
+	echo '<div class="gcard" data-price="' . esc_attr( (string) (float) $p->get_price() ) . '">';
+	playform_product_card( $p );
+	if ( $best && ! empty( $best['url'] ) ) {
+		echo '<a class="gcard__cta" href="' . esc_url( playform_aff_url( $best['url'], get_post_field( 'post_name', $p->get_id() ), 'gave-' . $page ) ) . '" rel="sponsored nofollow noopener" referrerpolicy="strict-origin-when-cross-origin" target="_blank">Se pris hos ' . esc_html( $best['shop'] ) . ' →</a>';
+	}
+	echo '</div>';
 }

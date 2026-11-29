@@ -10,11 +10,11 @@ return [
 	'order'       => 0,
 	'intro'       => '<p>Leder du efter en julegave til en, der elsker at stå i køkkenet? Her har vi samlet gaveidéer fra de butikker, vi samarbejder med – fra små ting til pakkekalenderen til den store gave under træet. Priserne opdateres hver dag, og alt, du ser, er på lager.</p>',
 	'sections'    => [
-		[ 'h' => 'Julegaver under 200 kr', 'text' => '<p>Små gaver, der bliver brugt hver dag: redskaber, termometre og andet godt til køkkenskuffen.</p>', 'kategori' => 'knive-redskaber', 'min' => 50, 'max' => 200, 'antal' => 4 ],
-		[ 'h' => 'Til kaffeelskeren', 'text' => '<p>Kaffe er en sikker julegave. Vælg mellem kværne, mokkakander, stempelkander og meget mere.</p>', 'kategori' => 'kaffe-drikke', 'min' => 150, 'max' => 1500, 'antal' => 4 ],
-		[ 'h' => 'En god kniv', 'text' => '<p>En skarp kokkekniv er en gave, man husker – og bruger i mange år.</p>', 'kategori' => 'kokkekniv,santoku-kniv,japansk-kniv', 'min' => 300, 'max' => 2000, 'antal' => 4 ],
-		[ 'h' => 'Til grillmesteren', 'text' => '<p>Grej til grillen er en gave, der minder om sommer midt i december.</p>', 'kategori' => 'grill', 'min' => 150, 'max' => 3000, 'antal' => 4 ],
-		[ 'h' => 'Den store julegave', 'text' => '<p>Skal det være noget særligt? Køkkenmaskiner og apparater, der løfter hverdagen.</p>', 'kategori' => 'koekkenmaskiner', 'min' => 1500, 'max' => 10000, 'antal' => 4 ],
+		[ 'h' => 'Julegaver under 200 kr', 'text' => '<p>Små gaver, der bliver brugt hver dag: redskaber, termometre og andet godt til køkkenskuffen.</p>', 'kategori' => 'knive-redskaber', 'min' => 50, 'max' => 200 ],
+		[ 'h' => 'Til kaffeelskeren', 'text' => '<p>Kaffe er en sikker julegave. Vælg mellem kværne, mokkakander, stempelkander og meget mere.</p>', 'kategori' => 'kaffe-drikke', 'min' => 150, 'max' => 1500 ],
+		[ 'h' => 'En god kniv', 'text' => '<p>En skarp kokkekniv er en gave, man husker – og bruger i mange år.</p>', 'kategori' => 'kokkekniv,santoku-kniv,japansk-kniv', 'min' => 300, 'max' => 2000 ],
+		[ 'h' => 'Til grillmesteren', 'text' => '<p>Grej til grillen er en gave, der minder om sommer midt i december.</p>', 'kategori' => 'grill', 'min' => 150, 'max' => 3000 ],
+		[ 'h' => 'Den store julegave', 'text' => '<p>Skal det være noget særligt? Køkkenmaskiner og apparater, der løfter hverdagen.</p>', 'kategori' => 'koekkenmaskiner', 'min' => 1500, 'max' => 10000 ],
 	],
 	'seo'         => '',
 	'faq'         => [

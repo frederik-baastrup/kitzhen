@@ -1782,3 +1782,17 @@ body { background: #F9FAF9; }
 .gift__faq details { border-bottom: 1px solid rgba(0,0,0,.1); padding: 12px 0; }
 .gift__faq summary { cursor: pointer; font-weight: 600; }
 .gift__note { font-size: 14px; opacity: .7; margin-top: 40px; }
+.gift__bar { position: sticky; top: 0; z-index: 5; background: #fff; padding: 10px 0; margin: 16px 0 8px; border-bottom: 1px solid rgba(0,0,0,.08); }
+.gift__nav, .gift__budget { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; white-space: nowrap; }
+.gift__nav { margin-bottom: 8px; }
+.gift__nav a, .gift__budget button { flex: none; font: inherit; font-size: 14px; padding: 7px 14px; border-radius: 999px; border: 1px solid rgba(0,0,0,.14); background: #fff; color: inherit; text-decoration: none; cursor: pointer; }
+.gift__budget span { font-size: 14px; align-self: center; opacity: .7; }
+.gift__budget button[aria-pressed="true"] { background: #111; border-color: #111; color: #fff; }
+.gcard { display: flex; flex-direction: column; }
+.gcard .pcard { flex: 1; }
+.gcard__cta { display: block; margin-top: 8px; text-align: center; padding: 10px 12px; border-radius: 999px; background: var(--accent); color: var(--on-accent, #111); font-weight: 600; font-size: 14px; text-decoration: none; }
+.gcard__cta:hover { filter: brightness(.93); }
+@media (max-width: 720px) {
+	.gift__grid { display: grid; grid-auto-flow: column; grid-auto-columns: 62%; grid-template-columns: none; overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; padding-bottom: 6px; }
+	.gift__grid .gcard { scroll-snap-align: start; }
+}
