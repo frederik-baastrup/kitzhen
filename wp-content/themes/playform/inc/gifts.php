@@ -143,6 +143,7 @@ function playform_gift_products( array $s ): array {
 		// Ikke gaver: reservedele, filtre, rengøring, småting og opbevaring (+ afsnittets egen 'not').
 		$not = '~\b(reservedel\w*|erstatning\w*|refill|pakning\w*|afkalk\w*|rens\w*|filter|filtre|kaffefilter|ophæng|holder|stativ|krog\w*|pose[nr]?|poser|engangs\w*|pakke med|\d+\s?stk|tilbehørssæt|adapter|ledning|dæksel|låg til|pære)\b~iu';
 		$own = ! empty( $s['not'] ) ? '~' . $s['not'] . '~iu' : '';
+		$pop    = playform_gift_popularity();
 		$scored = [];
 		foreach ( $pool as $pid ) {
 			$name = get_the_title( $pid );
@@ -153,7 +154,8 @@ function playform_gift_products( array $s ): array {
 			$bi    = $brands ? array_search( $brand, $brands, true ) : false;
 			$score = ( false !== $bi ? 100 - $bi : 0 )                                   // ønskede mærker først (i listens rækkefølge)
 				+ min( 20, 4 * (int) get_post_meta( $pid, '_pf_shop_count', true ) ) // sælges af flere butikker
-				+ ( get_post_meta( $pid, '_pf_shop_sale', true ) ? 8 : 0 );               // butikkens eget tilbud
+				+ ( get_post_meta( $pid, '_pf_shop_sale', true ) ? 8 : 0 )                // butikkens eget tilbud
+				+ min( 60, (int) round( 15 * log( 1 + ( $pop[ get_post_field( 'post_name', $pid ) ] ?? 0 ) ) ) ); // populær: rigtige klik til butikken (90 dage)
 			$scored[ $pid ] = [ $score, $brand ];
 		}
 		uasort( $scored, static fn( $x, $y ) => $y[0] <=> $x[0] );
@@ -162,7 +164,7 @@ function playform_gift_products( array $s ): array {
 			if ( count( $ids ) >= $n ) {
 				break;
 			}
-			if ( ( $per[ $brand ] ?? 0 ) >= 2 ) { // højst 2 af samme mærke pr. afsnit
+			if ( ( $per[ $brand ] ?? 0 ) >= 5 ) { // højst 5 af samme mærke pr. afsnit
 				continue;
 			}
 			$per[ $brand ] = ( $per[ $brand ] ?? 0 ) + 1;
@@ -348,4 +350,23 @@ function playform_gift_card( WC_Product $p, string $page ): void {
 		echo '<a class="gcard__cta" href="' . esc_url( playform_aff_url( $best['url'], get_post_field( 'post_name', $p->get_id() ), 'gave-' . $page ) ) . '" rel="sponsored nofollow noopener" referrerpolicy="strict-origin-when-cross-origin" target="_blank">Se pris hos ' . esc_html( $best['shop'] ) . ' →</a>';
 	}
 	echo '</div>';
+}
+
+/** Populære varer: rigtige klik til butikkerne de sidste 90 dage pr. produkt-slug (wp_pf_clicks, inc/go.php). */
+function playform_gift_popularity(): array {
+	static $pop = null;
+	if ( null !== $pop ) {
+		return $pop;
+	}
+	$pop = get_transient( 'pf_gift_pop' );
+	if ( ! is_array( $pop ) ) {
+		global $wpdb;
+		$rows = $wpdb->get_results( $wpdb->prepare( "SELECT item, SUM(n) AS n FROM {$wpdb->prefix}pf_clicks WHERE day >= %s GROUP BY item", wp_date( 'Y-m-d', time() - 90 * DAY_IN_SECONDS ) ) ); // phpcs:ignore
+		$pop  = [];
+		foreach ( (array) $rows as $r ) {
+			$pop[ $r->item ] = (int) $r->n;
+		}
+		set_transient( 'pf_gift_pop', $pop, 12 * HOUR_IN_SECONDS );
+	}
+	return $pop;
 }
