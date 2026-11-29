@@ -1808,3 +1808,6 @@ body { background: #F9FAF9; }
 .gift-hero__trust span::before { content: "✓"; margin-right: 6px; color: #E9C46A; }
 .page-gift .gift { padding-top: 28px; }
 @media (max-width: 640px) { .gift-hero .camp-pat .fl { opacity: .3 !important; } .gift-hero .camp-hero__inner { padding-top: 32px; } }
+.gift__qa { border-bottom: 1px solid rgba(0,0,0,.1); padding: 16px 0; }
+.gift__qa h3 { font-size: 18px; margin: 0 0 6px; }
+.gift__qa p { margin: 0; }

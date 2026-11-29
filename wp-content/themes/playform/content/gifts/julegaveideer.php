@@ -18,7 +18,16 @@ return [
 	],
 	'seo'         => '',
 	'faq'         => [
-		[ 'Hvad er en god julegave til en, der elsker at lave mad?', 'Gode bud er en skarp kniv, en kaffekværn, et stegetermometer eller en støbejernsgryde – ting, der bliver brugt ofte. Har modtageren meget i forvejen, er forbrugsvenlige og pæne ting til bordet et sikkert valg.' ],
-		[ 'Kan jeg nå at få gaven inden jul?', 'Det afhænger af butikken. Leveringstiden står ved hvert produkt, og butikkernes sidste bestillingsdato før jul står på deres egne sider. Bestil i god tid, hvis du er i tvivl.' ],
+		[ 'Hvad er en god julegave til en, der elsker at lave mad?', 'En skarp kokkekniv, en god støbejernsgryde, en kaffekværn eller et stegetermometer er sikre valg, fordi de bliver brugt hver uge. Vælg noget, der løfter det, personen allerede laver – fx en kniv til den, der hakker meget, eller en mokkakande til den, der drikker espresso.' ],
+		[ 'Hvad er en god julegave under 200 kr til en madglad?', 'Under 200 kr kan du finde stegetermometre, peberkværne, rivejern, køkkenvægte og knivslibere. De er små nok til pakkeleg eller en ekstra gave, men bliver brugt i hverdagen. Brug budgetknappen øverst på siden for kun at se gaver i det prisleje.' ],
+		[ 'Hvad giver man en, der har alt i køkkenet?', 'Gå efter kvalitet frem for flere ting: en bedre udgave af noget, de bruger dagligt, fx en kniv fra et kendt mærke, en pande i kulstål eller støbejern eller en kaffekværn, der giver bedre kaffe. Ting, der slides, som knive og pander, er sjældent spildt.' ],
+		[ 'Hvilken julegave skal jeg give en kaffeelsker?', 'Til kaffeelskeren er en kaffekværn ofte den gave, der gør størst forskel, fordi friskmalet kaffe smager mere. Andre gode bud er en mokkakande, en stempelkande, en pour over-tragt eller en mælkeskummer. Til den store gave kan en espressomaskine være drømmen.' ],
+		[ 'Er en kokkekniv en god julegave?', 'Ja, en kokkekniv er en af de mest brugte ting i et køkken og holder i mange år, hvis den passes. Vælg en klassisk kokkekniv eller en santoku på 18–21 cm, og overvej at give en knivsliber eller et strygestål med.' ],
+		[ 'Hvad er en god stor julegave til køkkenet?', 'Hvis budgettet er stort, er en røremaskine, en espressomaskine eller en foodprocessor gaver, der bruges i mange år. Tænk på, hvad modtageren laver mest: bagning peger mod en røremaskine, kaffe mod en espressomaskine og hverdagsmad mod en foodprocessor.' ],
+		[ 'Hvad er en god julegave til en, der lige er flyttet hjemmefra?', 'Basisudstyr er altid velkomment: en god stegepande, en kokkekniv, et skærebræt og en gryde. Et grydesæt eller et knivsæt dækker meget på én gang, og det er gaver, der bliver brugt fra første dag i det nye køkken.' ],
+		[ 'Hvad er en god værtindegave til julefrokosten?', 'En værtindegave må gerne være lille og pæn: en peberkværn, en karaffel, et par gode glas eller noget til kaffen. Hold den gerne under 200–300 kr, så den ikke bliver for stor i forhold til anledningen.' ],
+		[ 'Kan jeg nå at få gaven inden jul?', 'Det afhænger af butikken. Leveringstiden står ved hvert produkt hos butikken, og butikkernes sidste bestillingsdato før jul står på deres egne sider. Bestil i god tid, hvis du er i tvivl – især i de sidste dage før jul.' ],
+		[ 'Kan julegaven byttes efter jul?', 'Butikkernes regler for julebytte er forskellige. Mange giver forlænget bytteret på julegaver, men vilkårene står hos den enkelte butik. Bed om en byttebon eller gem ordrebekræftelsen, så modtageren kan bytte.' ],
+		[ 'Hvordan finder I gaveidéerne?', 'Vi viser varer fra de butikker, vi samarbejder med, i de kategorier, der passer til gaven, og vælger kendte mærker og varer på lager med billede først. Priserne opdateres hver dag. Vi har ikke selv afprøvet produkterne.' ],
 	],
 ];

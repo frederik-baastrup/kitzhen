@@ -310,8 +310,9 @@ add_shortcode(
 		}
 		if ( $g['faq'] ) {
 			echo '<section class="gift__faq"><h2>Spørgsmål og svar</h2>';
+			// Åbne spørgsmål og svar (ikke foldet sammen): svaret står i første sætning, så Google og AI-assistenter kan citere det.
 			foreach ( $g['faq'] as [ $q, $a ] ) {
-				echo '<details><summary>' . esc_html( $q ) . '</summary><p>' . esc_html( $a ) . '</p></details>';
+				echo '<div class="gift__qa"><h3>' . esc_html( $q ) . '</h3><p>' . esc_html( $a ) . '</p></div>';
 			}
 			echo '</section>';
 			playform_faq_schema( $g['faq'] );
