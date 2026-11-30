@@ -74,15 +74,15 @@ HTML,
 			'less'    => [ 'Dig, der allerede har en god blender' ],
 		],
 		[
-			'ean'     => '4242005109357',
-			'price'   => 1999,
-			'name'    => 'Bosch MC812S820 foodprocessor',
+			'ean'     => '4242005109333',
+			'price'   => 1599,
+			'name'    => 'Bosch MultiTalent 8 foodprocessor, 1250 W',
 			'role'    => 'Bedst til dej og store mængder',
 			'reviews' => [],
-			'verdict' => 'Foodprocessor med en ekstra stærk motor, der er lavet til at tage store portioner og gærdej.',
+			'verdict' => 'Kraftig foodprocessor med 1250 watt og stor kapacitet, der ælter, pisker, snitter, hakker og blender.',
 			'why'     => <<<'HTML'
-<p>Bosch MC812S820 er til dig, der bruger foodprocessoren til mere end en hurtig omgang hakket løg. Motoren er ekstra stærk, så maskinen kan bearbejde større mængder ad gangen – og den kan også ælte gærdej, som ellers er en af de tungeste opgaver for en foodprocessor.</p>
-<p>Det gør den til et godt bud, hvis du både laver grøntsager til ugens madpakker og bager brød eller pizza i weekenden. Så har du én maskine til begge dele, uden at skulle op i den dyreste ende af feltet.</p>
+<p>Bosch MultiTalent 8 i udgaven med 1250 watt er til dig, der bruger foodprocessoren til meget mere end et hakket løg. Den kraftige motor og den store kapacitet gør, at du kan tage store portioner på én gang, og den kan også ælte dej – en af de tungeste opgaver, en foodprocessor får.</p>
+<p>Med SmartTool detection kan maskinen genkende tilbehøret og vælge den passende hastighed til det, så du ikke selv skal gætte dig frem. Det gør den til et godt bud, hvis du både laver grøntsager til ugens madpakker og bager brød eller pizza i weekenden.</p>
 HTML,
 			'good'    => [ 'Dig, der laver meget mad fra bunden', 'Brød- og pizzabagere' ],
 			'less'    => [ 'Dig, der kun bruger foodprocessoren en gang imellem' ],

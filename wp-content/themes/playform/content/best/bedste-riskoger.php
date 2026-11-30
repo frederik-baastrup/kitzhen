@@ -76,17 +76,17 @@ HTML,
 			'less'    => [ 'Dig, der vil have programmer til quinoa og brune ris', 'Små køkkener med lidt plads' ],
 		],
 		[
-			'ean'     => '7391091867089',
-			'price'   => 199,
-			'name'    => 'Champion RK400 mini riskoger 0,6 liter',
+			'ean'     => '4011833303493',
+			'price'   => 499,
+			'name'    => 'Steba riskoger med varmhold 0,9 liter',
 			'role'    => 'Bedst til små husstande',
 			'reviews' => [],
-			'verdict' => 'Lille riskoger på 0,6 liter til mindre husholdninger – nok til mellem 5 og 10 portioner og med non-stick indeni.',
+			'verdict' => 'Lille riskoger fra tyske Steba på 0,9 liter, der vejer 1,1 kg og holder risene varme, til I spiser.',
 			'why'     => <<<'HTML'
-<p>Champion RK400 er riskogeren til singlen, parret eller det lille køkken, hvor en stor familiemodel bare står i vejen. Den rummer 0,6 liter og er lavet til mellem 5 og 10 portioner, så der er nok til aftensmaden og gerne lidt til madpakken dagen efter.</p>
-<p>Det kompakte format gør den nem at finde plads til, både på bordet og i skabet. Gryden har non-stick-belægning, så risene ikke sætter sig fast i bunden, og den er hurtig at skylle af bagefter.</p>
+<p>Bor du alene eller to, er en riskoger til hele familien mest i vejen. Steba-modellen er bygget til den mindre husstand: Den rummer 0,9 liter, hvilket rækker til aftensmaden og lidt til frokost dagen efter, og den finder let plads i et skab.</p>
+<p>En varmefunktion holder risene lune, når de er færdige, så de ikke står og bliver kolde, mens resten af maden bliver klar. Med en vægt på 1,1 kg er den også nem at tage med i sommerhuset eller på campingturen.</p>
 HTML,
-			'good'    => [ 'Singler og par', 'Små køkkener' ],
+			'good'    => [ 'Singler og par', 'Sommerhus og camping' ],
 			'less'    => [ 'Familier, der laver store portioner' ],
 		],
 	],

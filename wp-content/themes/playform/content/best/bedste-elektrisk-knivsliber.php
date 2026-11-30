@@ -16,19 +16,18 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '0087877001507',
-			'price'   => 1466,
-			'name'    => 'Chef\'s Choice #1520 elektrisk knivsliber',
+			'ean'     => '0087877003204',
+			'price'   => 1067,
+			'name'    => 'Chef\'s Choice #320 elektrisk knivsliber',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Solid elektrisk knivsliber i børstet stål med slidser til både vestlige og asiatiske knive – den mest alsidige af vores fire valg.',
+			'verdict' => 'Elektrisk knivsliber i to trin med diamantbelagte slibeskiver – lavet til vestlige køkkenknive.',
 			'why'     => <<<'HTML'
-<p>Chef's Choice #1520 er vores bedste samlede valg, fordi den kan bruges til næsten alle køkkenets knive: den passer til dig, der har en blandet knivblok med både vestlige og asiatiske knive. Den er bygget til hjemmet, men også til små professionelle køkkener, så den kan klare at blive brugt flittigt.</p>
-<p>Sliberen har tre sæt slidser. To af dem er til henholdsvis vestlige og asiatiske knive, så hver type får sin egen vinkel. Det sidste sæt bruges til at polere begge typer og kan også bruges til brødknive.</p>
-<p>Kabinettet er i børstet stål, og med 2,3 kg står den solidt på bordet, mens du sliber.</p>
+<p>Chef's Choice #320 er vores bedste samlede valg til den typiske danske knivblok med kokkekniv, urtekniv og udbenerkniv i vestlig stil. Slibeskiverne er belagt med meget fine diamanter, og hele maskinen er bygget op om vestlige knive.</p>
+<p>Sliberen arbejder i to trin – et grovere til at skabe en ny æg og et finere til at gøre den glat. To trin er nok til at holde hverdagens knive i form, og du skal blot trække kniven roligt igennem i den faste vinkel, som maskinen styrer for dig.</p>
 HTML,
-			'good'    => [ 'Dig med både vestlige og japanske knive', 'Flittig brug', 'Brødknive' ],
-			'less'    => [ 'Dig, der kun sliber en kniv en gang imellem' ],
+			'good'    => [ 'Vestlige kokke- og urteknive', 'Dig, der vil have skarpe knive uden slibesten' ],
+			'less'    => [ 'Japanske knive' ],
 		],
 		[
 			'ean'     => '7350101117842',
@@ -39,7 +38,7 @@ HTML,
 			'verdict' => 'Elektrisk knivsliber i tre trin til europæiske knive – til en pris, der er til at overskue.',
 			'why'     => <<<'HTML'
 <p>NODs elektriske knivsliber er lavet til europæiske knive. Du kan give en gammel, slidt kniv et nyt skær på få minutter, og slibningen sker i tre trin, så du slipper for at gøre hele arbejdet manuelt.</p>
-<p>Den er et godt mellemvalg: tre trin som de dyrere modeller, men til en lavere pris. Bemærk, at den er til europæiske knive – til japanske knive med en spidsere vinkel skal du vælge en anden løsning.</p>
+<p>Den er et godt valg til prisen: tre trin, hvor vores bedste samlede valg har to. Bemærk, at den er til europæiske knive – til japanske knive med en spidsere vinkel skal du vælge en anden løsning.</p>
 HTML,
 			'good'    => [ 'Almindelige køkkenknive', 'Dig, der vil have tre trin uden at give meget' ],
 			'less'    => [ 'Japanske knive' ],

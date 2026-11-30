@@ -30,15 +30,15 @@ HTML,
 			'less'    => [ 'Små køkkener – den fylder i bredden' ],
 		],
 		[
-			'ean'     => '8720389034565',
+			'ean'     => '4242005517619',
 			'price'   => 1499,
-			'name'    => 'Philips 3000-serien 6,2 liter',
+			'name'    => 'Bosch Serie 4 Airfryer 6,1 liter',
 			'role'    => 'Bedst med én kurv',
 			'reviews' => [],
-			'verdict' => 'Philips’ airfryer på 6,2 liter – fra det mærke, der gjorde airfryeren kendt.',
+			'verdict' => 'Airfryer på 6,1 liter og 2050 W, hvor både over- og undervarme er med til at gøre maden sprød hele vejen rundt.',
 			'why'     => <<<'HTML'
-<p>Philips var et af de første mærker med en airfryer til hjemmet. 3000-serien er en airfryer, der kombinerer avanceret teknologi med høj brugervenlighed, til både hobbykokke og familier, der har brug for hurtige løsninger.</p>
-<p>6,2 liter i én kurv er en god størrelse til to–fire personer, og en stor kurv er bedre end to små, hvis du laver hele kyllinger eller store stykker kød.</p>
+<p>Bosch Serie 4 (MAF462B0) har 2050 W varmluft, og i modsætning til mange airfryere, der kun varmer oppefra, arbejder både over- og undervarmen. Tanken er, at maden bliver jævnt sprød på alle sider.</p>
+<p>Med 6,1 liter er den en god størrelse til to–fire personer. En stor kurv frem for to små er det rigtige valg, hvis du tit laver hele kyllinger, store stykker kød eller en fuld portion pommes frites.</p>
 HTML,
 			'good'    => [ 'To–fire personer', 'Store stykker kød' ],
 			'less'    => [ 'Dig, der vil lave to ting på én gang' ],

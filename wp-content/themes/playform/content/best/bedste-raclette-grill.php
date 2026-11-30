@@ -45,17 +45,17 @@ HTML,
 			'less'    => [ 'Dig, der vil have den letteste model (6,5 kg)' ],
 		],
 		[
-			'ean'     => '4894871033337',
-			'price'   => 1000,
-			'name'    => 'GreenPan Bistro raclettejern',
-			'role'    => 'Grill og pandekager',
+			'ean'     => '4008146045141',
+			'price'   => 1339,
+			'name'    => 'Severin RG 2379 røgfri raclette',
+			'role'    => 'Mindst os i stuen',
 			'reviews' => [],
-			'verdict' => 'Raclette med en vendbar plade: grill på den ene side og pandekager på den anden – med keramisk non-stick.',
+			'verdict' => 'Raclette med indbygget luftfilter, der skærer ned på røg og madlugt, når der grilles ved spisebordet.',
 			'why'     => <<<'HTML'
-<p>GreenPan Bistro er racletten til dig, der vil kunne mere end ost og grillmad. Pladen ovenpå kan vendes: den ene side er til at grille kød og grøntsager, den anden bruges til pandekager. Så kan aftenen starte med raclette og slutte med pandekager til dessert.</p>
-<p>Pladen har en keramisk non-stick-belægning med en ekstra slidstærk overflade, og den kan komme i opvaskemaskinen. Det gør oprydningen efter en lang middag langt mindre besværlig.</p>
+<p>Det kedelige ved raclette er tit, at gardinerne og sofaen dufter af stegt bacon dagen derpå. Severin RG 2379 er bygget til at tage noget af det problem: Et luftfilter sidder i selve apparatet og trækker røgen til sig, så der kommer mindre os og lugt ud i rummet.</p>
+<p>Det gør den til et godt bud, hvis I bor i lejlighed, har en åben køkken-alrumsløsning eller bare ikke vil lufte ud i en time efter maden. Ellers er det raclette, som du kender det, hvor alle laver deres egen mad ved bordet.</p>
 HTML,
-			'good'    => [ 'Raclette og pandekager på samme plade', 'Nem oprydning' ],
+			'good'    => [ 'Lejligheder og åbne køkkener', 'Dig, der ikke vil have madlugt i stuen' ],
 			'less'    => [ 'Dig, der vil holde prisen nede' ],
 		],
 		[

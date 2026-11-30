@@ -16,17 +16,18 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '8021098775184',
-			'price'   => 1699,
-			'name'    => 'Braun MQ9195XLI',
+			'ean'     => '4242005400577',
+			'price'   => 1149,
+			'name'    => 'Bosch Serie 6 ErgoMaster MSM6M871 1200 W',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Braun-stavblender med ActiveBlade-teknologi, der giver op til 60 % hurtigere ydeevne.',
+			'verdict' => 'Kraftig stavblender på 1200 W i rustfrit stål med tilbehør, der også kan snitte, rive, hakke og ælte.',
 			'why'     => <<<'HTML'
-<p>Braun er et af de største mærker inden for stavblendere. MQ9195XLI har ActiveBlade-teknologi, der giver op til 60 % hurtigere ydeevne og et finere resultat, og du kan vælge mellem forskellige hastigheder.</p>
+<p>Bosch ErgoMaster Serie 6 MSM6M871 er stavblenderen til dig, der vil have ét apparat til mange opgaver. Motoren på 1200 W er bygget til at klare hårde råvarer, så den ikke kun er til suppe, men også tåler de hårdere ingredienser.</p>
+<p>Det, der løfter den, er tilbehøret: Ud over at blende kan den snitte, rive, hakke og ælte, så den i mange køkkener kan tage over fra en lille foodprocessor. Grebet er ergonomisk formet, så den er rar at holde, også når der skal blendes længe.</p>
 HTML,
-			'good'    => [ 'Suppe, smoothies og mos', 'Dig, der bruger stavblenderen hver dag' ],
-			'less'    => [ 'Små budgetter' ],
+			'good'    => [ 'Dig, der vil have stavblender og minihakker i ét', 'Hårde råvarer og store portioner' ],
+			'less'    => [ 'Dig, der kun skal blende suppe en gang imellem' ],
 		],
 		[
 			'ean'     => '7610497620020',
@@ -55,17 +56,18 @@ HTML,
 			'less'    => [ 'Lange opgaver som store mængder mos' ],
 		],
 		[
-			'ean'     => '8021098003980',
-			'price'   => 599,
-			'name'    => 'Braun MQ55',
+			'ean'     => '8021098001306',
+			'price'   => 729,
+			'name'    => 'Braun MultiQuick 7 MQ7035IWH',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],
-			'verdict' => 'Stavblender på 1000 W med to hastigheder og turbofunktion.',
+			'verdict' => 'Stavblender på 1000 W med trinløs hastighed, som du styrer med ét tryk på knappen.',
 			'why'     => <<<'HTML'
-<p>Braun MQ55 har en motor på 1000 watt og to hastighedsindstillinger, herunder en turbofunktion, og klarer alt fra bløde puréer til hårdere ingredienser. Den er et godt valg til en hverdagsstavblender til en lav pris.</p>
+<p>Braun MultiQuick 7 MQ7035IWH giver meget stavblender for pengene. Motoren på 1000 W har kræfter nok til hverdagens suppe, mos, dressinger og smoothies.</p>
+<p>Hastigheden er trinløs og styres med knappen på håndtaget. Det gør det nemt at starte blødt, så det ikke sprøjter, og så give mere fart, når der er klumper tilbage.</p>
 HTML,
-			'good'    => [ 'Suppe og mos', 'Lavt budget' ],
-			'less'    => [ 'Dig, der vil have mange hastigheder' ],
+			'good'    => [ 'Suppe og mos', 'Dig, der vil styre farten med én hånd' ],
+			'less'    => [ 'Dig, der vil have mange tilbehørsdele' ],
 		],
 		[
 			'ean'     => '8003299446735',

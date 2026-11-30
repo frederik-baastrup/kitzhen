@@ -10,25 +10,26 @@ return [
 	'date'     => '2026-11-15 12:00:00',
 	'keyword'  => 'ølglas',
 	'title'    => 'Ølglas: Vores bud på de 5 bedste',
-	'excerpt'  => 'Det rigtige ølglas løfter både duft, skum og smag – uanset om du skænker en kold pilsner eller en mørk ale. Her er vores bud på de 5 bedste ølglas fra de butikker, vi samarbejder med, fra allround-sættet til glasset til hvedeøl.',
+	'excerpt'  => 'Det rigtige ølglas løfter både duft, skum og smag – uanset om du skænker en kold pilsner eller en mørk ale. Her er vores bud på de 5 bedste ølglas fra de butikker, vi samarbejder med, fra allround-glasset til glasset til stout.',
 	'more_cat' => 'servering',
 	'intro'    => <<<'HTML'
 <p>Øl smager faktisk forskelligt alt efter, hvad du drikker den af. Et godt ølglas samler duften, giver skummet plads og lader dig se farven, så den kolde pilsner føles friskere og den mørke ale mere fyldig. Derfor er det en lille investering, der gør en stor forskel, hver gang du åbner en flaske.</p>
-<p>Herunder får du vores bud på de 5 bedste ølglas lige nu: et alsidigt sæt til hele familien, et højt glas til pilsner, et tulipanglas til specialøl, et rummeligt glas til hvedeøl og et prisvenligt sæt med stilk. Nederst finder du en købsguide til form, størrelse og opvask.</p>
+<p>Herunder får du vores bud på de 5 bedste ølglas lige nu: et alsidigt allround-glas, et højt glas til pilsner, et tulipanglas til specialøl, et rummeligt glas til stout og et prisvenligt sæt med stilk. Nederst finder du en købsguide til form, størrelse og opvask.</p>
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '5709513253587',
-			'price'   => 269,
-			'name'    => 'Rosendahl Grand Cru ølglas 50 cl, 6 stk.',
+			'ean'     => '5709513353553',
+			'eans'    => [ '5709513353553', '5709513253587' ],
+			'price'   => 119,
+			'name'    => 'Rosendahl Grand Cru ølglas 50 cl, 2 stk.',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Seks høje tulipanglas på 50 cl, der klarer alt fra lys pilsner til mørk ale – og kan bruges til dessert.',
+			'verdict' => 'Højt tulipanglas på 50 cl, der klarer alt fra lys pilsner til mørk ale – og tåler opvaskemaskine.',
 			'why'     => <<<'HTML'
 <p>Har du kun plads til ét sæt ølglas i skabet, er Rosendahl Grand Cru et stærkt bud. Den høje tulipanform er bred nok forneden til at samle duften og smal nok foroven til at holde på skummet. Det gør glasset lige så velegnet til en lys pilsner som til en mørk ale, så du ikke behøver et glas til hver øltype.</p>
-<p>Hvert glas rummer 50 cl, så der er god plads til en hel flaske med skum på toppen. Du får seks glas i pakken – nok til en middag med venner. Designet er enkelt, så glassene passer ind ved siden af resten af Grand Cru-serien, og de kan også tage en lagdelt dessert, når øllen er drukket.</p>
+<p>Hvert glas rummer 50 cl og er 18 cm højt, så der er god plads til en hel flaske med skum på toppen. Glassene sælges to og to, så du kan købe lige så mange, som der plejer at sidde om bordet, og de tåler opvaskemaskine. Designet er enkelt, så de passer ind ved siden af resten af Grand Cru-serien.</p>
 HTML,
-			'good'    => [ 'Dig, der vil have ét glas til mange slags øl', 'Familier og middagsselskaber' ],
+			'good'    => [ 'Dig, der vil have ét glas til mange slags øl', 'Dig, der vil købe præcis det antal glas, du har brug for' ],
 			'less'    => [ 'Dig, der vil have et specialglas til én bestemt øltype' ],
 		],
 		[
@@ -60,18 +61,18 @@ HTML,
 			'less'    => [ 'Store selskaber – kun 2 glas pr. pakke' ],
 		],
 		[
-			'ean'     => '4003322247234',
-			'price'   => 303,
-			'name'    => 'Spiegelau Craft American Wheat ølglas 75 cl, 4 stk.',
-			'role'    => 'Bedst til hvedeøl',
+			'ean'     => '4003322249368',
+			'price'   => 442,
+			'name'    => 'Spiegelau Craft Stout ølglas 60 cl, 4 stk.',
+			'role'    => 'Bedst til stout',
 			'reviews' => [],
-			'verdict' => 'Rummeligt glas på 0,75 liter til weissbier og hvedeøl – med plads til det store, luftige skum.',
+			'verdict' => 'Rummeligt glas på 60 cl, udviklet sammen med stoutbryggerier til at få de rige aromaer i mørk øl frem.',
 			'why'     => <<<'HTML'
-<p>Hvedeøl skummer mere end de fleste andre øl, og det kræver et glas med god plads. Spiegelau Craft American Wheat rummer 0,75 liter, så en hel flaske weissbier kan komme i glasset med en flot, høj skumkrone ovenpå. Glasset er en del af Spiegelaus Craft-serie, der er formet til bestemte øltyper.</p>
-<p>Du får fire glas i pakken, så det er et godt startsæt, hvis du og vennerne holder af en kold hvedeøl om sommeren. Den høje form viser også den uklare, gyldne farve frem, som er en stor del af oplevelsen ved netop denne øltype.</p>
+<p>Stout og porter er fyldt med ristede noter af kaffe, chokolade og karamel, og et almindeligt glas lader meget af det gå tabt. Spiegelau har formet Craft Stout-glasset i samarbejde med bryggerier, der laver netop den øltype, så duft og smag bliver ført op mod næse og mund.</p>
+<p>Med 60 cl er der plads til en hel flaske og den tætte, cremede skumkrone, som hører stout til. Du får fire glas i pakken, så det er et godt valg, hvis du og vennerne holder af mørk øl i vinterhalvåret – eller som gave til den, der brygger selv.</p>
 HTML,
-			'good'    => [ 'Weissbier og hvedeøl', 'Dig, der vil hælde hele flasken i på én gang' ],
-			'less'    => [ 'Små øl på 33 cl, der ser fortabte ud i det store glas' ],
+			'good'    => [ 'Stout, porter og andre mørke øl', 'Dig, der vil have et glas lavet til én øltype' ],
+			'less'    => [ 'Lys pilsner og lager' ],
 		],
 		[
 			'ean'     => '5722009161814',

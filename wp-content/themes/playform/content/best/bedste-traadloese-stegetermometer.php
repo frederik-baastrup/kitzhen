@@ -10,25 +10,25 @@ return [
 	'date'     => '2026-11-10 10:00:00',
 	'keyword'  => 'trådløst stegetermometer',
 	'title'    => 'Trådløst stegetermometer: Vores bud på de 5 bedste',
-	'excerpt'  => 'Med et trådløst stegetermometer følger du kødets temperatur på mobilen, mens du hygger med gæsterne. Her er vores bud på de 5 bedste trådløse stegetermometre fra de butikker, vi samarbejder med – med Bluetooth, wifi og op til fire prober.',
+	'excerpt'  => 'Med et trådløst stegetermometer følger du kødets temperatur på mobilen, mens du hygger med gæsterne. Her er vores bud på de 5 bedste trådløse stegetermometre fra de butikker, vi samarbejder med – fra enkle Bluetooth-modeller til termometre med op til fire prober.',
 	'more_cat' => 'stegetermometer',
 	'intro'    => <<<'HTML'
 <p>En flankesteg, en kalkun eller en tyk ribeye kan blive tør på få minutter, hvis du rammer forbi. Et trådløst stegetermometer fjerner gætteriet: Du stikker proben i kødet, lukker låget på grillen eller ovnen og følger kernetemperaturen på mobilen eller en modtager. Så kan du gå fra grillen, dække bord eller sidde med gæsterne og alligevel tage kødet af i det rigtige øjeblik.</p>
-<p>Herunder er vores bud på de 5 bedste trådløse stegetermometre hos de butikker, vi samarbejder med, lige nu – fra et enkelt Bluetooth-termometer med to målenåle til modeller med wifi, basestation og fire prober. Nederst finder du en købsguide til rækkevidde, antal prober og app.</p>
+<p>Herunder er vores bud på de 5 bedste trådløse stegetermometre hos de butikker, vi samarbejder med, lige nu – fra et enkelt Bluetooth-termometer med to målenåle til en model med fire prober. Nederst finder du en købsguide til rækkevidde, antal prober og app.</p>
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '6975723610215',
-			'price'   => 599,
-			'name'    => 'Typhur Sync One trådløst stegetermometer',
+			'ean'     => '5700002084248',
+			'price'   => 637,
+			'name'    => 'Witt by CookPerfect trådløst stegetermometer',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Trådløst stegetermometer med både Bluetooth 5.3 og wifi og en intelligent basestation.',
+			'verdict' => 'Trådløst stegetermometer med fem sensorer i proben, så det ikke kun er spidsen, der måler.',
 			'why'     => <<<'HTML'
-<p>Typhur Sync One giver dig fuld kontrol over stegen, uanset om du står ved grillen, i køkkenet eller sidder i sofaen. Termometeret kombinerer Bluetooth 5.3 og wifi, så du kan følge temperaturen, også når du er længere væk fra maden.</p>
-<p>Med til termometeret hører en intelligent basestation, som binder det hele sammen. Det gør Sync One til et godt bud, hvis du vil have den frihed, et moderne trådløst termometer giver, uden at betale for flere prober, end du har brug for. Til den søndagsstegte kylling eller weekendens bøffer er én probe ofte nok.</p>
+<p>Et almindeligt stegetermometer måler kun der, hvor spidsen af nålen sidder. Rammer du lidt ved siden af midten, kan kødet nå for langt eller være for råt i kernen. Witt by CookPerfect har i stedet fem sensorer fordelt i proben, så målingen bliver mere sikker, også selvom du ikke rammer det helt præcise sted.</p>
+<p>Proben er trådløs, så der er ingen ledning, der skal klemmes ind under grilllåget eller ovnlågen. Det gør termometeret til et godt allround-valg til søndagsstegen i ovnen, den tykke ribeye på grillen og alt derimellem.</p>
 HTML,
-			'good'    => [ 'Dig, der vil have wifi og Bluetooth', 'Ovn og grill' ],
+			'good'    => [ 'Dig, der vil ramme kernetemperaturen sikkert', 'Ovn og grill' ],
 			'less'    => [ 'Flere stykker kød på én gang' ],
 		],
 		[

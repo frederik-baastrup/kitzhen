@@ -31,19 +31,18 @@ HTML,
 			'less'    => [ 'Dig, der også mangler en vakuumpakker' ],
 		],
 		[
-			'ean'     => '5712162100102',
-			'price'   => 999,
-			'name'    => 'Steba sous vide-sæt med vakuumpakker',
+			'ean'     => '5712162100003',
+			'price'   => 1925,
+			'name'    => 'Steba SV80 WiFi sous vide-stav + Caso VC 200 vakuumpakker',
 			'role'    => 'Bedst startsæt',
 			'reviews' => [],
-			'verdict' => 'Stebas SV60-stav, Caso VC10-vakuumpakker og 10 poser i én kasse – du kan gå i gang samme dag.',
+			'verdict' => 'Stebas wifi-stav og en fuldautomatisk vakuumpakker fra Caso i ét sæt – alt, du skal bruge for at komme i gang.',
 			'why'     => <<<'HTML'
-<p>Dette sæt er den nemme vej ind i sous vide. Du får både en Steba SV60-cirkulator og en Caso VC10-vakuumpakker, så du ikke skal finde ud af, hvad der passer sammen. Det er oplagt til dig, der er ny i sous vide, men også erfarne madglade får et solidt udstyr.</p>
-<p>Cirkulatoren viser med farvet lys, hvor langt du er: blåt, mens vandet varmes op, grønt, mens maden tilberedes, og rødt, når den er klar. Den sættes nemt fast på en gryde eller pande og fordeler varmen jævnt, så kødet bliver ens hele vejen igennem.</p>
-<p>Vakuumpakkeren suger luften ud af posen, så smagen bliver i maden under den lange tilberedning – og madvarer i vakuum holder sig længere i køleskabet. Der følger 10 vakuumposer på 20 × 30 cm med. Delene tåler ikke opvaskemaskine.</p>
+<p>Det, der stopper mange fra at prøve sous vide, er, at det kræver to apparater: en stav, der holder vandbadet på den rigtige temperatur, og en vakuumpakker, der lukker maden ind i posen. Dette sæt giver dig begge dele på én gang, så du ikke selv skal finde ud af, hvad der passer sammen.</p>
+<p>Staven er Steba SV80 WiFi, som holder temperaturen nøjagtig i op til 99 timer, og som du kan styre over wifi – også når du har sat dig i sofaen. Bemærk, at wifi-forbindelsen kun virker på et 2,4 GHz-netværk. Caso VC 200 er en fuldautomatisk vakuumpakker, der forsegler råvarerne, så de er klar til vandbadet.</p>
 HTML,
-			'good'    => [ 'Begyndere', 'Dig uden vakuumpakker', 'Dig, der vil se status med et blik' ],
-			'less'    => [ 'Dig, der allerede har en vakuumpakker' ],
+			'good'    => [ 'Begyndere', 'Dig uden vakuumpakker', 'Dig, der vil styre staven fra telefonen' ],
+			'less'    => [ 'Dig, der allerede har en vakuumpakker', 'Routere, der kun sender på 5 GHz' ],
 		],
 		[
 			'ean'     => '4011833303165',

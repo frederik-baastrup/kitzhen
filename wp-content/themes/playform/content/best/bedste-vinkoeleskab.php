@@ -15,7 +15,7 @@ return [
 	'more_cat' => 'vinkoeleskab',
 	'intro'    => <<<'HTML'
 <p>Vin har det bedst, når den får lov at ligge i fred: samme temperatur hele tiden, ingen sol og ingen rystelser. Det almindelige køleskab er for koldt til rødvinen, og stuen er for varm. Et vinkøleskab løser begge dele – og så har du altid en flaske hvidvin, der er klar til at blive skænket.</p>
-<p>Herunder er vores bud på de 5 bedste vinkøleskabe lige nu. Vi har spredt valgene over størrelser og prisklasser: et lille skab til de første 12 flasker, et kompakt skab med to zoner, et større skab til samlingen, et smalt skab til indbygning under bordpladen og et stort skab til højskabet i køkkenet. Nederst finder du en købsguide til zoner, placering og støj.</p>
+<p>Herunder er vores bud på de 5 bedste vinkøleskabe lige nu. Vi har spredt valgene over størrelser og prisklasser: et lille skab til de første 12 flasker, et kompakt skab med to zoner, et større skab til samlingen, et skab til indbygning med to zoner og et stort skab til højskabet i køkkenet. Nederst finder du en købsguide til zoner, placering og støj.</p>
 HTML,
 	'picks'    => [
 		[
@@ -61,18 +61,18 @@ HTML,
 			'less'    => [ 'Indbygning i køkkenet' ],
 		],
 		[
-			'ean'     => '4242005265480',
-			'price'   => 7790,
-			'name'    => 'Bosch Serie 6 KUW20VHF0 vinkøleskab',
+			'ean'     => '4242005196135',
+			'price'   => 9990,
+			'name'    => 'Bosch Serie 6 KUW21AHG0 vinkøleskab',
 			'role'    => 'Bedst til indbygning',
 			'reviews' => [],
-			'verdict' => 'Smalt vinkøleskab til indbygning under bordpladen – kun 30 cm bredt, med plads til 21 flasker og lyd på 38 dB(A).',
+			'verdict' => 'Vinkøleskab til indbygning med plads til 44 flasker og to zoner, som hver stilles mellem 5 og 20 °C.',
 			'why'     => <<<'HTML'
-<p>Vil du have vinen med ind i selve køkkenet, er Bosch KUW20VHF0 bygget til det. Det sidder under bordpladen og passer i en niche på kun 30 cm, så det kan finde plads ved siden af opvaskemaskinen eller for enden af et skabsforløb. Alligevel er der plads til 21 flasker.</p>
-<p>Skabet har én zone, som du stiller fra 5 til 20 grader. Glasdøren har tre lag glas med UV-filter, kan hængsles om og har lås. LED-lyset kan dæmpes og har en præsentationsindstilling, der fremhæver flaskerne. Med 38 dB(A) er det et af de mere stille skabe her – fint i et åbent køkken.</p>
+<p>Vil du have vinen med ind i selve køkkenet, er Bosch KUW21AHG0 lavet til at blive bygget ind, så det glider sammen med skabene i stedet for at stå frit på gulvet. Der er plads til op til 44 flasker, hvilket rækker til en pæn samling og ikke kun til de næste par middage.</p>
+<p>Skabet har to zoner, som du indstiller hver for sig mellem 5 og 20 °C. Så kan rødvinen ligge lidt lunere, mens hvidvinen og bobler holdes kølige og klar til at blive skænket. Mål nichen i dit køkken, før du bestiller, så du er sikker på, at skabet passer.</p>
 HTML,
-			'good'    => [ 'Det nye køkken eller køkkenrenoveringen', 'Åbne køkkener, hvor støj betyder noget' ],
-			'less'    => [ 'Dig, der vil have to zoner', 'Dig, der vil have skabet stående frit' ],
+			'good'    => [ 'Det nye køkken eller køkkenrenoveringen', 'Rødvin og hvidvin i samme skab' ],
+			'less'    => [ 'Dig, der vil have skabet stående frit', 'Mindre budgetter' ],
 		],
 		[
 			'ean'     => '9005382278956',

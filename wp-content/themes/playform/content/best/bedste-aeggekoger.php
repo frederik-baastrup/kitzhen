@@ -44,17 +44,18 @@ HTML,
 			'less'    => [ 'Familier, der koger mange æg ad gangen' ],
 		],
 		[
-			'ean'     => '4008146036736',
-			'name'    => 'Severin Æggekoger 1-6 æg',
-			'role'    => 'Bedst elektronisk styring',
+			'ean'     => '5708642067317',
+			'price'   => 260,
+			'name'    => 'OBH 6731 Æggekoger til 6 æg',
+			'role'    => 'Bedst til 6 æg med timer',
 			'reviews' => [],
-			'verdict' => 'Sort æggekoger til op til 6 æg med elektronisk styring og LED-lys, hvor du selv vælger, hvor hårde æggene skal være.',
+			'verdict' => 'Æggekoger til op til 6 æg med timer, hvor du vælger blød-, mellem- eller hårdkogt, og et signal, når æggene er færdige.',
 			'why'     => <<<'HTML'
-<p>Severins æggekoger til 1–6 æg er et godt valg til familien, der vil kunne skrue på resultatet. Den elektroniske styring lader dig vælge, hvor hårdkogte æggene skal være, og du måler bare vandet op i det medfølgende glas.</p>
-<p>Designet er sort med LED-belysning, så den ser moderne ud på køkkenbordet. Med plads til seks æg klarer den morgenmaden til hele familien eller en portion æg til frokosten i én omgang. Er I færre, findes den også i en mindre udgave til 1–3 æg.</p>
+<p>OBH 6731 er et solidt mellemvalg til familien, der spiser æg flere ad gangen. Der er plads til seks æg, og i stedet for kun at styre resultatet med vandmængden har den en timerfunktion, hvor du vælger, om æggene skal være blød-, mellem- eller hårdkogte.</p>
+<p>Når tiden er gået, lyder et signal, så du kan dække bord eller smøre madpakker imens. Det gør det lettere at få samme resultat morgen efter morgen, også når der kun skal koges et par æg.</p>
 HTML,
-			'good'    => [ 'Familier med op til seks personer', 'Dig, der vil vælge hårdhed elektronisk' ],
-			'less'    => [ 'Dig, der vil have stål i stedet for plast' ],
+			'good'    => [ 'Familier med op til seks personer', 'Dig, der vil vælge hårdhed på forhånd' ],
+			'less'    => [ 'Små husstande, hvor 3 pladser er nok' ],
 		],
 		[
 			'ean'     => '5712087100508',

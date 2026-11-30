@@ -16,25 +16,10 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '8017709149963',
-			'price'   => 16490,
-			'name'    => 'Smeg SCB92MX8 gaskomfur 90 cm',
-			'role'    => 'Bedst samlet',
-			'reviews' => [],
-			'verdict' => 'Fem gasblus og to elektriske ovne på 70 og 35 liter – laver du steg og kage samtidig.',
-			'why'     => <<<'HTML'
-<p>Smeg SCB92MX8 er gaskomfuret til dig, der laver meget mad og ofte har gæster. På toppen er fem gasblus fra 1 til 3,5 kW, og to af dem varmer ekstra hurtigt op. Flammen tænder automatisk, og gryderne står trygt på kraftige riste af støbejern.</p>
-<p>Under blussene sidder to elektriske ovne. Den store på 70 liter har varmluft, grill, rotisserie, eco-tilstand og optøning og når op på 260 grader. Den lille på 35 liter har over- og undervarme og klarer kagen, mens stegen passer sig selv ved siden af. Timeren giver lyd, når maden er klar.</p>
-<p>Rengøringen er gjort let: Vapor Clean løsner fedt og fastbrændte rester, så du blot tørrer efter med en klud. Ovnlågen har tre lag glas, og de to inderste kan tages af og vaskes. Komfuret fås til flaskegas, bygas og naturgas.</p>
-HTML,
-			'good'    => [ 'Store familier og madentusiaster', 'Dig, der bager og steger på samme tid', 'Køkkener med plads til 90 cm' ],
-			'less'    => [ 'Små køkkener', 'Den lille ovn har ikke varmluft' ],
-		],
-		[
 			'ean'     => '8056772401431',
 			'price'   => 14695,
 			'name'    => 'La Germania Prima RIS95C61BX',
-			'role'    => 'Godt alternativ',
+			'role'    => 'Bedst samlet',
 			'reviews' => [],
 			'verdict' => 'Fem brændere med wokblus og én stor ovn på 85 liter med varmluft – plads til flere retter ad gangen.',
 			'why'     => <<<'HTML'
@@ -44,6 +29,20 @@ HTML,
 HTML,
 			'good'    => [ 'Mange gryder på én gang', 'Wok ved høj varme', 'Store retter i én stor ovn' ],
 			'less'    => [ 'Dig, der vil have to ovne' ],
+		],
+		[
+			'ean'     => '8017709321666',
+			'price'   => 16995,
+			'name'    => 'Smeg C6GMX2 gaskomfur',
+			'role'    => 'Bedst til gryder i alle størrelser',
+			'reviews' => [],
+			'verdict' => 'Gaskomfur med fire brændere fra simring til kraftig stegning, tunge støbejernsriste og automatisk gnisttænding.',
+			'why'     => <<<'HTML'
+<p>Smeg C6GMX2 er til dig, der vil have den direkte kontrol, som kun gas giver, og et robust kogeareal, der kan tage en travl hverdag. De fire brændere dækker hele spændet fra en lav flamme til sovsen, der skal simre, til fuld varme under stegepanden.</p>
+<p>Ristene er i tungt støbejern, så selv store gryder og en fyldt suppegryde står stabilt. Blussene tænder med automatisk gnist, så du ikke skal have tændstikker eller en gastænder liggende ved komfuret.</p>
+HTML,
+			'good'    => [ 'Dig, der laver mad på gas hver dag', 'Store og tunge gryder' ],
+			'less'    => [ 'Dig, der vil have fem blus og en wokbrænder' ],
 		],
 		[
 			'ean'     => '5709708234469',

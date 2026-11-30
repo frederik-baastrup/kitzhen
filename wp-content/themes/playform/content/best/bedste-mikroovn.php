@@ -30,16 +30,18 @@ HTML,
 			'less'    => [ 'Dig, der kun skal varme kaffe og rester' ],
 		],
 		[
-			'ean'     => '9355973001198',
-			'price'   => 2299,
-			'name'    => 'Sage The Compact Wave',
+			'ean'     => '8003437860706',
+			'eans'    => [ '8003437860706', '8003437860713' ],
+			'price'   => 1999,
+			'name'    => 'Whirlpool MCP 345 mikroovn 25 liter',
 			'role'    => 'Nemmest at bruge',
 			'reviews' => [],
-			'verdict' => 'Brugervenlig mikroovn på 25 liter med one-touch knapper og 12 forudindstillede programmer.',
+			'verdict' => 'Fritstående mikroovn på 25 liter med digital skærm, seks effekttrin, timer og hurtigstart.',
 			'why'     => <<<'HTML'
-<p>Sage Compact Wave er lavet til at være nem. Den kan opvarme, optø og smelte, har one-touch knapper, en låge, der er nem at lukke, 12 forudindstillede programmer og en kapacitet på 25 liter.</p>
+<p>Whirlpool MCP 345 er til dig, der bare vil have en mikroovn, som er let at forstå. Du indstiller alt på et overskueligt kontrolpanel med digital skærm, og med hurtigstart kommer kaffen eller resterne ind og i gang med et enkelt tryk.</p>
+<p>Der er seks effekttrin op til 800 W og en timer, så du kan skrue ned til optøning eller blid opvarmning og op, når det skal gå hurtigt. Med 25 liter er der plads til en almindelig tallerken eller et mindre fad.</p>
 HTML,
-			'good'    => [ 'Dig, der vil have en enkel mikroovn med gode programmer' ],
+			'good'    => [ 'Dig, der vil have en enkel mikroovn uden mange menuer', 'Opvarmning og optøning i hverdagen' ],
 			'less'    => [ 'Dig, der vil have grill og varmluft' ],
 		],
 		[

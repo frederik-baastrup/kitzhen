@@ -74,15 +74,16 @@ HTML,
 			'less'    => [ 'Dig, der vil have en elektrisk kværn' ],
 		],
 		[
-			'ean'     => '4006528020045',
-			'price'   => 374,
-			'name'    => 'Zassenhaus Berlin peberkværn 24 cm, bøg',
+			'ean'     => '4006528020434',
+			'eans'    => [ '4006528020434', '4006528020243', '4006528020144', '4006528020045' ],
+			'price'   => 419,
+			'name'    => 'Zassenhaus Berlin peberkværn 24 cm',
 			'role'    => 'Bedst til spisebordet',
 			'reviews' => [],
 			'verdict' => 'Høj klassisk peberkværn i bøgetræ med keramisk kværnværk, der er let at justere.',
 			'why'     => <<<'HTML'
 <p>Berlin er Zassenhaus' mest populære serie, og den høje udgave på 24 cm er kværnen til dig, der godt kan lide, at peberkværnen går rundt om bordet. Den lange krop i bøgetræ giver et godt greb og plads til mange peberkorn, så du ikke skal fylde op hver uge.</p>
-<p>Indeni sidder et kværnværk i keramik, og grovheden er nem at justere, så du kan gå fra fint støv til grove stykker. Bøgetræet giver et lyst, klassisk udtryk, der passer til både hverdagsbordet og den lange middag.</p>
+<p>Indeni sidder et kværnværk i keramik, og grovheden er nem at justere, så du kan gå fra fint støv til grove stykker. Den klassiske form passer til både hverdagsbordet og den lange middag.</p>
 HTML,
 			'good'    => [ 'Store middage og familier', 'Dig, der kan lide en klassisk, høj kværn' ],
 			'less'    => [ 'Små køkkener med lidt skabsplads' ],

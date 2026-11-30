@@ -7,28 +7,27 @@ defined( 'ABSPATH' ) || exit;
 return [
 	'slug'     => 'bedste-bagestaal',
 	'date'     => '2023-09-07 11:06:36',
-	'title'    => 'Bagestål: Vores bud på de 5 bedste',
-	'excerpt'  => 'Et bagestål giver sprøde pizzaer og brød med skorpe i en almindelig ovn – og knækker ikke som en pizzasten. Her er vores bud på de 5 bedste.',
+	'title'    => 'Bagestål: Vores bud på de 4 bedste',
+	'excerpt'  => 'Et bagestål giver sprøde pizzaer og brød med skorpe i en almindelig ovn – og knækker ikke som en pizzasten. Her er vores bud på de 4 bedste.',
 	'more_cat' => 'pizzasten',
 	'intro'    => <<<'HTML'
 <p>Et bagestål – eller pizzastål – er en tyk stålplade, du lægger i ovnen. Stål leder varmen hurtigere end sten, så pizzabunden bliver sprød, og brødet får en flot skorpe, selvom en almindelig ovn ikke bliver lige så varm som en pizzaovn. Og i modsætning til en pizzasten kan stålet ikke knække.</p>
-<p>Herunder er vores bud på de 5 bedste bagestål fra de butikker, vi samarbejder med, lige nu.</p>
+<p>Herunder er vores bud på de 4 bedste bagestål fra de butikker, vi samarbejder med, lige nu.</p>
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '7350100570020',
-			'price'   => 629,
-			'name'    => 'Gourmetstål Classic pizzastål',
+			'ean'     => '7350101312131',
+			'price'   => 599,
+			'name'    => 'Kockums Jernverk Bage-/pizzastål opfoldet 37 x 33 cm',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Et solidt 1 cm tykt stål på 33 × 37 cm, der giver sprød bund i både ovn og grill – med 20 års funktionsgaranti.',
+			'verdict' => 'Rektangulært bagestål i svensk kulstofstål med 3 cm høj, opfoldet kant – til ovn, grill, bål og alle typer kogeplader.',
 			'why'     => <<<'HTML'
-<p>Gourmetstål Classic er det oplagte valg, hvis du vil bage pizza som i en rigtig pizzeria hjemme i din egen ovn. Pladen gør det samme som en pizzasten, men er lavet af varmvalset stål, så den tåler store temperaturudsving uden at knække. Du kan bruge den både i ovnen og på grillen.</p>
-<p>Med en tykkelse på 1 cm og en vægt på 9 kg rummer stålet masser af varme. Det betyder, at bunden bliver sprød, og at du kan bage den ene pizza efter den anden uden lang ventetid. Fladen på 33 × 37 cm giver plads til en god familiepizza eller et stort brød.</p>
-<p>I kassen ligger et opskriftshæfte og en plejevejledning, så du kommer godt fra start. Stålet skal vaskes i hånden, og Gourmetstål giver 20 års funktionsgaranti.</p>
+<p>Den opfoldede udgave fra Kockums Jernverk er vores bedste bud, fordi den kan så meget mere end en flad plade. Den er lavet i Sverige af kulstofstål og måler 33 × 37 cm, så der er plads til en stor pizza eller et aflangt brød, og kanten på 3 cm gør den til en slags bradepande i stål.</p>
+<p>Kanten holder på olie og stegesky, så du kan bruge stålet til grøntsager, kød eller smashburgers uden at det løber ud over ovnen. Det fungerer i ovnen, på grillen, over åben ild og på alle typer kogeplader – også induktion. Som andet kulstofstål skal det tørres og smøres let med olie efter brug.</p>
 HTML,
-			'good'    => [ 'Dig, der bager mange pizzaer i træk', 'Pizza og brød i ovnen og på grillen', 'Dig, der vil have noget, der holder' ],
-			'less'    => [ 'Dig, der skal løfte den ofte (9 kg)', 'Skal vaskes i hånden' ],
+			'good'    => [ 'Dig, der vil bruge stålet til mere end pizza', 'Store pizzaer og aflange brød', 'Ovn, grill, bål og kogeplade' ],
+			'less'    => [ 'Dig, der vil skubbe pizzaen af fra alle sider – kanten er i vejen' ],
 		],
 		[
 			'ean'     => '7350101311721',
@@ -74,21 +73,6 @@ HTML,
 HTML,
 			'good'    => [ 'Dig, der bager meget brød og mange boller', 'Dig, der vil have et dansk produkt', 'Ovn og grill' ],
 			'less'    => [ 'Dig, der vil have et tykkere stål end 6 mm' ],
-		],
-		[
-			'ean'     => '7350101114728',
-			'price'   => 199,
-			'name'    => 'Mareld pizzastål 37 x 33 cm',
-			'role'    => 'Til pizza og smashburgers',
-			'reviews' => [],
-			'verdict' => 'Kraftig valset stålplade på 6 mm og 37 × 33 cm til ovn og grill – også til sprøde smashburgers.',
-			'why'     => <<<'HTML'
-<p>Mareld pizzastål er en enkel vej til pizza med sprød bund og luftig kant derhjemme. Den kraftige valsede plade er 6 mm tyk og giver en jævn, høj varme, uanset om du lægger den i ovnen eller på grillen.</p>
-<p>Fladen på 37 × 33 cm giver plads til en god pizza, og med 5,5 kg er den til at håndtere. Stålet er ikke kun til pizza: Det er også oplagt til smashburgers med en sprød stegeskorpe. Til dem skal stålet være 250–290 °C, når kødbollen rammer pladen.</p>
-<p>Varm stålet op på maks. i 40–60 minutter, før du bager. Vil du kende temperaturen præcist, kan du måle den med et IR-termometer. Der følger 3 års garanti med.</p>
-HTML,
-			'good'    => [ 'Dig, der også vil lave smashburgers', 'Ovn og grill', 'Dig, der vil i gang uden at bruge mange penge' ],
-			'less'    => [ 'Dig, der vil have det tykkeste stål til mange pizzaer i træk' ],
 		],
 	],
 	'guide'    => <<<'HTML'

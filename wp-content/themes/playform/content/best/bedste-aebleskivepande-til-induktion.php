@@ -30,17 +30,17 @@ HTML,
 			'less'    => [ 'Opvaskemaskinen' ],
 		],
 		[
-			'ean'     => '7350011670574',
-			'price'   => 389,
-			'name'    => 'Carl Victor Gold æbleskivepande 21 cm',
-			'role'    => 'Bedst til prisen',
+			'ean'     => '7350013822117',
+			'price'   => 549,
+			'name'    => 'Carl Victor æbleskivepande 21 cm',
+			'role'    => 'Med bred bund',
 			'reviews' => [],
-			'verdict' => 'Æbleskivepande i støbejern til gyldne æbleskiver – billigere end Carl Victors klassiske model.',
+			'verdict' => 'Æbleskivepande i støbejern med en bund på 22 cm i diameter, der fordeler varmen jævnt over hullerne.',
 			'why'     => <<<'HTML'
-<p>Carl Victor Gold er også i støbejern. Den giver æbleskiver, der er gyldne i kanten og bløde i midten – støbejern er netop det materiale, der egner sig bedst til æbleskiver.</p>
-<p>Den er billigere end den klassiske model og et godt valg, hvis du kun bager æbleskiver i december.</p>
+<p>Carl Victors anden æbleskivepande er også lavet af støbejern og er dermed magnetisk. Bunden måler 22 cm i diameter, og støbejernet fordeler varmen, så de yderste huller ikke halter langt efter dem i midten.</p>
+<p>En bred bund får mest ud af en stor kogezone på induktionspladen. Vælg den, hvis du har en kogezone i den størrelse og vil have æbleskiver, der bliver bagt lige meget hele vejen rundt.</p>
 HTML,
-			'good'    => [ 'Julens æbleskiver', 'Induktion' ],
+			'good'    => [ 'Store kogezoner på induktion', 'Jævnt bagte æbleskiver' ],
 			'less'    => [ 'Opvaskemaskinen' ],
 		],
 	],

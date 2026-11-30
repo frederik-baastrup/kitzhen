@@ -12,7 +12,7 @@ return [
 	'more_cat' => 'gryde',
 	'intro'    => <<<'HTML'
 <p>En suppegryde er den store gryde i køkkenet – til suppe, fond, pasta, kartofler til mange og gryderetter, der skal række til flere dage. Den skal være stor nok, have en bund, der fordeler varmen, og håndtag, der er gode at løfte i, når gryden er fuld.</p>
-<p>Herunder er vores bud på de 5 bedste suppegryder fra de butikker, vi samarbejder med – fra 6,5 til 14,5 liter.</p>
+<p>Herunder er vores bud på de 5 bedste suppegryder fra de butikker, vi samarbejder med – fra 6 til 14,5 liter.</p>
 HTML,
 	'picks'    => [
 		[
@@ -31,17 +31,17 @@ HTML,
 			'less'    => [ 'Låg medfølger ikke', 'Små skabe' ],
 		],
 		[
-			'ean'     => '5706631257817',
-			'price'   => 569,
-			'name'    => 'Eva Trio gryde 6,5 liter, rustfrit stål',
+			'ean'     => '7317931420603',
+			'price'   => 572,
+			'name'    => 'G.R.Y.M gryde 6 liter, rustfrit stål',
 			'role'    => 'Lidt mindre',
 			'reviews' => [],
-			'verdict' => 'Den mindre storebror i Eva Trio-serien: 6,5 liter i rustfrit stål til suppe, gryderetter og kartofler.',
+			'verdict' => 'Gryde på 6 liter bygget i tre lag – kobber, aluminium og rustfrit stål – til suppe og gryderetter i familiestørrelse.',
 			'why'     => <<<'HTML'
-<p>Er 10 liter mere, end du får brugt til hverdag, er Eva Trio på 6,5 liter et godt bud. Den rummer stadig en ordentlig portion suppe eller en gryderet til familien, men fylder mindre på komfuret og i skabet. Den kan lige så godt bruges til kartofler, pasta og grøntsager.</p>
-<p>Gryden er i rustfrit stål og bygger på Ole Palsbys klassiske Eva Trio-design, så den passer ind ved siden af den store udgave og de andre gryder fra serien.</p>
+<p>Er 10 liter mere, end du får brugt til hverdag, er en gryde på 6 liter et godt kompromis. Den rummer en ordentlig portion suppe, chili eller kartofler til familien, men fylder mindre på komfuret og i skabet end de helt store gryder.</p>
+<p>G.R.Y.M-gryden er lavet efter et trelagsprincip: kobber, aluminium og yderst rustfrit stål. Kobber og aluminium leder varmen godt ud i gryden, mens stålet giver en robust overflade, der er nem at holde pæn. Det giver en jævn varme, så maden ikke så let sætter sig fast i bunden.</p>
 HTML,
-			'good'    => [ 'Familier til hverdag', 'Dig, der allerede har andre Eva Trio-gryder' ],
+			'good'    => [ 'Familier til hverdag', 'Suppe og gryderetter' ],
 			'less'    => [ 'Fond og store portioner til mange gæster' ],
 		],
 		[

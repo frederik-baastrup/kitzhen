@@ -31,19 +31,18 @@ HTML,
 			'less'    => [ 'Dig, der vil have en lille og let kværn' ],
 		],
 		[
-			'ean'     => '4260113437490',
-			'price'   => 1879,
-			'name'    => 'Comandante MK4',
+			'ean'     => '8017790001058',
+			'price'   => 1469,
+			'name'    => 'Eppicotispai Colombia kaffekværn',
 			'role'    => 'Bedst manuel',
 			'reviews' => [],
-			'verdict' => 'Robust håndkværn med præcist kværnhjul, der maler til alle bryggemetoder – kompakt og smuk i træ.',
+			'verdict' => 'Gammeldags håndkværn med sving på siden og konisk kværn, der maler bønnerne skånsomt.',
 			'why'     => <<<'HTML'
-<p>Comandante MK4 er håndkværnen til dig, der nyder ritualet omkring en god kop kaffe. Du drejer selv bønnerne igennem, og det giver dig fuld kontrol over resultatet – helt uden motorstøj.</p>
-<p>Hjertet er et kværnhjul med et gennemtænkt design, der knuser bønnerne med stor præcision. Derfor kan du bruge den til alle bryggemetoder, fra fin espresso til grov stempelkande. Kværnen er robust bygget og laver kaffe af høj kvalitet dag efter dag.</p>
-<p>Med 15 cm i højden og 6 cm i diameter fylder den næsten ingenting og kan sagtens komme med i sommerhuset eller på tur. Denne udgave er i Virginia Walnut, og den fås også i American Cherry og Liquid Amber.</p>
+<p>Eppicotispai Colombia er for dig, der godt kan lide, at kaffen tager et øjeblik. Du kommer bønnerne i toppen og drejer selv håndtaget på siden – helt uden ledning og motorstøj, så den også kan bruges tidligt om morgenen uden at vække nogen.</p>
+<p>Inden i sidder en konisk kværn, som knuser bønnerne i stedet for at hakke dem, og som går skånsomt til værks, så aromaen bliver i kaffen. Det klassiske udseende gør, at den lige så godt kan stå fremme på hylden som gemmes væk i et skab.</p>
 HTML,
-			'good'    => [ 'Filterkaffe og pour over', 'Rejser, sommerhus og camping', 'Dig, der vil have en stille kværn' ],
-			'less'    => [ 'Store mængder kaffe hver morgen – den drejes med hånden' ],
+			'good'    => [ 'Dig, der vil have en stille kværn', 'Filterkaffe og stempelkande', 'Klassisk udseende i køkkenet' ],
+			'less'    => [ 'Store mængder kaffe hver morgen – den drejes med hånden', 'Dig, der skal have en kværn med på tur' ],
 		],
 		[
 			'ean'     => '5722000336525',
@@ -60,8 +59,9 @@ HTML,
 			'less'    => [ 'Dig, der vil finjustere til espresso helt ned i detaljen' ],
 		],
 		[
-			'ean'     => '9312432029797',
-			'price'   => 1979,
+			'ean'     => '9355973007398',
+			'eans'    => [ '9355973007398', '9312432029797' ],
+			'price'   => 1984,
 			'name'    => 'Sage Smart Grinder Pro BCG820',
 			'role'    => 'Bedst med display',
 			'reviews' => [],

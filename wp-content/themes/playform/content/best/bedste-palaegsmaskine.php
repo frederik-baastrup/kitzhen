@@ -47,19 +47,18 @@ HTML,
 			'less'    => [ 'Skiver tykkere end 15 mm' ],
 		],
 		[
-			'ean'     => '7044876020284',
-			'price'   => 1099,
-			'name'    => 'Wilfa FS-200W',
+			'ean'     => '4001627012540',
+			'price'   => 850,
+			'name'    => 'Graef Sliced Kitchen G52',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],
-			'verdict' => 'Kraftig 200 W-maskine med 19 cm multiklinge, der skærer kød, ost og brød lige godt.',
+			'verdict' => 'Kompakt maskine i metal med to klinger – en glat til pålæg og en bølget til brød.',
 			'why'     => <<<'HTML'
-<p>Wilfa FS-200W er den nemme vej til friskskåret pålæg uden at bruge en formue. Den skærer kød, ost og brød, så du kan skære rugbrødet, rullepølsen og osten på samme maskine.</p>
-<p>Motoren på 200 W giver kræfter nok til både faste pølser og et groft brød. Klingen er et solidt multiblad i rustfrit stål med en diameter på 19 cm, og du stiller selv tykkelsen mellem 1 og 15 mm – fra tynde skiver skinke til tykke skiver brød.</p>
-<p>Når du er færdig, skiller du maskinen ad, så det er nemt at komme til alle hjørner og gøre den ren. Den vejer 5 kg og står derfor stabilt på bordet.</p>
+<p>Graef Sliced Kitchen G52 er et godt valg, hvis du vil skære skinke, hamburgerryg og andet kødpålæg selv uden at gå op i den dyre ende. Den er kompakt, så den ikke fylder hele køkkenbordet, når den står fremme.</p>
+<p>Med i kassen er to klinger: en glat, der giver rene skiver pålæg og ost, og en bølget, der tager fat i brødskorpen. Selve maskinen er i metal og står på en skridsikker fod. En sikkerhedslås gør det nemmere at skifte klinge, slæden har børnesikring, og ledningen kan rulles ind i et kabelrum.</p>
 HTML,
-			'good'    => [ 'Lavt budget', 'Kød, ost og brød', 'Nem rengøring' ],
-			'less'    => [ 'Meget tynde skiver serrano – den går ned til 1 mm' ],
+			'good'    => [ 'Pålæg og brød på samme maskine', 'Familier med børn i køkkenet' ],
+			'less'    => [ 'Dig, der vil have den helt store maskine til julefrokosten' ],
 		],
 		[
 			'ean'     => '4004822501093',

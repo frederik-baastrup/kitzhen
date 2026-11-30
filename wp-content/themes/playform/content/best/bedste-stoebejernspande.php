@@ -32,14 +32,14 @@ HTML,
 			'less'    => [ 'Dig, der vil have en let pande' ],
 		],
 		[
-			'ean'     => '7331059102883',
-			'price'   => 479,
-			'name'    => 'Ronneby Bruk stegepande i støbejern 28 cm',
+			'ean'     => '7331059103088',
+			'price'   => 567,
+			'name'    => 'Ronneby Bruk stegepande i støbejern 30 cm',
 			'role'    => 'Bedst til familien',
 			'reviews' => [],
 			'verdict' => 'Stor støbejernspande til alle varmekilder, også induktion, med et håndtag i rustfrit stål og silikone.',
 			'why'     => <<<'HTML'
-<p>Laver du mad til fire eller flere, giver 28 cm den ekstra plads, der gør forskellen. Du kan stege hele aftensmaden på én gang i stedet for at stege i hold, mens resten bliver koldt.</p>
+<p>Laver du mad til fire eller flere, giver 30 cm den ekstra plads, der gør forskellen. Du kan stege hele aftensmaden på én gang i stedet for at stege i hold, mens resten bliver koldt.</p>
 <p>Panden virker på alle typer varmekilder, herunder induktion, og kan gå i ovnen op til 220 grader. Håndtaget er i rustfrit stål med silikone, så du får et godt greb, når panden er tung og fuld. Ronneby Bruk laver panden i flere størrelser, hvis du vil have en mindre pande i samme serie ved siden af. Det er en pande til hverdag og fest, der kan klare alt fra flæsk til fisk.</p>
 HTML,
 			'good'    => [ 'Store portioner', 'Induktion' ],
@@ -74,17 +74,17 @@ HTML,
 			'less'    => [ 'Dig, der kun steger hurtigt på høj varme' ],
 		],
 		[
-			'ean'     => '4250435703526',
-			'price'   => 279,
-			'name'    => 'Petromax Essential støbejernspande 25 cm',
+			'ean'     => '7331059120016',
+			'price'   => 299,
+			'name'    => 'Ronneby Bruk Maestro støbejernspande med rund kant 20 cm',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],
-			'verdict' => 'Solid støbejernspande i en handy størrelse til mindre portioner – en god vej ind i støbejern.',
+			'verdict' => 'Lille og prisvenlig støbejernspande på 20 cm til morgenæg, ristede nødder og den enkelte portion.',
 			'why'     => <<<'HTML'
-<p>Vil du prøve kræfter med støbejern uden at bruge mange penge, er Petromax Essential et godt sted at starte. Panden er solid og giver den stegeskorpe og smag, støbejern er kendt for.</p>
-<p>Med en diameter på 25 cm passer den til mindre portioner: morgenmad til to, et par bøffer eller en hurtig omgang stegte grøntsager. Den fylder ikke mere, end at den kan stå fremme på komfuret, og det er netop den pande, der bliver brugt hver dag, som bliver bedst med tiden. Bliver du glad for støbejern, kan du altid supplere med en større pande senere.</p>
+<p>Vil du i gang med støbejern uden at bruge mange penge, er en lille pande et godt sted at begynde. Ronneby Bruk Maestro måler 20 cm og er lavet til de små opgaver: et par spejlæg om morgenen, en håndfuld nødder eller kerner, der skal ristes, eller en enkelt bøf.</p>
+<p>Den runde kant gør det nemmere at få en paletkniv ind under æggene. En lille pande passer også til den mindste kogezone, så du ikke skal varme en stor plade op for et enkelt æg. Bliver du glad for støbejern, er den en god makker til en større pande senere.</p>
 HTML,
-			'good'    => [ 'Små husstande', 'Første støbejernspande' ],
+			'good'    => [ 'Små husstande', 'Første støbejernspande', 'Æg og små portioner' ],
 			'less'    => [ 'Store familier' ],
 		],
 	],

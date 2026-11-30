@@ -10,11 +10,11 @@ return [
 	'date'     => '2026-11-10 10:00:00',
 	'keyword'  => 'popcornmaskine',
 	'title'    => 'Popcornmaskine: Vores bud på de 5 bedste til filmaftenen',
-	'excerpt'  => 'Med en popcornmaskine laver du friske popcorn på få minutter og bestemmer selv fedtstof og salt. Her er vores bud på de 5 bedste popcornmaskiner fra de butikker, vi samarbejder med – fra lille og billig til retro i biografstil.',
+	'excerpt'  => 'Med en popcornmaskine laver du friske popcorn på få minutter og bestemmer selv fedtstof og salt. Her er vores bud på de 5 bedste popcornmaskiner fra de butikker, vi samarbejder med – fra lille og billig til biografstil i stuen.',
 	'more_cat' => 'koekkenmaskiner',
 	'intro'    => <<<'HTML'
 <p>Popcorn fra mikroovnsposen er nemme, men du har ingen kontrol over, hvad der er i dem. Med en popcornmaskine laver du dem fra bunden: du hælder majskerner i, og få minutter senere står der en skål varme, sprøde popcorn klar. Du bestemmer selv, om der skal smør, olie, salt eller sukker på – eller ingenting.</p>
-<p>Herunder er vores bud på de 5 bedste popcornmaskiner hos de butikker, vi samarbejder med, lige nu. Vi har valgt maskiner til forskellige behov: en lille og billig til fredagshygge, en hurtig, en til hele familien, en kompakt designmodel og en retromaskine, der giver biografstemning i stuen. Nederst finder du en købsguide.</p>
+<p>Herunder er vores bud på de 5 bedste popcornmaskiner hos de butikker, vi samarbejder med, lige nu. Vi har valgt maskiner til forskellige behov: en lille og billig til fredagshygge, en hurtig, en til hele familien, en kompakt designmodel og en maskine i biografstil, der giver stemning i stuen. Nederst finder du en købsguide.</p>
 HTML,
 	'picks'    => [
 		[
@@ -78,19 +78,19 @@ HTML,
 			'less'    => [ 'Store selskaber' ],
 		],
 		[
-			'ean'     => '7391091863166',
-			'price'   => 629,
-			'name'    => 'Champion Retro popcornmaskine XL',
+			'ean'     => '0613103041070',
+			'eans'    => [ '0613103041070', '0613103041087', '0610708145257' ],
+			'price'   => 841,
+			'name'    => 'Great Northern Little Bambino popcornmaskine',
 			'role'    => 'Bedst i biografstil',
 			'reviews' => [],
-			'verdict' => 'Retro popcornmaskine med en rummelig gryde, der giver biografpopcorn til det store selskab.',
+			'verdict' => 'Amerikansk popcornmaskine fra Great Northern Popcorn Company, bygget til at give popcorn som i biografen – i en størrelse til hjemmet.',
 			'why'     => <<<'HTML'
-<p>Champion Retro XL er popcornmaskinen, der skaber stemning. Retrolooket leder tankerne hen på biografen, og det er en del af oplevelsen at have den stående på bordet, mens popcornene popper.</p>
-<p>Gryden er rummelig og tager 1,3 deciliter upoppede kerner ad gangen, så maskinen kan følge med, når hele vennegruppen eller børnefødselsdagen er samlet. Det er popcorn med biograffornemmelse – lavet i din egen stue.</p>
-<p>Den røde metallic-farve gør den til et blikfang. Vælg den, hvis popcornmaskinen også skal være en del af festen.</p>
+<p>Great Northern Popcorn Company er et amerikansk mærke, der laver popcornmaskiner i biografstil, og Little Bambino er deres model til privat brug. Idéen er enkel: popcorn, der minder om dem, du køber i foyeren, men lavet hjemme i stuen.</p>
+<p>Navnet afslører, at det er den lille udgave, så den er til at have i køkkenet, når den ikke er i brug. Til gengæld er det maskinen, der skaber mest stemning på bordet, når vennerne kommer forbi til film, eller børnene holder fødselsdag. Vælg den, hvis popcornmaskinen også skal være en del af festen.</p>
 HTML,
 			'good'    => [ 'Fester og børnefødselsdage', 'Biografstemning' ],
-			'less'    => [ 'Dig med lidt plads' ],
+			'less'    => [ 'Dig, der bare vil have den billigste maskine' ],
 		],
 	],
 	'guide'    => <<<'HTML'

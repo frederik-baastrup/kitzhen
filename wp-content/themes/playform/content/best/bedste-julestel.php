@@ -73,19 +73,18 @@ HTML,
 			'less'    => [ 'Dig, der vil have et enkelt, afdæmpet udtryk' ],
 		],
 		[
-			'ean'     => '6411801010244',
-			'price'   => 380,
-			'name'    => 'Moomin Arabia tallerkensæt Tegnet & Jul',
+			'ean'     => '6411801011432',
+			'price'   => 354,
+			'name'    => 'Moomin Arabia Mumi-tallerkener Kontor & Vinternat 19 cm, 2 stk.',
 			'role'    => 'Til mumi-samleren',
 			'reviews' => [],
-			'verdict' => 'To Mumi-tallerkener i porcelæn med Tove Slottes klassiske tegninger – den ene med Mumidalens juletræ.',
+			'verdict' => 'To Mumi-tallerkener på 19 cm fra Arabia – den ene med en vinternat i Mumidalen, den anden med mumitroldene på kontoret.',
 			'why'     => <<<'HTML'
-<p>Mumitroldene hører julen til i mange familier, og med dette sæt fra Arabia får du to tallerkener med Tove Slottes velkendte tegninger. Juletallerkenen har et motiv fra 2004, hvor de små har samlet sig udenfor om Mumidalens juletræ. Den anden har et motiv fra 1996, hvor Mymlans børn tegner på væggene.</p>
-<p>Tallerkenerne er 19 cm i diameter og passer til risalamande, julefrokostens småretter eller børnenes juletallerken. De er samlerobjekter, men også lavet til brug, og de er lette at kombinere med andre Mumi-dele.</p>
-<p>Porcelænet tåler opvaskemaskine, ovn og mikroovn, og der er 3 års garanti.</p>
+<p>Mumitroldene er en fast del af vinteren i mange familier, og med dette sæt fra Arabia får du to tallerkener med illustrationer fra Mumi-universet. Den ene viser en vinternat, den anden mumitroldene på kontoret, så de kan stå side om side på bordet eller i vitrineskabet.</p>
+<p>Med 19 cm i diameter passer tallerkenerne til risalamande, kage og julefrokostens småretter – eller som børnenes egen tallerken i december. Motiverne er vinterlige frem for egentlige julemotiver, så sættet kan også bruges, når julen er pakket væk.</p>
 HTML,
 			'good'    => [ 'Mumi-samlere', 'Børnefamilier', 'Desserter og småretter' ],
-			'less'    => [ 'Kun den ene tallerken har julemotiv', 'Dig, der skal bruge store middagstallerkener' ],
+			'less'    => [ 'Dig, der vil have et tydeligt julemotiv', 'Dig, der skal bruge store middagstallerkener' ],
 		],
 	],
 	'guide'    => <<<'HTML'

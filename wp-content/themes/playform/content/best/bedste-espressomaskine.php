@@ -59,18 +59,19 @@ HTML,
 			'less'    => [ 'Dig, der vil have kværn og automatik' ],
 		],
 		[
-			'ean'     => '8004399036826',
-			'price'   => 5299,
-			'name'    => 'De\'Longhi La Specialista Arte',
+			'ean'     => '5413184802479',
+			'eans'    => [ '5413184802479', '5413184802455', '5413184802493', '5413184802462', '5413184802486' ],
+			'price'   => 5389,
+			'name'    => 'KitchenAid 5KES6551 Espressomaskine med kaffekværn',
 			'role'    => 'Bedst med kværn til prisen',
 			'reviews' => [],
-			'verdict' => 'Espressomaskine med indbygget kværn og otte indstillinger, så du kan tilpasse den til dine bønner.',
+			'verdict' => 'Semiautomatisk espressomaskine med indbygget kegleformet kværn i stål, så du altid brygger på friskmalede bønner.',
 			'why'     => <<<'HTML'
-<p>La Specialista Arte er De'Longhis bud på en espressomaskine med kværn til en lavere pris. Du kan tilpasse maskinen til din yndlingsblanding af kaffebønner med otte indstillinger.</p>
-<p>Den er et godt alternativ til Sage Barista Pro, hvis du vil have kværnen indbygget og holde prisen nede.</p>
+<p>KitchenAid 5KES6551 samler maskine og kværn i ét apparat ligesom Sage Barista Pro, men til en lavere pris. Kværnen er kegleformet og lavet af stål, og den maler bønnerne lige før brygningen, så du får alle aromaerne med i koppen.</p>
+<p>Maskinen er semiautomatisk: Du doserer, presser kaffen i portafilteret og styrer selv brygningen. Det er et godt sted at lære espresso, når du vil have kværnen indbygget fra starten og ikke skal købe en separat kværn ved siden af.</p>
 HTML,
-			'good'    => [ 'Dig, der vil have kværn uden at give 7.000 kr.' ],
-			'less'    => [ 'Dig, der vil finjustere alt' ],
+			'good'    => [ 'Dig, der vil have kværnen indbygget uden at gå helt op i pris', 'Dig, der vil lære at brygge selv' ],
+			'less'    => [ 'Dig, der vil have kaffen med ét tryk' ],
 		],
 		[
 			'ean'     => '8009437005123',

@@ -16,15 +16,16 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '4003322126959',
-			'price'   => 679,
-			'name'    => 'Spiegelau Authentis rødvinsglas 48 cl, 12 stk.',
+			'ean'     => '4003322236962',
+			'eans'    => [ '4003322236962', '4003322126959' ],
+			'price'   => 231,
+			'name'    => 'Spiegelau Authentis rødvinsglas 48 cl',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Alsidigt vinglas fra tyske Spiegelau – 12 glas, der passer til både rødvin og fyldig hvidvin.',
+			'verdict' => 'Alsidigt vinglas på 48 cl fra tyske Spiegelau, der passer til alle rødvine – uanset drue.',
 			'why'     => <<<'HTML'
 <p>Spiegelau er en af de store tyske glasproducenter. Authentis er et alsidigt vinglas til både rødvin, hvidvin og fyldige vine – fra en kraftig Chianti til en fadlagret Chardonnay.</p>
-<p>Med 12 glas i pakken er det nemt at dække op til en middag, og et alsidigt glas betyder, at du ikke behøver forskellige glas til hver vin.</p>
+<p>Serien er udviklet sammen med sommelierer, og et alsidigt glas betyder, at du ikke behøver forskellige glas til hver vin. Køb det antal pakker, der passer til jeres middage.</p>
 HTML,
 			'good'    => [ 'Middage og fester', 'Både rødvin og hvidvin' ],
 			'less'    => [ 'De helt store bourgognevine' ],
@@ -72,17 +73,17 @@ HTML,
 			'less'    => [ 'Opvaskemaskinen hver dag' ],
 		],
 		[
-			'ean'     => '4001836092418',
-			'price'   => 219,
-			'name'    => 'Zwiesel Vervino Burgundy rødvinsglas 95 cl, 2-pak',
+			'ean'     => '4001836095778',
+			'price'   => 279,
+			'name'    => 'Zwiesel Pure Burgundy rødvinsglas 69 cl, 2-pak',
 			'role'    => 'Bedst til lette rødvine',
 			'reviews' => [],
-			'verdict' => 'Stort burgundyglas på 95 cl i Tritan-krystal, udviklet med sommelierer – til lettere rødvine med god syre.',
+			'verdict' => 'Burgundyglas på 69 cl fra Zwiesels Pure-serie, en moderne klassiker, der har været på markedet i over ti år.',
 			'why'     => <<<'HTML'
-<p>Zwiesel Vervino Burgundy har en generøs kuppel på 95 cl, der er bred i bunden og bliver lidt smallere mod toppen. Formen er lavet til lettere rødvine med god syre og færre tanniner, som pinot noir, hvor duften skal have plads til at samle sig.</p>
-<p>Vervino-serien er udviklet sammen med erfarne sommelierer og har fået både Red Dot Award og iF Design Award 2020. Glassene er lavet af Zwiesels Tritan-krystal, der holder sig pæne i lang tid. Du får to glas i pakken – en oplagt gave eller en start på et sæt.</p>
+<p>Et burgundyglas har en bred skål, hvor duften fra lette, aromatiske rødvine som pinot noir får plads til at samle sig, før du tager en tår. Zwiesel Pure Burgundy rummer 69 cl, så der er god luft over vinen, selv når du skænker en normal portion.</p>
+<p>Pure-serien kom på markedet for mere end ti år siden og er blevet en moderne klassiker med sin karakteristiske, stramme form. Pakken indeholder to glas, så den egner sig godt som gave til en vinelsker eller som start på et sæt, du bygger videre på.</p>
 HTML,
-			'good'    => [ 'Pinot noir og andre lettere rødvine med god syre', 'Gave til vinelskeren' ],
+			'good'    => [ 'Pinot noir og andre lettere rødvine', 'Gave til vinelskeren' ],
 			'less'    => [ 'Kun to glas i pakken', 'Kraftige, tanninrige vine, der trives bedre i et højere bordeauxglas' ],
 		],
 	],

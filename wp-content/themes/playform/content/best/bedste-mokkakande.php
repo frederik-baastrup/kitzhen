@@ -58,19 +58,19 @@ HTML,
 			'less'    => [ 'Dig, der vil have en kande, der kan tåle hårdhændet brug' ],
 		],
 		[
-			'ean'     => '8006363011624',
-			'price'   => 300,
-			'name'    => 'Bialetti Moka Express 3 kopper',
+			'ean'     => '8006363011617',
+			'price'   => 219,
+			'name'    => 'Bialetti Moka Express 1 kop',
 			'role'    => 'Den klassiske original',
 			'reviews' => [],
-			'verdict' => 'Den ikoniske Moka Express i aluminium – stærk italiensk kaffe til 3 kopper på gas, el og keramisk.',
+			'verdict' => 'Den ikoniske Moka Express i aluminium i den mindste størrelse – én stærk, italiensk kop på gas, el og keramisk.',
 			'why'     => <<<'HTML'
 <p>Bialetti Moka Express er kanden, som de fleste har set på et italiensk komfur. Den brygger med damp, tryk og varme, og det er hele hemmeligheden. Du fylder vand i bunden, sætter tragten i, kommer kaffen i og skruer de to dele godt sammen. Så skal den bare stå på komfuret ved middel varme.</p>
-<p>Når kaffen er færdig, tager du kanden af og skænker direkte fra den. Størrelsen til 3 kopper er god til én eller to personer, og kanden er let og nem at have med i sommerhuset.</p>
+<p>Når kaffen er færdig, tager du kanden af og skænker direkte fra den. Udgaven til 1 kop er lavet til dig, der drikker én lille, stærk kop ad gangen – og fordi en mokkakande altid skal fyldes helt, spilder du hverken kaffe eller vand. Den fylder næsten ingenting og er nem at have med i sommerhuset.</p>
 <p>Den er i aluminium og virker på gas, el og keramiske kogeplader, men ikke på induktion. Skyl den i hånden – den tåler ikke opvaskemaskine.</p>
 HTML,
-			'good'    => [ 'Dig, der vil have originalen', 'Én–to personer', 'Gas, el og keramisk komfur' ],
-			'less'    => [ 'Induktion', 'Opvaskemaskine' ],
+			'good'    => [ 'Dig, der vil have originalen', 'Én person og én kop ad gangen', 'Gas, el og keramisk komfur' ],
+			'less'    => [ 'Induktion', 'Opvaskemaskine', 'Kaffe til flere på én gang' ],
 		],
 		[
 			'ean'     => '8006363029087',

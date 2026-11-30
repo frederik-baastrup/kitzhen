@@ -44,15 +44,16 @@ HTML,
 			'less'    => [ 'Dig, der vil have det helt nemt' ],
 		],
 		[
-			'ean'     => '5707582040862',
-			'price'   => 3439,
-			'name'    => 'Witt Piccolo Rotante 16"',
+			'ean'     => '5707582362766',
+			'eans'    => [ '5707582362766', '5707582362742', '5707582040862' ],
+			'price'   => 4949,
+			'name'    => 'Witt Piccolo Rotante 16" inkl. værktøjssæt',
 			'role'    => 'Bedst med roterende sten',
 			'reviews' => [],
 			'verdict' => 'Dansk-designet pizzaovn med roterende sten og en opvarmningstid på 15 minutter.',
 			'why'     => <<<'HTML'
 <p>Witt er et dansk mærke, og Piccolo Rotante har en roterende sten. Den er en kompakt og effektiv løsning til haven eller terrassen med en opvarmningstid på kun 15 minutter, hvorefter du kan bage sprøde napolitanske pizzaer.</p>
-<p>Den roterende sten betyder, at du ikke selv skal dreje pizzaen for at få den jævnt bagt – det er den sværeste del for begyndere.</p>
+<p>Den roterende sten betyder, at du ikke selv skal dreje pizzaen for at få den jævnt bagt – det er den sværeste del for begyndere. Ovnen kører på gas, og i denne udgave følger et værktøjssæt med i kassen.</p>
 HTML,
 			'good'    => [ 'Begyndere', 'Jævnt bagte pizzaer uden at dreje' ],
 			'less'    => [ 'Dig, der vil holde prisen nede' ],

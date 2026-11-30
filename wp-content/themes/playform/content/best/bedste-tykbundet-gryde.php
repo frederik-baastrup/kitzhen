@@ -74,18 +74,17 @@ HTML,
 			'less'    => [ 'Dig, der foretrækker en gryde i rustfrit stål' ],
 		],
 		[
-			'ean'     => '6424002017158',
-			'price'   => 1285,
-			'name'    => 'Fiskars Norden gryde 5 liter',
+			'ean'     => '6424002017141',
+			'price'   => 899,
+			'name'    => 'Fiskars Norden gryde 3 liter',
 			'role'    => 'Bedst nordisk design',
 			'reviews' => [],
-			'verdict' => 'Finsk gryde i rustfrit stål med flerlagsbund og aluminiumskerne fra kant til kant – tåler ovn op til 270 °C.',
+			'verdict' => 'Gryde i rustfrit stål fra Fiskars med flerlagsbund og en aluminiumskerne, der går fra kant til kant.',
 			'why'     => <<<'HTML'
-<p>Fiskars Norden er til dig, der vil have en tykbundet stålgryde med et rent, nordisk udtryk. Den er lavet i Finland i rustfrit stål, og designet er inspireret af naturen. Med 5 liter er den en god størrelse til gryderetter, supper og kartofler til familien.</p>
-<p>Bunden er tyk og bygget af flere lag med en kerne af aluminium, der går helt ud til kanten. Det giver jævn varme over hele bunden, så sovs og gryderetter ikke brænder på midt i gryden. Indvendig er der målestreger, og gryden virker på alle kogeplader, også induktion.</p>
-<p>Håndtag og låg er udformet, så de leder mindst mulig varme, og gryden tåler ovnen op til 270 °C. Der er 3 års garanti.</p>
+<p>Fiskars Norden er til dig, der vil have en tykbundet stålgryde med et rent, nordisk udtryk. Serien er formgivet med naturen som inspiration, og gryden er lavet i rustfrit stål. Med 3 liter er den en god størrelse til sovs, risengrød, kogte kartofler og gryderetter til en mindre husstand.</p>
+<p>Bunden er tyk og bygget op af flere lag med en kerne af aluminium, som strækker sig helt ud til kanten. Det giver en jævn varme over hele bunden, så det, der simrer, ikke brænder fast midt i gryden. Har du andre dele fra Norden-serien, passer den fint ind ved siden af dem.</p>
 HTML,
-			'good'    => [ 'Dig, der vil have nordisk design', 'Gryderetter og suppe til familien', 'Komfur og ovn – også induktion' ],
+			'good'    => [ 'Dig, der vil have nordisk design', 'Sovs og gryderetter til en mindre husstand' ],
 			'less'    => [ 'Store portioner til mange gæster' ],
 		],
 	],

@@ -46,19 +46,18 @@ HTML,
 			'less'    => [ 'Etagerne skal byttes rundt for et jævnt resultat' ],
 		],
 		[
-			'ean'     => '8712836318861',
-			'price'   => 439,
-			'name'    => 'Princess dehydrator',
+			'ean'     => '4038437031652',
+			'price'   => 599,
+			'name'    => 'Caso Dehydrator DH 450 med 5 bakker',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],
-			'verdict' => 'Let og enkel tørreovn med seks niveauer og 40–70 °C – en nem start på at tørre selv.',
+			'verdict' => 'Prisvenlig dehydrator fra tyske Caso med fem bakker til frugt, grønt, urter, svampe, kød og nødder.',
 			'why'     => <<<'HTML'
-<p>Princess' dehydrator er det nemme første skridt, hvis du vil prøve at tørre frugt, grøntsager og krydderurter selv. Den bevarer smagen i råvarerne, så æbler, tomater og urter fra haven kan holde langt ind i vinteren.</p>
-<p>Med seks niveauer er der plads til en god portion ad gangen, og temperaturen justerer du mellem 40 og 70 °C – det spænd, de fleste frugter, grøntsager og urter skal tørres ved. De 350 W holder strømforbruget nede, selv når den kører mange timer.</p>
-<p>Den måler 36,5 × 21,5 × 36,5 cm og vejer kun 2,88 kg, så den er let at flytte frem og stille i skabet igen, når den ikke er i brug.</p>
+<p>Caso DH 450 er et godt sted at starte, hvis du gerne vil prøve at tørre selv uden at bruge mange penge. Den har fem bakker, så der er plads til en portion æbleringe, tomater eller svampe på samme tid, og den er lavet til det brede udvalg: frugt, grøntsager, krydderurter, svampe, kød og nødder.</p>
+<p>Skær råvarerne i lige tykke skiver, og fyld ikke bakkerne så tæt, at luften ikke kan komme rundt. Så tørrer det hele i samme tempo, og du får mest ud af en enkel og billig maskine.</p>
 HTML,
-			'good'    => [ 'Begyndere', 'Frugt, grønt og urter', 'Dig, der vil kunne gemme den væk' ],
-			'less'    => [ 'Dig, der vil have mere end 70 °C', 'Meget store mængder ad gangen' ],
+			'good'    => [ 'Begyndere', 'Frugt, grønt, urter og svampe', 'Dig, der vil holde budgettet nede' ],
+			'less'    => [ 'Meget store mængder ad gangen' ],
 		],
 		[
 			'ean'     => '10029743000501',

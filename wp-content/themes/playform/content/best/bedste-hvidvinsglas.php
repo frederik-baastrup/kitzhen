@@ -60,18 +60,18 @@ HTML,
 			'less'    => [ 'Fyldige, fadlagrede hvidvine' ],
 		],
 		[
-			'ean'     => '4001836091459',
-			'price'   => 219,
-			'name'    => 'Zwiesel Vervino Chardonnay hvidvinsglas 48 cl, 2 stk.',
+			'ean'     => '9006206513895',
+			'price'   => 375,
+			'name'    => 'Riedel Vinum Montrachet/Chardonnay vinglas 60 cl, 2 stk.',
 			'role'    => 'Bedst til fyldig hvidvin',
 			'reviews' => [],
-			'verdict' => 'Rummeligt glas på 48 cl med bred kuppel, der smalner til mod toppen – til chardonnay, pinot blanc, pinot gris og silvaner.',
+			'verdict' => 'Rummeligt krystalglas på 60 cl med bred skål – lavet til fadlagret chardonnay og andre fyldige, komplekse hvidvine.',
 			'why'     => <<<'HTML'
-<p>Drikker du helst de kraftigere hvidvine, skal glasset have lidt mere plads. Zwiesel Vervino Chardonnay har en bred kuppel, som giver vinen luft, og en top, der bliver smallere, så aromaerne samles, inden de når næsen. Det passer til chardonnay og til andre fyldige druer som pinot blanc, pinot gris og silvaner.</p>
-<p>Med 48 cl er det det største glas i vores udvalg, og det mærkes på en rund, smøragtig chardonnay. Du får to glas i pakken, så det er et godt supplement til et sæt almindelige hvidvinsglas – eller en gave til den, der holder af fyldig hvidvin.</p>
+<p>En fadlagret chardonnay eller en Montrachet har brug for luft, før den viser, hvad den kan. Riedels Vinum-glas til netop de vine har en bred skål, der giver vinen god plads til at ilte og åbne sig, så de runde, smøragtige og komplekse noter kommer frem.</p>
+<p>Med 60 cl er det det største glas i vores udvalg, og det er lavet i krystalglas fra Riedels klassiske Vinum-serie. Du får to glas i pakken, så det er et godt supplement til et sæt almindelige hvidvinsglas – eller en gave til den, der holder af fyldig hvidvin.</p>
 HTML,
-			'good'    => [ 'Chardonnay og andre fyldige hvidvine', 'Gave til vinelskeren' ],
-			'less'    => [ 'Store selskaber – kun 2 glas pr. pakke' ],
+			'good'    => [ 'Fadlagret chardonnay og andre fyldige hvidvine', 'Gave til vinelskeren' ],
+			'less'    => [ 'Store selskaber – kun 2 glas pr. pakke', 'Lette, friske vine, der skal holdes kolde' ],
 		],
 		[
 			'ean'     => '4001836090834',

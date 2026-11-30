@@ -71,17 +71,17 @@ HTML,
 			'less'    => [ 'Æg og fisk' ],
 		],
 		[
-			'ean'     => '3168430383432',
-			'price'   => 349,
-			'name'    => 'Tefal Ingenio Excellence Fusion 28 cm',
+			'ean'     => '3168430383739',
+			'price'   => 255,
+			'name'    => 'Tefal Ingenio Excellence Ceramic 28 cm',
 			'role'    => 'Bedst til små køkkener',
 			'reviews' => [],
-			'verdict' => 'Stegepande uden fast håndtag, så den kan stables i skabet og gå i ovnen.',
+			'verdict' => 'Rummelig 28 cm-pande fra Tefals Ingenio-system, hvor håndtaget kan tages af, så panden kan stables i skabet.',
 			'why'     => <<<'HTML'
-<p>Tefal Ingenio er designet uden fast håndtag. Flere dele derfor kan stables i hinanden i køkkenskabet – praktisk, hvis du har lidt plads.</p>
-<p>Uden håndtag kan panden også gå direkte i ovnen og bruges til servering.</p>
+<p>Tefal Ingenio er et system, hvor gryder og pander ikke har fast håndtag. Du klikker håndtaget på, når du laver mad, og tager det af igen bagefter, så delene kan stables i hinanden i skabet. Det er en stor fordel, hvis der er trangt i køkkenet.</p>
+<p>Med 28 cm er der god plads til større portioner, så du ikke skal stege i flere omgange. Uden håndtag kan panden også stå på bordet som serveringsfad. Håndtaget følger ikke altid med en enkelt pande, så tjek det, hvis du ikke allerede har et Ingenio-håndtag.</p>
 HTML,
-			'good'    => [ 'Små køkkener', 'Ovn og servering' ],
+			'good'    => [ 'Små køkkener', 'Store portioner' ],
 			'less'    => [ 'Dig, der ikke vil have et løst håndtag' ],
 		],
 	],

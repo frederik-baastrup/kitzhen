@@ -16,19 +16,20 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '7391846024408',
-			'price'   => 999,
-			'name'    => 'Morakniv Classic steakkniv 4 stk.',
+			'ean'     => '7391846024422',
+			'eans'    => [ '7391846024422', '7391846024408' ],
+			'price'   => 1399,
+			'name'    => 'Morakniv Classic steakkniv 6 stk.',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
 			'verdict' => 'Meget skarpe steakknive i koldvalset rustfrit stål med det klassiske tøndeformede skaft i rødt birketræ.',
 			'why'     => <<<'HTML'
 <p>Morakniv Classic er steakkniven til dig, der vil have en god bøf og et bord, der ser indbydende ud. Knivene er meget skarpe, så du skærer mundrette stykker uden at flå i kødet, og det røde skaft i birketræ giver et varmt, klassisk præg på borddækningen.</p>
 <p>Bladet er i koldvalset rustfrit stål og varmebehandlet, så det er slidstærkt og holder skarpheden. Det er 10 cm langt og 2 mm tykt, og hele kniven måler 20,5 cm. Det tøndeformede skaft er ergonomisk og ligger godt i hånden.</p>
-<p>De fire knive leveres i en flot gaveæske, så sættet også er en oplagt gave til en, der elsker kød.</p>
+<p>Sættet har seks knive og leveres i en gaveæske, så det også er en oplagt gave til en, der elsker kød.</p>
 HTML,
 			'good'    => [ 'Bøffer og grillmad', 'Skandinavisk borddækning', 'Gave til madelskeren' ],
-			'less'    => [ 'Store selskaber – kun 4 knive' ],
+			'less'    => [ 'Dig, der vil holde budgettet nede' ],
 		],
 		[
 			'ean'     => '7319011076830',
@@ -46,33 +47,31 @@ HTML,
 			'less'    => [ 'En klassisk, fin borddækning' ],
 		],
 		[
-			'ean'     => '4009839375767',
-			'price'   => 314,
-			'name'    => 'Zwilling Twin steakknive 4 stk.',
+			'ean'     => '4009839381249',
+			'price'   => 337,
+			'name'    => 'Zwilling Twin steakknive takket 4 stk.',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],
-			'verdict' => 'Fire Zwilling-steakknive med 12 cm glat blad i hårdt rustfrit stål – kvalitet til en lav pris.',
+			'verdict' => 'Fire takkede steakknive i rustfrit stål fra Zwilling – et kendt knivmærke til en lav pris.',
 			'why'     => <<<'HTML'
-<p>Zwilling Twin er til dig, der vil have steakknive fra et kendt knivmærke uden at bruge mange penge. Sættet har fire knive, så der er til hele familien ved aftensmaden.</p>
-<p>Bladene er af rustfrit stål med en høj hårdhed, så de holder længe. De er 12 cm lange og har en glat æg, der skærer rent gennem kødet i stedet for at rive i det. Det ergonomiske skaft er slidstærkt og ligger godt i hånden.</p>
-<p>Vask knivene i hånden, så holder de sig skarpe og pæne længst.</p>
+<p>Zwilling Twin er til dig, der vil have steakknive fra et af de store tyske knivmærker uden at bruge mange penge. Der er fire knive i sættet, så der er til hele familien ved aftensmaden.</p>
+<p>Bladene er i rustfrit stål og har takker. Takkerne bider sig fast i en sprød skorpe på bøffen eller koteletten, og de bliver ikke lige så hurtigt sløve som en glat æg. Til gengæld kan de ikke slibes på samme måde som en glat kniv. Pakken er også en god gave til en, der holder af grillmad.</p>
 HTML,
-			'good'    => [ 'Hverdag', 'Lavere budget', 'Dig, der vil have et kendt knivmærke' ],
-			'less'    => [ 'Dig, der vil have et særligt design', 'Bør vaskes i hånden' ],
+			'good'    => [ 'Hverdag', 'Lavere budget', 'Grillmad med sprød skorpe' ],
+			'less'    => [ 'Dig, der vil have glat æg og et rent snit' ],
 		],
 		[
-			'ean'     => '7891112325760',
-			'price'   => 279,
-			'name'    => 'Tramontina steakkniv 4-pak',
+			'ean'     => '4000530679789',
+			'price'   => 259,
+			'name'    => 'WMF Nuova grillknive 23 cm, 6 stk.',
 			'role'    => 'Billigst',
 			'reviews' => [],
-			'verdict' => 'Fire robuste steakknive med varmebehandlet blad og polywood-skaft, der kan komme i opvaskemaskinen.',
+			'verdict' => 'Seks grillknive smedet i ét stykke stål med savtakket æg – mange knive for pengene.',
 			'why'     => <<<'HTML'
-<p>Tramontina steakknive er det nemme valg til dig, der vil have fire solide knive til bøf og grillmad uden at tænke over plejen. Det brune træskaft giver en hyggelig steakhouse-stemning på bordet.</p>
-<p>Knivbladene er i rustfrit stål og varmebehandlet, hvilket gør dem ekstra holdbare. Skafterne er behandlet med polywood, så de tåler både stød og høje temperaturer.</p>
-<p>Netop derfor kan knivene komme i opvaskemaskinen – en stor fordel, når der skal ryddes op efter en grillaften med mange gæster.</p>
+<p>WMF Nuova er det billige bud, når der skal være knive til hele bordet. Du får seks grillknive på 23 cm, så der er nok til en grillaften med gæster.</p>
+<p>Hver kniv er lavet i ét stykke stål – en såkaldt monoblock – som er smedet og hærdet i sin helhed. Der er altså ingen samling mellem blad og skaft, hvor snavs kan sætte sig. Æggen er savtakket og holder sig skarp i lang tid.</p>
 HTML,
-			'good'    => [ 'Steakhouse-stemning', 'Dig, der vil kunne bruge opvaskemaskinen', 'Lavt budget' ],
+			'good'    => [ 'Grillaftener med mange gæster', 'Lavt budget', 'Dig, der ikke vil have træskaft at passe' ],
 			'less'    => [ 'Fin borddækning' ],
 		],
 		[
