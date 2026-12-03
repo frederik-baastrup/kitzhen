@@ -285,3 +285,41 @@ function playform_seo_title( string $main, string $type, int $count = 0 ): strin
 	}
 	return implode( ' – ', array_merge( [ $main ], $tails ) );
 }
+
+/** Købsguides skjult for Google (content/noindex-guides.php): noindex, follow og ude af sitemap. */
+function playform_noindex_guides(): array {
+	static $s = null;
+	if ( null === $s ) {
+		$f = get_template_directory() . '/content/noindex-guides.php';
+		$s = is_file( $f ) ? (array) include $f : [];
+	}
+	return $s;
+}
+
+add_filter(
+	'wp_robots',
+	static function ( array $robots ): array {
+		if ( is_singular( 'post' ) && in_array( (string) get_post_field( 'post_name', get_queried_object_id() ), playform_noindex_guides(), true ) ) {
+			$robots['noindex'] = true;
+			$robots['follow']  = true;
+			unset( $robots['max-image-preview'] );
+		}
+		return $robots;
+	},
+	20
+);
+
+add_filter(
+	'wp_sitemaps_posts_query_args',
+	static function ( array $args, string $post_type ): array {
+		if ( 'post' === $post_type && playform_noindex_guides() ) {
+			$ids = get_posts( [ 'post_type' => 'post', 'post_name__in' => playform_noindex_guides(), 'fields' => 'ids', 'numberposts' => -1 ] );
+			if ( $ids ) {
+				$args['post__not_in'] = array_merge( (array) ( $args['post__not_in'] ?? [] ), $ids );
+			}
+		}
+		return $args;
+	},
+	20,
+	2
+);
