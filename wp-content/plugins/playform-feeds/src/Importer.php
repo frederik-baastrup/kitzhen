@@ -162,6 +162,9 @@ final class Importer {
 			if ( ! $product_id ) {
 				$product_id = Offers::product_for_ean( $offer['ean'], $shop_key );
 			}
+			if ( ! $product_id && ! empty( Config::shops()[ $shop_key ]['only_existing'] ) ) {
+				continue; // kun prissammenligning på varer, vi allerede har (KitchenTime, 7. dec. 2026)
+			}
 			if ( ! $product_id ) {
 				$product_id = ProductSync::create( $offer, $category );
 			}
@@ -268,6 +271,9 @@ final class Importer {
 			}
 			if ( ! $product_id ) {
 				$product_id = Offers::product_for_ean( $offer['ean'], $key );
+			}
+			if ( ! $product_id && ! empty( Config::shops()[ $key ]['only_existing'] ) ) {
+				continue; // kun prissammenligning på varer, vi allerede har (KitchenTime, 7. dec. 2026)
 			}
 			if ( ! $product_id ) {
 				$product_id = ProductSync::create( $offer, $category );

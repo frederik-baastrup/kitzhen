@@ -7,6 +7,14 @@ namespace Playform\Feeds;
  */
 final class FeedReader {
 
+	/** Adtraction-feeds (fx KitchenTime, 7. dec. 2026) bruger engelske tags – de oversættes til Partner-ads' navne. */
+	private const ALIASES = [
+		'sku' => 'produktid', 'name' => 'produktnavn', 'description' => 'beskrivelse', 'category' => 'kategorinavn',
+		'price' => 'nypris', 'originalprice' => 'glpris', 'shipping' => 'fragtomk', 'instock' => 'lagerantal',
+		'trackingurl' => 'vareurl', 'imageurl' => 'billedurl', 'ean' => 'ean', 'brand' => 'brand',
+		'deliverytime' => 'leveringstid',
+	];
+
 	/** Henter feedet til en lokal fil og returnerer stien. */
 	public static function download( string $url, string $shop_key ): string {
 		$dir = self::cache_dir();
@@ -38,7 +46,7 @@ final class FeedReader {
 			throw new \RuntimeException( "Kan ikke åbne $file" );
 		}
 		while ( $reader->read() ) {
-			if ( $reader->nodeType !== \XMLReader::ELEMENT || $reader->name !== 'produkt' ) {
+			if ( $reader->nodeType !== \XMLReader::ELEMENT || ! in_array( $reader->name, [ 'produkt', 'product' ], true ) ) {
 				continue;
 			}
 			$node = simplexml_load_string( $reader->readOuterXml(), 'SimpleXMLElement', LIBXML_NOCDATA );
@@ -47,7 +55,8 @@ final class FeedReader {
 			}
 			$row = [];
 			foreach ( $node->children() as $child ) {
-				$row[ $child->getName() ] = trim( html_entity_decode( (string) $child, ENT_QUOTES | ENT_HTML5, 'UTF-8' ) );
+				$name = $child->getName();
+				$row[ self::ALIASES[ strtolower( $name ) ] ?? $name ] = trim( html_entity_decode( (string) $child, ENT_QUOTES | ENT_HTML5, 'UTF-8' ) );
 			}
 			yield $row;
 		}
