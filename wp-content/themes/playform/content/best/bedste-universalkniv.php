@@ -18,18 +18,18 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '4901601464474',
-			'price'   => 299,
-			'name'    => 'Kai Wasabi Black universalkniv 15 cm',
+			'ean'     => '4901601464467',
+			'price'   => 345,
+			'name'    => 'Kai Wasabi Black universalkniv 10 cm',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Japansk universalkniv på 15 cm med vandfast plasthåndtag og minimalistisk design.',
+			'verdict' => 'Kompakt japansk universalkniv på 10 cm med vandfast plasthåndtag og minimalistisk design.',
 			'why'     => <<<'HTML'
-<p>Kai Wasabi Black er en 15 cm universalkniv fra den japanske producent Kai. Serien har sin oprindelse i japanske kommunale køkkener og er kendt for skarphed, robust materialekvalitet og et enkelt, minimalistisk design.</p>
-<p>Håndtaget er i vandfast plast, så kniven er let at holde ren og ikke trækker fugt. Med 15 cm klinge er den stor nok til at skære kød og grønt, men stadig behændig. Den giver meget kniv for pengene, og det er grunden til, at den står øverst.</p>
+<p>Kai Wasabi Black er en serie fra den japanske producent Kai med rødder i japanske kommunale køkkener. Knivene er kendt for at være skarpe, robuste og enkle at se på, uden pynt, der kan gå i stykker.</p>
+<p>Håndtaget er i vandfast plast, så kniven er let at holde ren og ikke suger fugt. Med 10 cm klinge er den nem at styre til grøntsager, frugt, ost og pålæg, og den er et godt supplement, hvis du allerede har en kokkekniv til de store opgaver. Den giver meget kniv for pengene, og derfor står den øverst.</p>
 HTML,
-			'good'    => [ 'Dig, der vil have en kniv til alt mellem urtekniv og kokkekniv', 'Hverdagen, hvor kniven skal være nem at vedligeholde' ],
-			'less'    => [ 'Dig, der gerne vil have et træhåndtag' ],
+			'good'    => [ 'Dig, der har en kokkekniv og mangler en mindre kniv til resten', 'Hverdagen, hvor kniven skal være nem at vedligeholde' ],
+			'less'    => [ 'Dig, der gerne vil have et træhåndtag', 'Dig, der vil bruge universalkniven som eneste kniv' ],
 		],
 		[
 			'ean'     => '7350101111703',

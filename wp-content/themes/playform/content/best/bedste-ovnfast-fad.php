@@ -14,7 +14,7 @@ return [
 	'more_cat' => 'gryder-pander',
 	'intro'    => <<<'HTML'
 <p>Et godt ovnfast fad er et af de redskaber, du bruger hele ugen. Det kan være lasagne mandag, ovnbagte rodfrugter onsdag og gratin til weekendens stege. Det fad, der er ideelt til det hele, findes ikke, men det rigtige fad til din måde at lave mad på gør tilberedning og servering enklere, og det kan stå direkte på bordet bagefter.</p>
-<p>Her er vores bud på de 5 bedste ovnfaste fade lige nu. Udvalget dækker glas, stentøj, keramik, porcelæn og emaljeret støbejern, så du kan finde et fad, der passer til både pengepungen og køkkenet. Nederst går vi i dybden med forskellen på materialerne, størrelser og hvad du bør huske på, før du sætter fadet i ovnen.</p>
+<p>Her er vores bud på de 5 bedste ovnfaste fade lige nu. Udvalget dækker glas, stentøj, keramik, porcelæn og støbejern, så du kan finde et fad, der passer til både pengepungen og køkkenet. Nederst går vi i dybden med forskellen på materialerne, størrelser og hvad du bør huske på, før du sætter fadet i ovnen.</p>
 HTML,
 	'picks'    => [
 		[
@@ -74,18 +74,18 @@ HTML,
 			'less'    => [ 'Dig, der vil have et billigt hverdagsfad' ],
 		],
 		[
-			'ean'     => '3272343023184',
-			'price'   => 569,
-			'name'    => 'Staub ovnfast form i støbejern 24 cm, grafitgrå',
+			'ean'     => '3272343020183',
+			'price'   => 509,
+			'name'    => 'Staub ovnform i støbejern 20 cm',
 			'role'    => 'Bedst til gratin og stegning',
 			'reviews' => [],
-			'verdict' => 'Emaljeret støbejern på 24 cm, der giver jævn og skånsom varme til gratiner og ovnretter.',
+			'verdict' => 'Rund form i støbejern på 20 cm med hævede håndtag, lavet til gratin og ovnretter til to.',
 			'why'     => <<<'HTML'
-<p>Staubs ovnfaste form er lavet af emaljeret støbejern, som mange professionelle køkkener bruger til gratiner, ovnristede grøntsager og simreretter. Støbejernets jævne og skånsomme varmefordeling gør, at råvarerne tilberedes ensartet.</p>
-<p>Formen er 24 centimeter i diameter og kommer i farven grafitgrå. Den holder længe på varmen, så maden holder sig varm ved bordet. Det er et dyrere valg, men også et fad, der kan holde i mange år og tåle hård brug.</p>
+<p>Staubs runde ovnform er støbt i jern og har en diameter på 20 centimeter. Størrelsen passer til en kartoffelgratin til to, en portion ovnbagt gedeost eller lidt ovnristede grøntsager som tilbehør. Støbejern bliver varmt jævnt og slipper varmen langsomt, så retten tilberedes ensartet.</p>
+<p>De hævede håndtag gør formen nem at tage ud af ovnen, og den er tænkt til at gå direkte på bordet, hvor maden holder sig varm under hele måltidet. Det er et dyrere valg end glas og stentøj, men støbejern kan holde i mange år, hvis du passer på det.</p>
 HTML,
-			'good'    => [ 'Dig, der vil have et fad i støbejern til gratin og simreretter', 'Servering, der skal holde varmen' ],
-			'less'    => [ 'Dig, der vil have et let fad, der er nemt at løfte' ],
+			'good'    => [ 'Dig, der vil have et fad i støbejern til gratin og små ovnretter', 'Servering, der skal holde varmen' ],
+			'less'    => [ 'Store familier, der skal bruge et stort fad', 'Dig, der vil have et let fad, der er nemt at løfte' ],
 		],
 	],
 	'guide'    => <<<'HTML'

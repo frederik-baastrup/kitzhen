@@ -59,18 +59,18 @@ HTML,
 			'less'    => [ 'Grillstriber som på en rigtig grill' ],
 		],
 		[
-			'ean'     => '7044876027047',
-			'price'   => 719,
-			'name'    => 'Wilfa CG-2000B bordgrill',
+			'ean'     => '4011833302298',
+			'price'   => 607,
+			'name'    => 'Steba VG101 bordgrill',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],
-			'verdict' => 'Bordgrill på 2000 W med justerbar termostat – til brød, kød og andet grillmad.',
+			'verdict' => 'Flad bordgrill med non-stick-plade, hvor overskydende fedt samles op – lavet til par og mindre familier.',
 			'why'     => <<<'HTML'
-<p>Wilfas bordgrill har en effekt på 2000 watt og justerbar termostat, så du kan grille brød, kød og meget andet. Den passer til de lyse sommeraftener – den kan bruges både ude og inde.</p>
-<p>Til prisen er det en enkel og effektiv bordgrill.</p>
+<p>Steba VG101 er en enkel, flad bordgrill til par og mindre familier, der vil samles om grillmaden ved spisebordet. Grillpladen har non-stick, så kød, fisk og grøntsager ikke hænger fast, og overskydende fedt bliver samlet op, så det ikke ligger og flyder på pladen.</p>
+<p>Den er et godt sted at starte, hvis du er nysgerrig på bordgrill og ikke vil give meget for den første. Er I mange om bordet, bør du se på en grill med større flade.</p>
 HTML,
-			'good'    => [ 'Dig, der vil holde prisen nede', 'Ude og inde' ],
-			'less'    => [ 'Kontaktgrill med låg' ],
+			'good'    => [ 'Dig, der vil holde prisen nede', 'Par og små familier' ],
+			'less'    => [ 'Kontaktgrill med låg', 'Store selskaber' ],
 		],
 		[
 			'ean'     => '4894871033313',

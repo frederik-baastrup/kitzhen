@@ -47,32 +47,32 @@ HTML,
 			'less'    => [ 'En klassisk, fin borddækning' ],
 		],
 		[
-			'ean'     => '4009839381249',
-			'price'   => 337,
-			'name'    => 'Zwilling Twin steakknive takket 4 stk.',
+			'ean'     => '8032732822232',
+			'price'   => 239,
+			'name'    => 'Legnoart Fassona steakknive 4 stk.',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],
-			'verdict' => 'Fire takkede steakknive i rustfrit stål fra Zwilling – et kendt knivmærke til en lav pris.',
+			'verdict' => 'Fire italienske steakknive med skarpe klinger, leveret i en gaveæske.',
 			'why'     => <<<'HTML'
-<p>Zwilling Twin er til dig, der vil have steakknive fra et af de store tyske knivmærker uden at bruge mange penge. Der er fire knive i sættet, så der er til hele familien ved aftensmaden.</p>
-<p>Bladene er i rustfrit stål og har takker. Takkerne bider sig fast i en sprød skorpe på bøffen eller koteletten, og de bliver ikke lige så hurtigt sløve som en glat æg. Til gengæld kan de ikke slibes på samme måde som en glat kniv. Pakken er også en god gave til en, der holder af grillmad.</p>
+<p>Legnoart er et italiensk mærke, og Fassona-sættet giver dig fire steakknive med et stilrent udtryk til en pris, hvor mange sæt ellers ser lidt kedelige ud. Klingerne er skarpe, så de går let igennem både en mør bøf og en kotelet med skorpe.</p>
+<p>Knivene kommer i en æske, der gør dem nemme at opbevare, så æggen ikke slides mod andet bestik i skuffen. Æsken gør også sættet til en oplagt værtindegave til en, der holder af en god bøf.</p>
 HTML,
-			'good'    => [ 'Hverdag', 'Lavere budget', 'Grillmad med sprød skorpe' ],
-			'less'    => [ 'Dig, der vil have glat æg og et rent snit' ],
+			'good'    => [ 'Lavere budget', 'Gave til en kødelsker' ],
+			'less'    => [ 'Store selskaber – kun 4 knive' ],
 		],
 		[
-			'ean'     => '4000530679789',
-			'price'   => 259,
-			'name'    => 'WMF Nuova grillknive 23 cm, 6 stk.',
+			'ean'     => '8718719303900',
+			'price'   => 229,
+			'name'    => 'Laguiole Style de Vie Premium Line steakknive 6 stk.',
 			'role'    => 'Billigst',
 			'reviews' => [],
-			'verdict' => 'Seks grillknive smedet i ét stykke stål med savtakket æg – mange knive for pengene.',
+			'verdict' => 'Seks steakknive i rustfrit stål med tandede blade – mange knive for pengene.',
 			'why'     => <<<'HTML'
-<p>WMF Nuova er det billige bud, når der skal være knive til hele bordet. Du får seks grillknive på 23 cm, så der er nok til en grillaften med gæster.</p>
-<p>Hver kniv er lavet i ét stykke stål – en såkaldt monoblock – som er smedet og hærdet i sin helhed. Der er altså ingen samling mellem blad og skaft, hvor snavs kan sætte sig. Æggen er savtakket og holder sig skarp i lang tid.</p>
+<p>Laguiole Style de Vie Premium Line er det billige bud, når der skal være knive til hele bordet. Sættet har seks knive, så der er nok til familien og et par gæster til grillaftenen.</p>
+<p>Knivene er lavet i rustfrit stål og har tandede blade, der er 1,8 mm tykke. Takkerne griber fat i skorpen på bøffen og holder sig skarpe længe uden slibning, og stål er nemt at holde rent. Samtidig er de pæne nok til at ligge fremme ved en dækket middag.</p>
 HTML,
 			'good'    => [ 'Grillaftener med mange gæster', 'Lavt budget', 'Dig, der ikke vil have træskaft at passe' ],
-			'less'    => [ 'Fin borddækning' ],
+			'less'    => [ 'Dig, der vil have glat æg og et rent snit' ],
 		],
 		[
 			'ean'     => '4943691400192',

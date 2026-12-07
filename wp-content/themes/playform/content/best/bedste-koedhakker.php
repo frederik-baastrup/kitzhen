@@ -32,15 +32,15 @@ HTML,
 			'less'    => [ 'Dig, der allerede har en køkkenmaskine med tilbehør' ],
 		],
 		[
-			'ean'     => '7333282012199',
-			'price'   => 419,
-			'name'    => 'Emerio kødhakker, sort',
+			'ean'     => '7350034648741',
+			'price'   => 501,
+			'name'    => 'Emerio kødhakker',
 			'role'    => 'Bedste billige',
 			'reviews' => [],
-			'verdict' => 'Elektrisk kødhakker med 600 W motor og kapacitet på op til 1,5 kg i minuttet.',
+			'verdict' => 'Elektrisk kødhakker på 450 W med tre hulskiver og pølsehorn – en billig vej til hjemmelavet fars.',
 			'why'     => <<<'HTML'
-<p>Emerio er en god løsning, hvis du vil prøve at lave dit eget fars uden at bruge for mange penge. Maskinen har en motor på 600 watt, og kapaciteten er op til 1,5 kg i minuttet. Det er rigeligt til fars til frikadeller og bøffer eller hjemmelavede pølser.</p>
-<p>Den sorte maskine er enkel at bruge, og med den får du selv kontrol over, hvad der er i farsen. Er du i tvivl om, hvor ofte du vil bruge en kødhakker, er denne en rimelig start.</p>
+<p>Emerios kødkværn er til dig, der har lyst til at prøve kræfter med hjemmehakket fars uden at give mange penge for maskinen. Motoren er på 450 watt, og i æsken ligger tre hulskiver i forskellige størrelser, så du kan vælge mellem grov og fin fars til frikadeller, bøffer og farsbrød.</p>
+<p>Der følger også et pølsehorn med, så du kan stoppe dine egne pølser, og en stopper, der skubber kødet ned i kværnen, så fingrene holder sig væk. Du bestemmer selv, hvad der kommer i farsen – og er du i tvivl om, hvor tit du får den frem, er den en rimelig start.</p>
 HTML,
 			'good'    => [ 'Første kødhakker', 'Frikadeller og pølser' ],
 			'less'    => [ 'Dig, der hakker store mængder hver uge' ],

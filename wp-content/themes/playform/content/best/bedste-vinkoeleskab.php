@@ -15,7 +15,7 @@ return [
 	'more_cat' => 'vinkoeleskab',
 	'intro'    => <<<'HTML'
 <p>Vin har det bedst, når den får lov at ligge i fred: samme temperatur hele tiden, ingen sol og ingen rystelser. Det almindelige køleskab er for koldt til rødvinen, og stuen er for varm. Et vinkøleskab løser begge dele – og så har du altid en flaske hvidvin, der er klar til at blive skænket.</p>
-<p>Herunder er vores bud på de 5 bedste vinkøleskabe lige nu. Vi har spredt valgene over størrelser og prisklasser: et lille skab til de første 12 flasker, et kompakt skab med to zoner, et større skab til samlingen, et skab til indbygning med to zoner og et stort skab til højskabet i køkkenet. Nederst finder du en købsguide til zoner, placering og støj.</p>
+<p>Herunder er vores bud på de 5 bedste vinkøleskabe lige nu. Vi har spredt valgene over størrelser og prisklasser: et lille skab til de første 12 flasker, et kompakt skab med to zoner, et større skab til samlingen, et skab til indbygning med to zoner og et stort skab til indbygning med plads til mange flasker. Nederst finder du en købsguide til zoner, placering og støj.</p>
 HTML,
 	'picks'    => [
 		[
@@ -75,17 +75,17 @@ HTML,
 			'less'    => [ 'Dig, der vil have skabet stående frit', 'Mindre budgetter' ],
 		],
 		[
-			'ean'     => '9005382278956',
-			'price'   => 32499,
-			'name'    => 'Liebherr Vinidor EWTdf 3553 vinkøleskab',
-			'role'    => 'Bedst til højskab',
+			'ean'     => '4038437077162',
+			'price'   => 19899,
+			'name'    => 'Caso WineDeluxe WD 96 vinkøleskab til indbygning',
+			'role'    => 'Bedst til mange flasker',
 			'reviews' => [],
-			'verdict' => 'Integreret vinkøleskab til højskabet med to zoner, op til 80 flasker og kun 32 dB(A).',
+			'verdict' => 'Stort vinkøleskab til indbygning med plads til 96 flasker, UV-beskyttet glasdør i tre lag og træhylder.',
 			'why'     => <<<'HTML'
-<p>Liebherr EWTdf 3553 er til dig, der vil give vinen en fast plads i køkkenet. Skabet bygges ind i et højskab på cirka 178 cm og får samme front som resten af køkkenet. Der er plads til op til 80 flasker i to zoner, som hver har sit eget display og kan stilles fra 5 til 20 grader.</p>
-<p>Otte af hylderne er i træ og kører ud på teleskopskinner, så du kan se hele rækken. Glasset har tre lag med UV-beskyttelse, og lyset kan dæmpes. Skabet larmer kun 32 dB(A), har døralarm og børnesikring, og døren kan hængsles om.</p>
+<p>Caso WineDeluxe WD 96 er til dig, der har en samling, der er vokset ud af de små skabe, og som vil have vinen bygget ind i køkkenet. Der er plads til 96 flasker, og skabet er lavet til indbygning, så det kan stå i køkkenrækken i stedet for at stå alene ude på gulvet.</p>
+<p>Døren har glas i tre lag med UV-beskyttelse, som skærmer vinen mod lys, og det sorte kabinet er lavet i rustfrit stål. Hylderne er i træ, hvilket er skånsomt over for flaskerne og ser pænt ud gennem glasset. Det er et stort køb, så mål nichen nøje op, og tjek kravene til ventilation, før du bestiller.</p>
 HTML,
-			'good'    => [ 'Den store samling', 'Køkkener med højskabe', 'Dig, der vil have et stille skab' ],
+			'good'    => [ 'Den store samling', 'Dig, der vil bygge vinen ind i køkkenet' ],
 			'less'    => [ 'Dig, der leder efter et fritstående skab', 'Mindre budgetter' ],
 		],
 	],

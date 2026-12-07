@@ -18,15 +18,15 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '4009839007347',
-			'price'   => 450,
-			'name'    => 'Zwilling Four Star udbenerkniv 14 cm',
+			'ean'     => '4009839257209',
+			'price'   => 599,
+			'name'    => 'Zwilling Pro udbenerkniv 14 cm',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Smal og fleksibel udbenerkniv på 14 cm, der er lavet til at fjerne ben, sener og fedt uden spild.',
+			'verdict' => 'Præcis udbenerkniv på 14 cm fra Zwillings Pro-serie til udbening og renskæring af kød.',
 			'why'     => <<<'HTML'
-<p>Man kommer let til at skære for meget af væk, når ben, sener og fedt skal fjernes fra kødet. Zwillings Four Star-udbenerkniv har et smalt og fleksibelt blad, der er ideelt til at skære de uønskede ben og sener væk uden at tage kød med.</p>
-<p>Længden på 14 cm er et godt kompromis mellem kontrol og rækkevidde, og kniven passer til både kylling, svin og okse. Det er et solidt allroundvalg i en serie, mange kender fra deres egne køkkener.</p>
+<p>Det er nemt at tage for meget kød med, når ben, sener og fedt skal fjernes. Zwilling Pro-udbenerkniven er lavet til netop det fine arbejde, hvor du skal kunne mærke, hvor knoglen sidder, og føre bladet tæt langs den.</p>
+<p>Bladet er 14 cm, en længde, der giver god kontrol og samtidig rækker langt nok til et kyllingelår, en svinekam eller en mørbrad, der skal renses for sener. Det er et solidt allroundvalg til dig, der skærer kød ud derhjemme.</p>
 HTML,
 			'good'    => [ 'Dig, der udbener jævnligt', 'Kylling, svin og okse' ],
 			'less'    => [ 'Dig, der kun laver fisk' ],
@@ -74,17 +74,17 @@ HTML,
 			'less'    => [ 'Dig, der primært udbener kød med ben' ],
 		],
 		[
-			'ean'     => '4002293105758',
-			'price'   => 682,
-			'name'    => 'Wüsthof Classic udbenerkniv 14 cm',
+			'ean'     => '4002293105772',
+			'price'   => 750,
+			'name'    => 'Wüsthof Classic udbenerkniv 16 cm',
 			'role'    => 'Bedst som klassiker',
 			'reviews' => [],
-			'verdict' => 'Udbenerkniv i solidt, rustfrit stål på 14 cm med ergonomisk design – fra Wüsthofs Classic-serie.',
+			'verdict' => 'Udbenerkniv på 16 cm i solidt, rustfrit stål med ergonomisk greb – fra Wüsthofs Classic-serie.',
 			'why'     => <<<'HTML'
-<p>Classic-udbenerkniven fra Wüsthof er til dig, der ikke ønsker at gå ned på professionelt udstyr. Kniven er udført i solidt, rustfrit stål og har et ergonomisk design, der gør den let at håndtere.</p>
-<p>Den er den dyreste i udvalget, men også den, du har mest glæde af i mange år. Længden på 14 cm gør den let at styre, når du arbejder tæt på knogler, og den passer til alle typer kød.</p>
+<p>Wüsthof Classic er en serie, der er lavet til at holde i mange år, og udbenerkniven er ingen undtagelse. Bladet er i solidt, rustfrit stål, og skaftet er formet, så kniven ligger roligt i hånden, når du arbejder med små, præcise snit.</p>
+<p>Med 16 cm er bladet lidt længere end på en typisk udbenerkniv, og det gør den god til større stykker som en hel svinekam eller en lammekølle. Den er den dyreste i udvalget, men det er en kniv, du har glæde af længe, hvis du sliber den og vasker den i hånden.</p>
 HTML,
-			'good'    => [ 'Dig, der vil have en kniv til mange år', 'Kød og fjerkræ' ],
+			'good'    => [ 'Dig, der vil have en kniv til mange år', 'Større stykker kød' ],
 			'less'    => [ 'Dig, der vil holde budgettet nede' ],
 		],
 	],

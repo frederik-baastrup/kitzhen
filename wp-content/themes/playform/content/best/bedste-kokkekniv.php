@@ -72,15 +72,15 @@ HTML,
 			'less'    => [ 'Dig, der vil smide kniven i opvaskemaskinen' ],
 		],
 		[
-			'ean'     => '7611160092373',
-			'price'   => 543,
-			'name'    => 'Victorinox Swiss Modern kokkekniv 20 cm',
+			'ean'     => '4009839007132',
+			'price'   => 559,
+			'name'    => 'Zwilling Four Star kokkekniv 20 cm',
 			'role'    => 'Bedst til hverdag',
 			'reviews' => [],
-			'verdict' => 'Kokkekniv fra Victorinox med ekstra bredt blad – sikker at hakke med og til både kød og grøntsager.',
+			'verdict' => 'Kokkekniv på 20 cm fra Zwillings Four Star-serie – en solid arbejdshest til at hakke, snitte og skære.',
 			'why'     => <<<'HTML'
-<p>Victorinox er mest kendt for lommeknive, men laver også køkkenknive, der bruges i mange professionelle køkkener. Swiss Modern-kokkekniven har et ekstra bredt blad på 20 cm, der er velegnet til både kød og grøntsager, og som gør, at du roligt og sikkert kan hakke.</p>
-<p>Den er et godt valg til en hverdagskniv, der ikke skal behandles som et klenodie.</p>
+<p>Four Star er en af Zwillings mest udbredte knivserier, og mange kokke vælger den, fordi den holder til at blive brugt. Kokkekniven har et blad på 20 cm, som er den længde, de fleste finder nemmest at arbejde med til løg, grøntsager, kød og krydderurter.</p>
+<p>Designet er enkelt og uden dikkedarer, og det er netop pointen: Det er en kniv, du tager frem hver dag uden at tænke over det. Et godt valg til en hverdagskniv, der ikke skal behandles som et klenodie.</p>
 HTML,
 			'good'    => [ 'Hverdagsbrug', 'Begyndere' ],
 			'less'    => [ 'Dig, der vil have en luksuskniv' ],

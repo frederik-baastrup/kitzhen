@@ -10,7 +10,7 @@ return [
 	'date'     => '2026-11-10 10:00:00',
 	'keyword'  => 'knivsæt',
 	'title'    => 'Knivsæt: Vores bud på de 5 bedste knivsæt og knivblokke med knive',
-	'excerpt'  => 'Et godt knivsæt giver dig de knive, du faktisk bruger, i samme kvalitet. Her er vores bud på de 5 bedste knivsæt fra de butikker, vi samarbejder med – fra Fiskars og Zwilling til japanske Global, Satake og Kai.',
+	'excerpt'  => 'Et godt knivsæt giver dig de knive, du faktisk bruger, i samme kvalitet. Her er vores bud på de 5 bedste knivsæt fra de butikker, vi samarbejder med – fra Fiskars og Zwilling til japanske Global, Satake og MAC.',
 	'more_cat' => 'knivsaet',
 	'intro'    => <<<'HTML'
 <p>Mange køkkener har en skuffe fuld af tilfældige knive: en sløv kokkekniv, en brødkniv fra et andet mærke og et par små knive, ingen rigtig gider bruge. Et knivsæt rydder op i det. Du får de knive, der dækker det meste af madlavningen, i samme stål og samme greb – og ofte et sted at opbevare dem, så æggen ikke slides i skuffen.</p>
@@ -78,15 +78,15 @@ HTML,
 			'less'    => [ 'Japanske knive med en meget spids slibevinkel' ],
 		],
 		[
-			'ean'     => '4260036146721',
-			'price'   => 2999,
-			'name'    => 'Kai Shun Classic knivsæt 3 dele',
+			'ean'     => '0854911000570',
+			'price'   => 2299,
+			'name'    => 'MAC Professionel knivsæt 3 dele',
 			'role'    => 'Bedste japanske knivsæt',
 			'reviews' => [],
-			'verdict' => 'Håndlavede japanske knive fra Kai Shuns Classic-serie – sættet til dig, der vil have det bedste til dine råvarer.',
+			'verdict' => 'Tre japanske knive fra MAC Professionel-serien – kokkekniv, universalkniv og brødkniv – til dig, der vil have et sæt i den øvre klasse.',
 			'why'     => <<<'HTML'
-<p>Kai Shun Classic er for hjemmekokken, der vil have knive i den øverste klasse. Knivene er håndlavet i Japan af specialister, og de skarpe blade gør det til en fornøjelse at skære tomater, løg og fisk i tynde, rene skiver.</p>
-<p>Med tre dele fra samme serie får du et sæt, der hænger sammen i både stål, greb og udtryk. Det er en investering, men en kvalitetskniv, der bliver passet, holder i mange år.</p>
+<p>MAC er et japansk knivmærke, og i Professionel-serien er der lagt vægt på skarphed og balance. Sættet samler de tre knive, der dækker det meste i et hjemmekøkken: en kokkekniv til grøntsager, kød og fisk, en mindre universalkniv (utility) til det fine arbejde og en brødkniv.</p>
+<p>Fordi alle tre er fra samme serie, får du et sæt, der hænger sammen i både stål og greb. Det er en større udgift end de fleste knivsæt, men gode knive, der bliver passet, holder i mange år.</p>
 <p>Vask knivene i hånden, tør dem af med det samme, og opbevar dem på en <a href="/knive-redskaber/knivmagnet/">knivmagnet</a> eller i en blok, så æggen ikke slås mod andre redskaber.</p>
 HTML,
 			'good'    => [ 'Dig, der vil have det bedste', 'Præcist knivarbejde' ],

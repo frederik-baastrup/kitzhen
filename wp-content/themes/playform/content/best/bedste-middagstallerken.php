@@ -14,19 +14,19 @@ return [
 	'more_cat' => 'servering',
 	'intro'    => <<<'HTML'
 <p>Middagstallerkenen er den, du bruger mest. Den skal kunne klare fredagstacoen, søndagsstegen og den hurtige hverdagsmiddag, og den skal se pæn ud på bordet. Men hvilken størrelse skal du vælge? Er porcelæn bedre end stentøj? Og skal du købe fire, seks eller flere?</p>
-<p>Her er vores bud på de 5 bedste middagstallerkener lige nu. Vi har valgt dem, så de dækker forskellige behov og budgetter: en billig stentøjstallerken, en kridhvid klassiker i porcelæn, et stort sæt til hele familien, en designklassiker og en farverig serie. Nederst i guiden gennemgår vi, hvad du skal tænke over, inden du køber: størrelse, materiale, farve og vedligehold.</p>
+<p>Her er vores bud på de 5 bedste middagstallerkener lige nu. Vi har valgt dem, så de dækker forskellige behov og budgetter: en billig stentøjstallerken, en hvid svensk klassiker, et stort sæt til hele familien, en designklassiker og en farverig serie. Nederst i guiden gennemgår vi, hvad du skal tænke over, inden du køber: størrelse, materiale, farve og vedligehold.</p>
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '5711507238012',
-			'price'   => 129,
-			'name'    => 'Lyngby Porcelæn Rhombe middagstallerken',
+			'ean'     => '7320061191008',
+			'price'   => 148,
+			'name'    => 'Rörstrand Swedish Grace middagstallerken, 27 cm, hvid',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Kridhvid porcelænstallerken med det klassiske Rhombe-relief fra 1961.',
+			'verdict' => 'Hvid middagstallerken på 27 cm med Louise Adelborgs enkle mønster fra 1930 – en klassiker, der passer til det meste.',
 			'why'     => <<<'HTML'
-<p>Rhombe-serien fra Lyngby Porcelæn så første gang dagens lys i 1961 og er siden moderniseret, så reliefmønsteret er blevet en del af tallerkenen. Det giver den kridhvide tallerken et enkelt og klassisk look, som passer til næsten alt.</p>
-<p>En hvid tallerken er et sikkert valg, fordi maden får lov at fylde. Du kan bygge videre på serien med dybe tallerkener, skåle og kopper, og dermed få et stel, der kan samles op gennem årene.</p>
+<p>Swedish Grace blev skabt af Louise Adelborg i 1930, og serien har siden fundet vej til rigtig mange hjem. Middagstallerkenen på 27 cm har et enkelt mønster, som giver den lidt liv uden at tage opmærksomheden fra maden.</p>
+<p>Den hvide udgave er et sikkert valg, fordi den passer lige godt til hverdagsmaden og pænere middage. Serien rummer også dybe tallerkener, skåle og krus, så du kan bygge et stel op over tid i stedet for at købe det hele på én gang.</p>
 HTML,
 			'good'    => [ 'Dig, der vil have en tidløs hvid tallerken', 'Dig, der vil bygge et stel op over tid' ],
 			'less'    => [ 'Dig, der vil have farver og mønstre' ],
@@ -46,8 +46,9 @@ HTML,
 			'less'    => [ 'Dig, der vil have porcelæn med klassisk finish' ],
 		],
 		[
-			'ean'     => '5709554149962',
-			'price'   => 579,
+			'ean'     => '5709554149665',
+			'eans'    => [ '5709554149665', '5709554149962', '5709554157776', '5709554144967' ],
+			'price'   => 749,
 			'name'    => 'Aida RAW middagstallerkener, 28 cm, 6 stk.',
 			'role'    => 'Bedst som sæt',
 			'reviews' => [],

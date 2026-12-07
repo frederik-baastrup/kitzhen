@@ -18,32 +18,32 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '3011245615260',
-			'price'   => 399,
-			'name'    => 'De Buyer Lyonnaise Mineral B pandekagepande 26 cm',
+			'ean'     => '3011245615246',
+			'price'   => 239,
+			'name'    => 'De Buyer Lyonnaise Mineral B pandekagepande 24 cm',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
 			'verdict' => 'Fransk pandekagepande i stål, der er bygget til at holde i rigtig mange år – med en lille guide til første brug.',
 			'why'     => <<<'HTML'
 <p>De Buyer er fransk, og franskmændene ved en ting eller to om crêpes. Mineral B-panden er lavet i 99 % stål, hvilket gør den ekstremt slidstærk. Der er ingen belægning, der kan slides af, så panden kan følge dig i mange år.</p>
-<p>Inden første brug skal panden gøres klar, og der følger en lille guide med, der viser, hvordan du gør. Bagefter bliver overfladen mere og mere slip-let, jo flere pandekager du bager. Med 26 cm i diameter får du pandekager i en klassisk, god størrelse. Panden er også et oplagt valg til galettes og tynde crêpes med fyld.</p>
+<p>Inden første brug skal panden gøres klar, og der følger en lille guide med, der viser, hvordan du gør. Bagefter bliver overfladen mere og mere slip-let, jo flere pandekager du bager. Med 24 cm i diameter får du pandekager i en klassisk, god størrelse. Panden er også et oplagt valg til galettes og tynde crêpes med fyld.</p>
 HTML,
 			'good'    => [ 'Dig, der vil have en pande for livet', 'Tynde crêpes' ],
 			'less'    => [ 'Dig, der vil undgå at pleje panden' ],
 		],
 		[
-			'ean'     => '3168430305212',
-			'price'   => 250,
-			'name'    => 'Tefal Start\'Easy pandekagepande 25 cm',
+			'ean'     => '3168430376304',
+			'price'   => 239,
+			'name'    => 'Tefal Excellence pandekagepande 25 cm',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],
-			'verdict' => 'Enkel pandekagepande med Titanium-slip-let, så pandekagerne ikke brænder fast.',
+			'verdict' => 'Let pandekagepande i aluminium med slip-let og Thermo-Spot, der viser, når panden er varm nok.',
 			'why'     => <<<'HTML'
-<p>Vil du bare have pandekager på bordet uden besvær, er Tefal Start'Easy et sikkert valg. Panden har Tefals Titanium-belægning, hvor et ekstra beskyttende lag er forstærket med titanpartikler. Det gør, at dejen slipper let, og at pandekagerne ikke brænder fast.</p>
-<p>Slip-let er især rart, hvis børnene skal være med til at bage, eller hvis du ikke gider indbrænde og olieplejer en pande. Du kan klare dig med lidt smør, og panden er hurtig at gøre ren bagefter. Med 25 cm i diameter rammer den en god hverdagsstørrelse. Brug træ- eller silikoneredskaber, så holder belægningen længere.</p>
+<p>Tefal Excellence er til dig, der vil i gang med det samme uden at skulle indbrænde panden først. Panden er lavet i aluminium og har en slip-let-belægning, så dejen slipper med en klat smør, og pandekagerne ikke sætter sig fast, når de skal vendes.</p>
+<p>Midt i bunden sidder Tefals Thermo-Spot, som skifter udseende, når panden har den rette temperatur. Det tager gætteriet ud af den første pandekage, som ellers tit bliver for bleg eller for mørk. Med 25 cm i diameter er det en god hverdagsstørrelse, og belægningen holder længst, hvis du bruger træ- eller silikoneredskaber.</p>
 HTML,
-			'good'    => [ 'Børnefamilier', 'Hurtig rengøring' ],
-			'less'    => [ 'Meget høj varme' ],
+			'good'    => [ 'Børnefamilier og nybegyndere', 'Hurtig rengøring' ],
+			'less'    => [ 'Meget høj varme', 'Dig, der vil have en pande uden belægning' ],
 		],
 		[
 			'ean'     => '7350011670710',

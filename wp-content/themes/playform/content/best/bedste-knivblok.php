@@ -32,15 +32,15 @@ HTML,
 			'less'    => [ 'Dig, der allerede har gode knive og kun mangler en blok' ],
 		],
 		[
-			'ean'     => '7350101112595',
-			'price'   => 119,
-			'name'    => 'Mareld magnetisk knivblok, bambus',
+			'ean'     => '5712087101895',
+			'price'   => 200,
+			'name'    => 'Laguiole By Hâws magnetisk knivblok, olivtræ',
 			'role'    => 'Mest for pengene',
 			'reviews' => [],
-			'verdict' => 'Magnetisk knivblok i bambus, hvor knivene holdes fast af magneter.',
+			'verdict' => 'Magnetisk knivblok i massivt olivtræ – knivene hænger synligt på blokken i stedet for at forsvinde i slidser.',
 			'why'     => <<<'HTML'
-<p>Mareld-blokken er en magnetisk knivblok i bambus, et bæredygtigt og naturligt materiale, der passer ind i de fleste køkkener. Knivene sidder fast på magneterne, så du kan se og tage fat i dem hurtigt uden at skulle stikke dem ned i slidser.</p>
-<p>Magnetblokken er skånsom ved æggen, fordi du ikke trækker den hen over træ, og den er let at tørre af. Den er billig og passer til dig, der allerede har knive og blot mangler en pæn og praktisk måde at opbevare dem på.</p>
+<p>Laguiole By Hâws har lavet en magnetisk knivblok i massivt træ, her i olivtræ. Knivene sætter du bare op mod blokken, hvor magneterne holder dem på plads, så du altid kan se, hvilken kniv du griber efter.</p>
+<p>Fordi æggen ikke skal trækkes gennem en smal slids, slipper du for unødigt slid på knivene, og den glatte overflade er nem at tørre af. Den er et oplagt køb til dig, der allerede har gode knive og vil give dem en pæn plads uden at bruge mange penge.</p>
 HTML,
 			'good'    => [ 'Dig, der vil have knivene synlige og hurtige at nå', 'Dem, der allerede har knive' ],
 			'less'    => [ 'Dig, der har børn i huset og vil have knivene skjult' ],

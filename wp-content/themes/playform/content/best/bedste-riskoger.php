@@ -46,19 +46,18 @@ HTML,
 			'less'    => [ 'Dig, der kun laver almindelige ris', 'Dig, der vil have udskudt start' ],
 		],
 		[
-			'ean'     => '7044876021694',
-			'price'   => 450,
-			'name'    => 'Wilfa RC-10CD 1,8 liter',
+			'ean'     => '8711658520957',
+			'price'   => 235,
+			'name'    => 'Tristar RK-6148 riskoger 1,8 liter',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],
-			'verdict' => 'Enkel og billig riskoger på 700 W med plads til 1,8 liter færdige ris og non-stick i bunden.',
+			'verdict' => 'Billig og enkel riskoger på 1,8 liter med varmhold, glaslåg og sikring mod tørkogning.',
 			'why'     => <<<'HTML'
-<p>Wilfa RC-10CD er til dig, der bare vil have løse, velkogte ris uden at holde øje med gryden. Du hælder ris og vand i, tænder, og riskogeren klarer arbejdet, mens du laver resten af aftensmaden.</p>
-<p>Der er plads til 1,8 liter færdige ris, så du kan lave nok til hele familien eller have rester til madpakken dagen efter. Non-stick-belægningen i bunden gør, at risene ikke brænder fast, og de 700 W giver kræfter nok til hverdagens portioner.</p>
-<p>Den enkle betjening gør den nem at bruge for alle i husstanden. Riskogeren fylder 28 x 28 cm og vejer 2,9 kg, så den er let at stille væk i skabet efter brug. Bemærk, at den ikke har en hold varm-funktion.</p>
+<p>Tristar RK-6148 er det enkle og billige bud til dig, der bare vil have ris på bordet uden at stå og kigge i en gryde. Du hælder ris og vand i, tænder, og riskogeren passer resten, mens du laver det andet til aftensmaden.</p>
+<p>Med 1,8 liter er der ris nok til familien eller til rester dagen efter. Når risene er færdige, holder den dem varme, og en sikring slår fra, hvis vandet er kogt væk. Glaslåget gør, at du kan følge med uden at løfte låget og slippe dampen ud. Ledningen er 1,1 meter, så stil den tæt ved en stikkontakt.</p>
 HTML,
-			'good'    => [ 'Dig, der vil have det enkelt', 'Lavt budget', 'Ris til hele familien' ],
-			'less'    => [ 'Dig, der vil holde risene varme længe', 'Flere programmer' ],
+			'good'    => [ 'Lavt budget', 'Ris til hele familien', 'Dig, der vil have det enkelt' ],
+			'less'    => [ 'Dig, der vil have flere programmer' ],
 		],
 		[
 			'ean'     => '4016432425188',

@@ -16,34 +16,32 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '5708642065443',
-			'price'   => 793,
-			'name'    => 'OBH Nordica bagemaskine, stål',
+			'ean'     => '8721325404213',
+			'price'   => 1144,
+			'name'    => 'Fornello Supremo bagemaskine',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => '12 programmer, timer på op til 13 timer og hold varm i en time – friskbagt brød, når det passer dig.',
+			'verdict' => 'Bager brød på op til 1000 g, har timer og et glutenfrit program – og bageformen har keramisk belægning.',
 			'why'     => <<<'HTML'
-<p>OBH Nordicas bagemaskine i stål gør hjemmebagt brød til en hverdagsting. Du hælder ingredienserne i, og maskinen ælter, hæver og bager helt af sig selv. Den passer til dig, der gerne vil vågne op til duften af nybagt brød uden at stå tidligt op.</p>
-<p>Du vælger mellem 12 programmer, blandt andet fuldkorn og hurtigbagning, og to brødstørrelser på 750 og 900 g. Skorpen kan bages lys eller mørk efter smag. Med timeren på op til 13 timer sætter du den i gang om aftenen, og bagefter holder den brødet lunt i op til 60 minutter. Gennem vinduet i låget kan du følge med undervejs.</p>
-<p>Bageformen med nonstick tages ud i håndtaget og er nem at gøre ren. Målebæger og opskrifter følger med – også en opskrift på glutenfrit brød.</p>
+<p>Fornello Supremo er bagemaskinen til husstanden, der spiser meget brød. Den kan bage brød på helt op til 1000 g, så et brød rækker til hele familien – eller til både morgenmad og madpakker.</p>
+<p>Med timeren kan du fylde den om aftenen og have brødet klar, når du står op. Der er også et glutenfrit program, hvis nogen i familien skal undgå gluten. Bageformen har en keramisk belægning i stedet for klassisk nonstick, og maskinen kommer med 2 års garanti.</p>
 HTML,
-			'good'    => [ 'Morgenbrød klar, når du står op', 'Familier, der spiser 750–900 g brød ad gangen', 'Nem rengøring' ],
-			'less'    => [ 'Dig, der vil bage brød større end 900 g' ],
+			'good'    => [ 'Familier – brød op til 1000 g', 'Glutenfrit brød', 'Morgenbrød klar, når du står op' ],
+			'less'    => [ 'Dig, der kun bager små brød til én' ],
 		],
 		[
-			'ean'     => '4016432428233',
-			'price'   => 1299,
-			'name'    => 'Gastroback Design brødmaskine Advanced',
-			'role'    => 'Flest muligheder',
+			'ean'     => '4011833001269',
+			'price'   => 979,
+			'name'    => 'Steba BM2 bagemaskine',
+			'role'    => 'Til brød, kage og marmelade',
 			'reviews' => [],
-			'verdict' => '18 programmer, automatisk ingrediensbeholder og tre brødstørrelser – fra 500 g til et helt kilo.',
+			'verdict' => 'Alt-i-én-maskine, der klarer brød, kage og marmelade uden at du selv skal ælte eller stå ved gryden.',
 			'why'     => <<<'HTML'
-<p>Gastroback Design Advanced er til dig, der vil have mere end brød ud af din bagemaskine. Med 18 faste programmer bager den fuldkornsbrød, franskbrød, søde brød, glutenfrit brød og risbrød – og den laver også kage, marmelade og yoghurt. Køber du den særlige isbeholder til, kan den endda lave is.</p>
-<p>Den automatiske ingrediensbeholder drysser nødder, kerner, tørret frugt eller chokolade i på det rigtige tidspunkt, så det fordeler sig jævnt i dejen. Du vælger brødstørrelse på 500, 750 eller 1000 g og tre grader af skorpe. Timeren sørger for, at brødet er færdigt, når du vil have det, og bagefter holdes det varmt i op til 60 minutter.</p>
-<p>Bageform og æltekrog har nonstick, så rengøringen er hurtigt klaret. Kabinettet er i rustfrit stål.</p>
+<p>Steba BM2 er til dig, der kan lide hjemmebag, men ikke har tid til at ælte og passe dejen. Du kommer ingredienserne i, og maskinen ælter, hæver og bager. Den kan også bruges til kage og marmelade, så den ikke kun står fremme på brøddage.</p>
+<p>Steba BM3 længere nede på listen er et andet bud fra samme mærke. Sammenlign de to modellers brødstørrelser og programmer hos butikken, før du vælger – især hvis I er mange, der skal mættes.</p>
 HTML,
-			'good'    => [ 'Dig, der vil eksperimentere med brød, kage og marmelade', 'Store familier – brød op til 1 kg', 'Brød med nødder og kerner' ],
-			'less'    => [ 'Lavt budget', 'Is kræver en isbeholder, der købes ekstra' ],
+			'good'    => [ 'Brød, kage og marmelade i én maskine', 'Dig, der vil bage uden besvær' ],
+			'less'    => [ 'Dig, der vil have det størst mulige brød' ],
 		],
 		[
 			'ean'     => '4011833001283',

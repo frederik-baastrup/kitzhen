@@ -30,33 +30,32 @@ HTML,
 			'less'    => [ 'Dig, der også vil lave fondue' ],
 		],
 		[
-			'ean'     => '4211129116497',
-			'price'   => 1149,
-			'name'    => 'WMF Lono Raclette',
-			'role'    => 'Nemmest at gøre ren',
+			'ean'     => '4211129132992',
+			'price'   => 725,
+			'name'    => 'WMF Lono Raclette til 4 personer',
+			'role'    => 'Bedst til små husstande',
 			'reviews' => [],
-			'verdict' => 'Raclette i rustfrit Cromargan-stål med justerbar varme og dele, der kan komme i opvaskemaskinen.',
+			'verdict' => 'Kompakt raclette til fire i Cromargan-stål med vendbar grillplade og justerbar varme.',
 			'why'     => <<<'HTML'
-<p>WMF Lono er racletten til dig, der vil have kvalitet, der holder. Kabinettet er i WMF's rustfrie Cromargan-stål, og den aftagelige grillplade har en ridsefast non-stick-belægning. Pladen kan bruges til alt fra saftige bøffer til pandekager.</p>
-<p>Du styrer selv varmen med flere temperaturindstillinger, så du kan skrue ned, når snakken går, og op, når der skal grilles. De 1500 W giver kræfter nok til en hel aftens raclette.</p>
-<p>Med følger 8 non-stick-pander og 8 spatler. De tåler opvaskemaskine ligesom grillpladen, så oprydningen efter festen tager få minutter.</p>
+<p>Er I sjældent mere end fire om bordet, fylder en raclette til otte unødvendigt meget. WMF Lono i firepersoners-udgaven er mindre og har et kabinet i WMF's rustfrie Cromargan-stål, som er nemt at tørre af og ser pænt ud på bordet.</p>
+<p>Grillpladen er støbt og har non-stick-belægning, og den kan vendes, så du kan vælge mellem en flad side og en side med riller. Temperaturen kan justeres, og en lampe viser, at der er tændt. Det gør den god til en hyggelig aften for parret eller den lille familie.</p>
 HTML,
-			'good'    => [ 'Nem oprydning', 'Dig, der vil styre varmen', 'Raclette hele året' ],
-			'less'    => [ 'Dig, der vil have den letteste model (6,5 kg)' ],
+			'good'    => [ 'Par og små familier', 'Dig, der vil vælge mellem flad og riflet grillflade' ],
+			'less'    => [ 'Selskaber med mere end fire gæster' ],
 		],
 		[
-			'ean'     => '4008146045141',
-			'price'   => 1339,
-			'name'    => 'Severin RG 2379 røgfri raclette',
-			'role'    => 'Mindst os i stuen',
+			'ean'     => '8712836975002',
+			'price'   => 649,
+			'name'    => 'Princess Pure 8 raclettegrill',
+			'role'    => 'Med bambusdesign',
 			'reviews' => [],
-			'verdict' => 'Raclette med indbygget luftfilter, der skærer ned på røg og madlugt, når der grilles ved spisebordet.',
+			'verdict' => 'Raclette til otte i bambusdesign, hvor panderne har deres egen plads at køle af på.',
 			'why'     => <<<'HTML'
-<p>Det kedelige ved raclette er tit, at gardinerne og sofaen dufter af stegt bacon dagen derpå. Severin RG 2379 er bygget til at tage noget af det problem: Et luftfilter sidder i selve apparatet og trækker røgen til sig, så der kommer mindre os og lugt ud i rummet.</p>
-<p>Det gør den til et godt bud, hvis I bor i lejlighed, har en åben køkken-alrumsløsning eller bare ikke vil lufte ud i en time efter maden. Ellers er det raclette, som du kender det, hvor alle laver deres egen mad ved bordet.</p>
+<p>Princess Pure 8 er racletten til dig, der gerne vil have, at grillen passer ind på et pænt dækket bord. Den er udført i naturligt bambus og har plads til otte, så hele familien eller en vennegruppe kan lave mad sammen.</p>
+<p>En lille, men praktisk detalje er det indbyggede område, hvor de varme pander kan stå og køle af efter brug. Så skal du ikke lede efter et sted at stille dem. Ellers er det klassisk raclette med grill ovenpå og ost i panderne nedenunder.</p>
 HTML,
-			'good'    => [ 'Lejligheder og åbne køkkener', 'Dig, der ikke vil have madlugt i stuen' ],
-			'less'    => [ 'Dig, der vil holde prisen nede' ],
+			'good'    => [ 'Dig, der går op i udseendet på bordet', 'Op til 8 personer' ],
+			'less'    => [ 'Dig, der vil have den billigste model' ],
 		],
 		[
 			'ean'     => '7350101117910',

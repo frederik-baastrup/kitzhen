@@ -10,26 +10,27 @@ return [
 	'date'     => '2026-11-15 12:00:00',
 	'keyword'  => 'hvidvinsglas',
 	'title'    => 'Hvidvinsglas: Vores bud på de 5 bedste',
-	'excerpt'  => 'Et godt hvidvinsglas holder vinen kølig og samler de friske aromaer, så du får mere ud af hver flaske. Her er vores bud på de 5 bedste hvidvinsglas fra de butikker, vi samarbejder med – fra et stort sæt til middagen til glas målrettet chardonnay og riesling.',
+	'excerpt'  => 'Et godt hvidvinsglas holder vinen kølig og samler de friske aromaer, så du får mere ud af hver flaske. Her er vores bud på de 5 bedste hvidvinsglas fra de butikker, vi samarbejder med – fra et alsidigt glas til næsten al hvidvin til glas målrettet chardonnay og riesling.',
 	'more_cat' => 'hvidvinsglas',
 	'intro'    => <<<'HTML'
 <p>Hvidvin stiller andre krav til glasset end rødvin. Den skal helst blive ved med at være kølig, mens du drikker den, og de friske, frugtige og blomstrede noter skal samles, så de når næsen. Derfor er et hvidvinsglas som regel mindre end et rødvinsglas, med en smallere skål og en åbning, der snævrer ind mod toppen. Den mindre overflade betyder også, at vinen ikke varmes så hurtigt op i glasset.</p>
-<p>Herunder finder du vores bud på de 5 bedste hvidvinsglas lige nu: et stort sæt, der dækker hele bordet, et prisvenligt sæt med en anderledes skål, et dansk designglas til de friske vine, et rummeligt glas til fyldig chardonnay og et elegant glas til riesling. Under valgene får du en guide til størrelse, form, materiale og opvask, så du kan finde de hvidvinsglas, der passer til dine vine.</p>
+<p>Herunder finder du vores bud på de 5 bedste hvidvinsglas lige nu: et alsidigt glas til de fleste hvidvine, et prisvenligt sæt med en anderledes skål, et dansk designglas til de friske vine, et rummeligt glas til fyldig chardonnay og et elegant glas til riesling. Under valgene får du en guide til størrelse, form, materiale og opvask, så du kan finde de hvidvinsglas, der passer til dine vine.</p>
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '4003322249771',
-			'price'   => 559,
-			'name'    => 'Spiegelau Style hvidvinsglas 44 cl, 12 stk.',
+			'ean'     => '4003322223733',
+			'eans'    => [ '4003322223733', '4003322249771' ],
+			'price'   => 211,
+			'name'    => 'Spiegelau Style hvidvinsglas 44 cl, 4 stk.',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Tolv hvidvinsglas på 44 cl, formet til at fremhæve aromaerne og holde vinen kølig – fra Chablis til sauvignon blanc og riesling.',
+			'verdict' => 'Fire hvidvinsglas på 44 cl, formet til at fremhæve aromaerne og holde vinen kølig – fra Chablis til sauvignon blanc og riesling.',
 			'why'     => <<<'HTML'
 <p>Spiegelau Style er det valg, de fleste kan stille i skabet og bruge til næsten al hvidvin. Glasset er lavet til at løfte de fine aromaer frem og samtidig holde vinen ved en kølig serveringstemperatur. Det passer lige godt til en sprød Chablis til skaldyr, en sauvignon blanc med frisk syre og en blomstret riesling fra Tyskland.</p>
-<p>Med 44 cl er der god plads til at svinge vinen, uden at glasset bliver klodset. Og fordi du får tolv glas i æsken, kan du dække op til en stor middag uden at blande forskellige glas – og der er glas tilovers, hvis et enkelt går til.</p>
+<p>Med 44 cl er der god plads til at svinge vinen, uden at glasset bliver klodset. Æsken har fire glas, så det er nemt at starte med et sæt og købe flere af samme serie, når der skal dækkes op til flere.</p>
 HTML,
-			'good'    => [ 'Middage og større selskaber', 'Dig, der vil have ét glas til de fleste hvidvine' ],
-			'less'    => [ 'Dig med begrænset skabsplads' ],
+			'good'    => [ 'Hverdag og middage for fire', 'Dig, der vil have ét glas til de fleste hvidvine' ],
+			'less'    => [ 'Store selskaber – her skal du bruge flere æsker' ],
 		],
 		[
 			'ean'     => '0026102879238',

@@ -59,18 +59,18 @@ HTML,
 			'less'    => [ 'Små skabe' ],
 		],
 		[
-			'ean'     => '4003322308935',
-			'price'   => 839,
-			'name'    => 'Spiegelau Definition Bourgogne, 6 stk.',
+			'ean'     => '4003322298939',
+			'price'   => 299,
+			'name'    => 'Spiegelau Definition Bourgogne 96 cl, 2 stk.',
 			'role'    => 'Bedst luksus',
 			'reviews' => [],
-			'verdict' => 'Lette bourgogneglas i krystal – vejer de kun 130 gram.',
+			'verdict' => 'Stort bourgogneglas på 96 cl fra Spiegelaus lette Definition-serie.',
 			'why'     => <<<'HTML'
-<p>Definition er Spiegelaus lette serie. Bourgogneglasset vejer kun 130 gram og føles nærmest vægtløst, og serien forener lethed og elegance.</p>
-<p>Et bourgogneglas har en bred skål, der passer til elegante, aromatiske rødvine som pinot noir.</p>
+<p>Definition er Spiegelaus lette serie, hvor glassene er tynde og elegante. Bourgogneglasset rummer 96 cl, så der er god luft omkring vinen, selv om du kun hælder en lille skænk op.</p>
+<p>Den brede skål er lavet til lette og friske rødvine med god syre og blødere tanniner, fx pinot noir. Glassene sælges to og to, så du kan starte med et par og købe flere, når der er brug for det.</p>
 HTML,
 			'good'    => [ 'Pinot noir og bourgogne', 'Dig, der vil have et let, fint glas' ],
-			'less'    => [ 'Opvaskemaskinen hver dag' ],
+			'less'    => [ 'Opvaskemaskinen hver dag', 'Dig, der skal bruge mange glas på én gang' ],
 		],
 		[
 			'ean'     => '4001836095778',

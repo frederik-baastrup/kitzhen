@@ -16,18 +16,18 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '4242005400577',
-			'price'   => 1149,
-			'name'    => 'Bosch Serie 6 ErgoMaster MSM6M871 1200 W',
+			'ean'     => '4242005340583',
+			'price'   => 799,
+			'name'    => 'Bosch Serie 6 ErgoMaster MSM6M810 1200 W',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Kraftig stavblender på 1200 W i rustfrit stål med tilbehør, der også kan snitte, rive, hakke og ælte.',
+			'verdict' => 'Kraftig stavblender på 1200 W i rustfrit stål med ergonomisk greb og nem hastighedskontrol.',
 			'why'     => <<<'HTML'
-<p>Bosch ErgoMaster Serie 6 MSM6M871 er stavblenderen til dig, der vil have ét apparat til mange opgaver. Motoren på 1200 W er bygget til at klare hårde råvarer, så den ikke kun er til suppe, men også tåler de hårdere ingredienser.</p>
-<p>Det, der løfter den, er tilbehøret: Ud over at blende kan den snitte, rive, hakke og ælte, så den i mange køkkener kan tage over fra en lille foodprocessor. Grebet er ergonomisk formet, så den er rar at holde, også når der skal blendes længe.</p>
+<p>Bosch ErgoMaster Serie 6 MSM6M810 er en stavblender til hverdagen, der også kan tage fat, når det bliver hårdt. Motoren på 1200 W er beregnet til at klare hårde ingredienser, så den ikke kun er til suppe, men også til nødder, rodfrugter og tykke puréer.</p>
+<p>Grebet er formet, så det ligger godt i hånden, og hastigheden styres enkelt, så du kan starte roligt og skrue op, når der er brug for det. Skaftet er i rustfrit stål, som er robust og nemt at skylle af efter brug. Det er et solidt valg til en fornuftig pris, hvis du bruger stavblenderen tit.</p>
 HTML,
-			'good'    => [ 'Dig, der vil have stavblender og minihakker i ét', 'Hårde råvarer og store portioner' ],
-			'less'    => [ 'Dig, der kun skal blende suppe en gang imellem' ],
+			'good'    => [ 'Dig, der bruger stavblenderen flere gange om ugen', 'Hårde råvarer og tykke puréer' ],
+			'less'    => [ 'Dig, der vil have mange tilbehørsdele med i købet' ],
 		],
 		[
 			'ean'     => '7610497620020',

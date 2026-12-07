@@ -14,22 +14,22 @@ return [
 	'more_cat' => 'kaffe-drikke',
 	'intro'    => <<<'HTML'
 <p>En god kop te begynder med en god kande. Teen skal have plads til at folde sig ud, vandet skal holde varmen, og kanden skal være let at hælde fra og nem at rengøre. En tekande er ikke bare et serveringskar – den er med til at bestemme, hvordan teen smager.</p>
-<p>Her er vores bud på de 5 bedste tekander lige nu. Vi har valgt kander i forskellige materialer og prisklasser: en let glaskande med presse til løse blade, en stor kande til selskabet, en elegant kande med bambushåndtag, en prisvenlig glaskande og en emaljeret kande, der holder godt på varmen. Til sidst får du en købsguide, der hjælper dig med at vælge materiale, størrelse og filter.</p>
+<p>Her er vores bud på de 5 bedste tekander lige nu. Vi har valgt kander i forskellige materialer og prisklasser: en klassisk hvid kande, der tåler opvaskemaskine, en stor kande til selskabet, en elegant kande med bambushåndtag, en prisvenlig glaskande og en emaljeret kande, der holder godt på varmen. Til sidst får du en købsguide, der hjælper dig med at vælge materiale, størrelse og filter.</p>
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '0727015373188',
-			'price'   => 299,
-			'name'    => 'Bodum Assam tekande 1 liter',
+			'ean'     => '6411800184953',
+			'price'   => 397,
+			'name'    => 'Iittala Teema tekande 1 liter',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Glaskande fra Bodum med filter og presse, så du kan brygge løse teblade som i en stempelkande.',
+			'verdict' => 'Hvid tekande på 1 liter fra Iittalas Teema-serie, der tåler opvaskemaskine, mikrobølgeovn og fryser.',
 			'why'     => <<<'HTML'
-<p>Bodum Assam er lavet til dig, der drikker løs te. Du kommer de løse teblade i det medfølgende filter, hælder varmt vand over, og når teen har trukket, presser du bladene ned. Princippet er det samme som i en stempelkande til kaffe, men kanden er tilpasset te.</p>
-<p>Kanden er i glas med glashåndtag og et retro-design, så du kan følge med i, hvordan farven udvikler sig. Den rummer 1 liter, hvilket er nok til to-tre store krus. Det er et nemt og pænt valg, der klarer hverdagens te uden besvær.</p>
+<p>Iittala Teema er en enkel, hvid kande, der passer ind på næsten ethvert bord, både til morgenteen i hverdagen og når der kommer gæster. Den rummer 1 liter, hvilket rækker til to-tre store krus eller fire mindre kopper.</p>
+<p>Det praktiske er, at kanden tåler både opvaskemaskine, mikrobølgeovn og fryser, så du ikke skal tænke over, hvordan den bliver gjort ren. Teema er en stor serie med kopper, skåle og tallerkener i mange størrelser og farver, så kanden er nem at kombinere med det service, du måske allerede har. Brug en tesi eller teposer, hvis du drikker løs te.</p>
 HTML,
-			'good'    => [ 'Dig, der drikker løs te hver dag', 'Dig, der vil have det enkelt' ],
-			'less'    => [ 'Dig, der vil have en kande, der holder te varm i timevis' ],
+			'good'    => [ 'Dig, der drikker te hver dag', 'Dig, der vil kunne vaske kanden i maskinen' ],
+			'less'    => [ 'Dig, der vil have en indbygget presse til løse teblade' ],
 		],
 		[
 			'ean'     => '0699965181154',

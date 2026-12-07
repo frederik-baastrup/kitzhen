@@ -16,25 +16,10 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '3123840013270',
-			'price'   => 309,
-			'name'    => 'Opinel No. 8 svampekniv med hylster',
-			'role'    => 'Bedst samlet',
-			'reviews' => [],
-			'verdict' => 'Skaft i egetræ med børste, 8 cm stålblad og læderhylster – leveret i en gaveæske af træ.',
-			'why'     => <<<'HTML'
-<p>Opinel No. 8 er svampekniven til dig, der vil have et redskab, der er en fornøjelse at tage med i skoven. Du skærer svampen af ved foden og børster jord og nåle af med det samme med børsten for enden af skaftet. Så kommer svampene rene hjem, og du sparer tid i køkkenet.</p>
-<p>Bladet på 8 cm er i rustfrit stål og er både skarpt og holdbart. Skaftet på 11 cm er i egetræ, der ligger godt i hånden og ser flot ud.</p>
-<p>Med følger et hylster i brunt læder, så kniven er beskyttet i kurven eller lommen. Den leveres i en pæn gaveæske af træ, hvilket gør den til en oplagt gave til svampeelskeren.</p>
-HTML,
-			'good'    => [ 'Svampejægere', 'Gaver', 'Dig, der vil have naturmaterialer' ],
-			'less'    => [ 'Børn – bladet er spidst' ],
-		],
-		[
 			'ean'     => '7391846014508',
 			'price'   => 217,
 			'name'    => 'Morakniv Karl-Johan svampekniv',
-			'role'    => 'Bedst sikkerhed',
+			'role'    => 'Bedst samlet',
 			'reviews' => [],
 			'verdict' => 'Kniv uden spids med børste af ægte hestehår – sikker i lommen og klar til svampeturen.',
 			'why'     => <<<'HTML'
@@ -44,6 +29,20 @@ HTML,
 HTML,
 			'good'    => [ 'Familieture i skoven', 'Lommen eller tasken', 'Venstrehåndede' ],
 			'less'    => [ 'Andet arbejde end svampe', 'Tåler ikke opvaskemaskine' ],
+		],
+		[
+			'ean'     => '7394150183427',
+			'price'   => 206,
+			'name'    => 'Sagaform Karl-Johan svampetaske med svampekniv',
+			'role'    => 'Bedst med taske',
+			'reviews' => [],
+			'verdict' => 'Taske og kurv i ét med en foldbar svampekniv, der har sin egen lomme.',
+			'why'     => <<<'HTML'
+<p>Sagaforms Karl-Johan-sæt er til dig, der vil have det hele med i skoven i ét køb. Du får en svampetaske, der fungerer som en blanding af kurv og taske, og en foldbar svampekniv, der har sin egen lille lomme inde i tasken. Så ligger kniven ikke og roder rundt mellem svampene, og du ved altid, hvor den er.</p>
+<p>Fordi kniven kan foldes sammen, er bladet beskyttet, når den ikke er i brug. Sættet er et godt udgangspunkt for nye svampejægere og en oplagt gave til en, der gerne vil i gang med at gå i svampe.</p>
+HTML,
+			'good'    => [ 'Nye svampejægere', 'Gaver', 'Dig, der vil have taske og kniv samlet' ],
+			'less'    => [ 'Dig, der allerede har en kurv' ],
 		],
 		[
 			'ean'     => '6412456818001',

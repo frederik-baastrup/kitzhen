@@ -10,28 +10,28 @@ return [
 	'slug'     => 'bedste-koekkenmaskine-med-kogefunktion',
 	'date'     => '2026-11-25 10:00:00',
 	'keyword'  => 'køkkenmaskine med kogefunktion',
-	'title'    => 'Køkkenmaskine med kogefunktion: Vores bud på de 4 bedste',
-	'excerpt'  => 'En køkkenmaskine med kogefunktion hakker, rører, vejer og varmer i samme skål – fra suppe og risotto til sauce og dessert. Her er vores bud på de 4 bedste fra de butikker, vi samarbejder med.',
+	'title'    => 'Køkkenmaskine med kogefunktion: Vores bud på de 3 bedste',
+	'excerpt'  => 'En køkkenmaskine med kogefunktion hakker, rører, vejer og varmer i samme skål – fra suppe og risotto til sauce og dessert. Her er vores bud på de 3 bedste fra de butikker, vi samarbejder med.',
 	'more_cat' => 'koekkenmaskiner',
 	'intro'    => <<<'HTML'
 <p>Forestil dig, at suppen laver sig selv: grøntsagerne bliver hakket, tilsat væske, varmet op og blendet glat – uden at du skifter mellem kasserolle, blender og komfur. Det er idéen bag en køkkenmaskine med kogefunktion. Mange kender typen fra Thermomix, men flere mærker laver i dag maskiner med indbygget varmeelement i skålen.</p>
 <p>Det er en anden slags køkkenhjælper end en almindelig røremaskine. Her står maskinen for hele forløbet fra råvare til færdig ret, og du kan stille en temperatur og en tid ind, mens du bruger tiden på noget andet. Prisen er høj, så det er en maskine, der skal bruges ofte for at give mening.</p>
-<p>Herunder er vores bud på de 4 bedste køkkenmaskiner med kogefunktion fra de butikker, vi samarbejder med – fra en prisvenlig kogeblender til professionelle maskiner med induktionsvarme. Nederst får du en købsguide, så du kan vælge efter dit behov.</p>
+<p>Herunder er vores bud på de 3 bedste køkkenmaskiner med kogefunktion fra de butikker, vi samarbejder med – fra en prisvenlig kogeblender til professionelle maskiner med induktionsvarme. Nederst får du en købsguide, så du kan vælge efter dit behov.</p>
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '5011423206080',
-			'price'   => 6990,
-			'name'    => 'Kenwood Cooking Chef XL',
+			'ean'     => '8414234231307',
+			'price'   => 8999,
+			'name'    => 'Taurus Mycook 1.8 Thermal Blender',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Køkkenmaskine med induktionsvarme fra 20 til 180 °C, indbygget vægt og touchskærm, der guider dig gennem opskrifterne.',
+			'verdict' => 'Induktionsopvarmet multifunktionsmaskine, der er tænkt som erstatning for flere apparater i køkkenet.',
 			'why'     => <<<'HTML'
-<p>Kenwood Cooking Chef XL samler tre ting, som ellers kræver hver sin maskine: omrøring, madlavning og vejning. Skålen varmes af induktion, og temperaturen kan indstilles fra 20 til 180 °C. Det giver et bredt spillerum, fra mild opvarmning i den lave ende til egentlig kogning og stegning i den høje.</p>
-<p>Den integrerede EasyWeigh-vægt gør, at du kan veje ingredienserne direkte i skålen, og CookAssist-touchskærmen hjælper dig med at styre processen. Er du vant til en klassisk røremaskine, vil du genkende formatet – her har du bare en varmekilde med i pakken. Det gør den til et godt valg, hvis du både bager og laver varm mad.</p>
+<p>Taurus Mycook 1.8 er bygget som en alt-i-én-maskine med induktionsvarme. Tanken er, at den kan overtage opgaver fra flere af de apparater, du har stående i dag – for eksempel blender og kasserolle – og samle dem i én enhed på bordet.</p>
+<p>Fordi varmen kommer fra induktion, kan maskinen regulere temperaturen i skålen efter opskriften. Det passer til dig, der kan lide at følge faste programmer og gerne vil have en maskine, der kan skifte mellem mange forskellige tilberedninger uden at du flytter rundt på maden.</p>
 HTML,
-			'good'    => [ 'Dig, der både bager og koger', 'Opskrifter, hvor temperaturen skal styres' ],
-			'less'    => [ 'Små køkkener med begrænset plads' ],
+			'good'    => [ 'Dig, der vil erstatte flere apparater', 'Mange forskellige retter med samme maskine' ],
+			'less'    => [ 'Det stramme budget' ],
 		],
 		[
 			'ean'     => '3016667293171',
@@ -46,20 +46,6 @@ HTML,
 HTML,
 			'good'    => [ 'Supper og saucer', 'Dig, der vil prøve konceptet uden stor investering' ],
 			'less'    => [ 'Dig, der vil have en maskine til bagning og æltning' ],
-		],
-		[
-			'ean'     => '8414234231307',
-			'price'   => 8999,
-			'name'    => 'Taurus Mycook 1.8 Thermal Blender',
-			'role'    => 'Bedst til alsidighed',
-			'reviews' => [],
-			'verdict' => 'Induktionsopvarmet multifunktionsmaskine, der er tænkt som erstatning for flere apparater i køkkenet.',
-			'why'     => <<<'HTML'
-<p>Taurus Mycook 1.8 er bygget som en alt-i-én-maskine med induktionsvarme. Tanken er, at den kan overtage opgaver fra flere af de apparater, du har stående i dag – for eksempel blender og kasserolle – og samle dem i én enhed på bordet.</p>
-<p>Fordi varmen kommer fra induktion, kan maskinen regulere temperaturen i skålen efter opskriften. Det passer til dig, der kan lide at følge faste programmer og gerne vil have en maskine, der kan skifte mellem mange forskellige tilberedninger uden at du flytter rundt på maden.</p>
-HTML,
-			'good'    => [ 'Dig, der vil erstatte flere apparater', 'Mange forskellige retter med samme maskine' ],
-			'less'    => [ 'Det stramme budget' ],
 		],
 		[
 			'ean'     => '8414234231352',
@@ -81,7 +67,7 @@ HTML,
 <h3>Hvad kan en køkkenmaskine med kogefunktion?</h3>
 <p>Maskinen har et varmeelement i eller under skålen og en motor, der kan køre alt fra langsom omrøring til hurtig hakning. Du lægger råvarerne i, vælger program eller indstiller tid, temperatur og hastighed selv, og maskinen klarer resten. Typiske retter er supper, saucer, risotto, grød, dampede grøntsager og desserter som fromage og creme.</p>
 <h3>Induktion eller kogeplade</h3>
-<p>Maskiner med induktionsvarme, som Kenwood Cooking Chef XL og Mycook-modellerne, varmer skålen direkte og kan som regel justere temperaturen hurtigt og præcist. En enkel kogeplade i bunden af en blenderkande er billigere og nem at bruge, men til gengæld mere begrænset i, hvad du kan lave.</p>
+<p>Maskiner med induktionsvarme, som Mycook-modellerne, varmer skålen direkte og kan som regel justere temperaturen hurtigt og præcist. En enkel kogeplade i bunden af en blenderkande er billigere og nem at bruge, men til gengæld mere begrænset i, hvad du kan lave.</p>
 <h3>Røremaskine eller blender som udgangspunkt</h3>
 <p>Kommer du fra bagningen, er en maskine bygget som en røremaskine med varme et naturligt valg: Den kan ælte, piske og samtidig varme. Er suppe og smoothies det vigtigste, er en kogeblender nemmere at håndtere og fylder mindre. Overvej, hvad du reelt kommer til at bruge mest. Se også vores guides til de bedste <a href="/bedste-foodprocessor/">foodprocessorer</a> og <a href="/bedste-blender/">blendere</a>, hvis du er i tvivl om, om du overhovedet har brug for varmefunktionen.</p>
 <h3>Størrelse, vægt og opbevaring</h3>

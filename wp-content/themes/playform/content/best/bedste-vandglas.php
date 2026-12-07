@@ -10,11 +10,11 @@ return [
 	'date'     => '2026-11-30 10:00:00',
 	'keyword'  => 'vandglas',
 	'title'    => 'Vandglas: Vores bud på de 5 bedste vandglas',
-	'excerpt'  => 'Her er vores bud på de 5 bedste vandglas fra de butikker, vi samarbejder med: fra stabile hverdagsglas til mundblæste designglas og krystal. Plus en guide til størrelse, materiale og holdbarhed.',
+	'excerpt'  => 'Her er vores bud på de 5 bedste vandglas fra de butikker, vi samarbejder med: fra stabile hverdagsglas til mundblæste designglas og klassiske glas med mønster. Plus en guide til størrelse, materiale og holdbarhed.',
 	'more_cat' => 'servering',
 	'intro'    => <<<'HTML'
 <p>Vandglas er noget af det, du bruger hver eneste dag: til vand ved middagen, saft til børnene, juice om morgenen og sodavand i weekenden. Alligevel får de sjældent den opmærksomhed, de fortjener. Et godt glas ligger rart i hånden, kan tåle opvaskemaskinen og ser pænt ud på bordet.</p>
-<p>Her er vores bud på de 5 bedste vandglas lige nu. Vi har valgt dem, så de dækker forskellige behov: et robust billigt glas, et sæt med seks hærdede glas, stabelbare glas til et lille skab, et mundblæst designglas og krystalglas til de fine lejligheder. Nederst i guiden hjælper vi dig med at vælge størrelse, materiale og antal.</p>
+<p>Her er vores bud på de 5 bedste vandglas lige nu. Vi har valgt dem, så de dækker forskellige behov: et robust billigt glas, et sæt med seks hærdede glas, stabelbare glas til et lille skab, et mundblæst designglas og klassiske glas med mønster til de fine lejligheder. Nederst i guiden hjælper vi dig med at vælge størrelse, materiale og antal.</p>
 HTML,
 	'picks'    => [
 		[
@@ -74,18 +74,18 @@ HTML,
 			'less'    => [ 'Dig, der skal bruge mange glas på et stramt budget' ],
 		],
 		[
-			'ean'     => '5722000105091',
-			'price'   => 184,
-			'name'    => 'Lyngby Glas Melodia vandglas, 6 stk.',
-			'role'    => 'Bedst som krystal',
+			'ean'     => '5722000362395',
+			'price'   => 271,
+			'name'    => 'Lyngby Glas Eaton vandglas 30 cl, 2 stk.',
+			'role'    => 'Bedst til festbordet',
 			'reviews' => [],
-			'verdict' => 'Seks krystalglas med smukke udskæringer, lavet efter Lyngby Glas’ patenterede metode.',
+			'verdict' => 'To vandglas på 30 cl med diamantmønster, inspireret af Lyngby Glas’ Eaton-glas fra 1960’erne.',
 			'why'     => <<<'HTML'
-<p>Melodia fra Lyngby Glas er en kollektion af krystalglas, der er fremstillet efter Lyngby Glas’ patenterede metode. Glassene er velegnede til saftevand og iste, og de har smukke udskæringer, som fanger og spreder lyset på bordet.</p>
-<p>Du får seks glas i sættet, så der er nok til et selskab. Krystal giver et finere udtryk end almindeligt glas og gør, at selv et glas vand ser festligt ud. Det er en god løsning til dig, der vil have noget ekstra til weekender og højtider.</p>
+<p>Eaton-serien fra Lyngby Glas bygger på et glas, som firmaet lavede i 1960’erne, og det kan ses på det diamantformede mønster, der dækker glasset. Mønstret fanger lyset, så selv et glas isvand ser lidt festligt ud på den dækkede middag.</p>
+<p>Glassene rummer 30 cl, hvilket er en god størrelse til vand, saft og sodavand. De sælges to og to, så du kan starte med et par og bygge sættet op, så det passer til antallet om bordet. Det er et oplagt valg, hvis du vil have noget ekstra til weekender og højtider.</p>
 HTML,
-			'good'    => [ 'Weekender og selskaber', 'Dig, der kan lide krystallens lysspil' ],
-			'less'    => [ 'Dig, der vil have ekstra robuste glas til hverdagen' ],
+			'good'    => [ 'Weekender og selskaber', 'Dig, der kan lide klassisk dansk glasdesign' ],
+			'less'    => [ 'Dig, der skal bruge mange glas på én gang' ],
 		],
 	],
 	'guide'    => <<<'HTML'

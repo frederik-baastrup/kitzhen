@@ -14,7 +14,7 @@ return [
 	'more_cat' => 'servering',
 	'intro'    => <<<'HTML'
 <p>Salaten, pastaen, kartoflerne og risene skal et sted hen, når de kommer på bordet, og det er her en god serveringsskål gør sit arbejde. Den skal være stor nok til, at du kan vende salaten uden at tabe halvdelen, pæn nok til at stå fremme, og nem nok at holde ren, når gæsterne er gået.</p>
-<p>Her er vores bud på de 5 bedste serveringsskåle lige nu. Vi har valgt dem, så du kan vælge mellem en billig farverig salatskål, en stor stentøjsskål, en klassiker i porcelæn, en smart skål til snacks med plads til skaller og en designskål i rustfrit stål. Nederst finder du en guide til størrelse, materiale og pleje.</p>
+<p>Her er vores bud på de 5 bedste serveringsskåle lige nu. Vi har valgt dem, så du kan vælge mellem en billig farverig salatskål, en stor stentøjsskål, en klassiker i porcelæn, et sæt små snackskåle i glas og en designskål i rustfrit stål. Nederst finder du en guide til størrelse, materiale og pleje.</p>
 HTML,
 	'picks'    => [
 		[
@@ -60,17 +60,17 @@ HTML,
 			'less'    => [ 'Dig, der vil have noget meget farverigt' ],
 		],
 		[
-			'ean'     => '5028420002881',
-			'price'   => 185,
-			'name'    => 'Joseph Joseph Double Dish serveringsskål 17 cm, grå',
+			'ean'     => '5713524043563',
+			'price'   => 251,
+			'name'    => 'Muubs Ripe snackskåle i glas, 4 stk.',
 			'role'    => 'Bedst til snacks',
 			'reviews' => [],
-			'verdict' => 'To stablede skåle i én: plads til oliven og nødder, og et sted til kerner og skaller.',
+			'verdict' => 'Fire små, mundblæste skåle i riflet glas til nødder, oliven og dip.',
 			'why'     => <<<'HTML'
-<p>Double Dish fra Joseph Joseph er lavet til, når du serverer snacks som oliven eller pistacienødder og har brug for et sted til kerner og skaller. Designet består af to skåle stablet oven på hinanden.</p>
-<p>Det er en smart løsning, fordi du slipper for en ekstra lille skål til affald, og bordet bliver nemmere at holde ryddeligt. Med sin diameter på 17 cm er den god til sofabordet, til forretter og til gæster, der nipper til et glas.</p>
+<p>Muubs Ripe er et sæt med fire små skåle i riflet glas, der passer til alt det, der skal stå fremme i små portioner: nødder, oliven, chips, dip eller lidt slik til kaffen. Skålene er mundblæste og har en organisk form, så de ikke er helt ens, og det giver et levende udtryk på bordet.</p>
+<p>Fordi der er fire, kan du sætte flere slags snacks frem på én gang eller fordele dem rundt på et langt bord, så alle kan nå. Glasset er neutralt og passer sammen med både porcelæn, stentøj og stål, du har i forvejen.</p>
 HTML,
-			'good'    => [ 'Oliven, nødder og pistacier', 'Sofabordet og forretter' ],
+			'good'    => [ 'Nødder, oliven og dip', 'Sofabordet og gæster' ],
 			'less'    => [ 'Dig, der skal bruge en stor skål til salat' ],
 		],
 		[
@@ -111,7 +111,7 @@ HTML,
 		[ 'Hvor mange serveringsskåle har jeg brug for?', 'To til tre i forskellige størrelser dækker de fleste behov. En stor til salat, en mellem til tilbehør og en lille til snacks er en god start.' ],
 		[ 'Kan serveringsskåle komme i opvaskemaskinen?', 'De fleste skåle af porcelæn, stentøj og stål kan. Tjek producentens anvisning, især hvis skålen har dekor, guld eller træ.' ],
 		[ 'Skal en serveringsskål være dyb eller lav?', 'Lave skåle er nemme at hjælpe sig fra og passer til salat, mens dybe skåle holder varmen og er bedre til kartofler, supper og saucer.' ],
-		[ 'Hvad bruger man en skål med to lag til?', 'Den bruges til snacks med skaller eller kerner, som pistacienødder og oliven. Den øverste del rummer maden, og den nederste samler skaller og sten.' ],
+		[ 'Hvad bruger man små snackskåle til?', 'Til nødder, oliven, chips, dip og andet, der serveres i små portioner. Flere små skåle fordelt på bordet gør det nemt for alle at nå.' ],
 		[ 'Hvordan får jeg skarpe mærker af skålen?', 'Prøv en blød svamp og et mildt rengøringsmiddel eller lidt bagepulver og vand. Undgå grov skuresvamp, der kan ridse glasuren.' ],
 		[ 'Kan en serveringsskål bruges som pynt?', 'Ja, mange skåle er pæne nok til at stå fremme med frugt, brød eller små ting. Det gælder især skåle i stål, farvet keramik eller klassisk design.' ],
 	],

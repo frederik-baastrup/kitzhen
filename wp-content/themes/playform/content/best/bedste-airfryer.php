@@ -58,15 +58,15 @@ HTML,
 			'less'    => [ 'Store familier' ],
 		],
 		[
-			'ean'     => '0622356280822',
-			'price'   => 2399,
-			'name'    => 'Ninja Double Stack XL 9,5 liter',
+			'ean'     => '0622356297868',
+			'price'   => 1424,
+			'name'    => 'Ninja Double Stack 7,6 liter',
 			'role'    => 'Bedst til lidt bordplads',
 			'reviews' => [],
-			'verdict' => 'To kurve stablet oven på hinanden – stor kapacitet uden at fylde i bredden.',
+			'verdict' => 'To kurve på i alt 7,6 liter, stablet oven på hinanden, så den ikke breder sig ud over køkkenbordet.',
 			'why'     => <<<'HTML'
-<p>Ninja Double Stack XL løser det største problem ved airfryere med to kurve: de fylder meget i bredden. Her er de to kurve stablet lodret. Du kan lave flere retter på én gang i en rummelig, men pladsbesparende airfryer.</p>
-<p>Den er dyrere end Dual Zone, men et godt valg, hvis du har lidt bordplads og stadig vil lave mad til hele familien.</p>
+<p>Ninja Double Stack (SL300EU) tager fat i det, der tit generer ved airfryere med to kurve: de fylder meget i bredden. Her sidder kurvene i stedet over hinanden, og de styres hver for sig, så du kan lave to retter på samme tid.</p>
+<p>Du får altså kapaciteten fra to kurve på et fodaftryk, der minder om en almindelig airfryer. Et godt valg, hvis bordpladsen er trang, men der stadig skal mad på bordet til hele familien.</p>
 HTML,
 			'good'    => [ 'Smalle køkkenborde', 'Familier' ],
 			'less'    => [ 'Dig med lavt hængende overskabe – tjek højden' ],

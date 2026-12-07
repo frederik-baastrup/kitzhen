@@ -18,14 +18,15 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '5706631228367',
-			'price'   => 259,
-			'name'    => 'Eva Trio Professional bradepande med rist 35 x 25 cm',
+			'ean'     => '5706631228343',
+			'eans'    => [ '5706631228343', '5706631228367' ],
+			'price'   => 359,
+			'name'    => 'Eva Trio Professional bradepande med rist 30 x 22 cm',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Bradepande på 35 x 25 cm med keramisk Slip-Let-belægning og rist – til grøntsager, kylling og fisk.',
+			'verdict' => 'Bradepande på 30 x 22 cm med keramisk Slip-Let-belægning og rist – til grøntsager, kylling og fisk.',
 			'why'     => <<<'HTML'
-<p>Eva Trio Professional er den bradepande, de fleste kan få glæde af hver uge. Den har en keramisk Slip-Let-belægning, så maden slipper nemmere, og opvasken bliver hurtigere overstået. Størrelsen på 35 x 25 cm passer til en middag til en lille familie, uden at panden fylder hele ovnen.</p>
+<p>Eva Trio Professional er den bradepande, de fleste kan få glæde af hver uge. Den har en keramisk Slip-Let-belægning, så maden slipper nemmere, og opvasken bliver hurtigere overstået. Med 30 x 22 cm er den til de mindre portioner – en middag til to eller en lille familie – og den fylder ikke hele ovnen.</p>
 <p>Risten følger med, og den gør panden mere alsidig. Sætter du risten i panden, kan fedtet dryppe af kyllingelår og fisk, mens grøntsagerne stegt nedenunder tager smag af saften. Er du ikke sikker på, hvilken bradepande du skal vælge, er denne en tryg start.</p>
 HTML,
 			'good'    => [ 'Hverdagens ovnretter', 'Dig, der vil have, at maden slipper' ],

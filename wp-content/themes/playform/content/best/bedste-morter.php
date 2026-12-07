@@ -9,26 +9,26 @@ return [
 	'date'     => '2026-11-10 10:00:00',
 	'keyword'  => 'morter',
 	'title'    => 'Morter: Vores bud på de 5 bedste',
-	'excerpt'  => 'Friskknuste krydderier smager af mere. Her er vores bud på de 5 bedste mortere fra de butikker, vi samarbejder med – i marmor, granit, støbejern og som mexicansk molcajete.',
+	'excerpt'  => 'Friskknuste krydderier smager af mere. Her er vores bud på de 5 bedste mortere fra de butikker, vi samarbejder med – i flodsten, granit, støbejern og som mexicansk molcajete.',
 	'more_cat' => 'knive-redskaber',
 	'intro'    => <<<'HTML'
 <p>Færdigmalede krydderier mister hurtigt duften. Knuser du dem selv lige før brug, får du langt mere smag ud af spidskommen, peber og koriander – og du kan blande dine egne krydderiblandinger, pesto og karrypasta. Det eneste, du skal bruge, er en god morter med en tung støder.</p>
-<p>Herunder er vores bud på de 5 bedste mortere fra de butikker, vi samarbejder med, lige nu. De fleste er i granit, som er det, flest søger efter, men vi har også taget en i marmor, en i støbejern og en mexicansk molcajete med. Nederst finder du en købsguide til materiale, størrelse og pleje.</p>
+<p>Herunder er vores bud på de 5 bedste mortere fra de butikker, vi samarbejder med, lige nu. De fleste er i granit, som er det, flest søger efter, men vi har også taget en i flodsten, en i støbejern og en mexicansk molcajete med. Nederst finder du en købsguide til materiale, størrelse og pleje.</p>
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '5713524050899',
-			'price'   => 301,
-			'name'    => 'Muubs Vita morter, marmor/seashell',
+			'ean'     => '5711973031407',
+			'price'   => 253,
+			'name'    => 'Muubs Valley morter 18 cm',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Tung og robust morter i marmor/seashell, der står stabilt på bordet, mens du knuser urter, krydderier og nødder.',
+			'verdict' => 'Morter i flodsten på 18 cm med rå yderside og poleret inderside – stor nok til pesto, og pæn nok til at stå fremme.',
 			'why'     => <<<'HTML'
-<p>Muubs Vita er morteren til dig, der vil have en solid arbejdshest, som også er pæn at se på. Med en vægt på over tre kilo står den stabilt på køkkenbordet, så du kan koncentrere dig om at knuse i stedet for at holde fast i skålen.</p>
-<p>Den solide konstruktion giver god modstand, når du knuser friske krydderurter, hele krydderier eller ristede nødder. Det gør den til et sikkert valg til både daglig brug og de lidt større madlavningsprojekter.</p>
+<p>Muubs Valley er lavet af flodsten. Udvendigt står stenen rå, mens indersiden er poleret, og den kontrast gør morteren til en, du gerne lader stå fremme på køkkenbordet i stedet for at gemme den væk i skabet.</p>
+<p>Med 18 cm er der god plads i skålen, så du kan lave pesto, krydderpasta og dressing uden at spilde – men den er stadig ikke større, end at et par peberkorn og lidt spidskommen også kan knuses i den. Et alsidigt valg, hvis du kun vil have én morter.</p>
 HTML,
-			'good'    => [ 'Stabil arbejdsplads til krydderier og nødder', 'Friske krydderurter' ],
-			'less'    => [ 'Små skabe, hvor den tunge vægt fylder' ],
+			'good'    => [ 'Pesto og krydderpasta', 'Dig, der vil have en morter, der pynter' ],
+			'less'    => [ 'Dig, der vil have en morter, der er let at flytte rundt på' ],
 		],
 		[
 			'ean'     => '4009839327742',

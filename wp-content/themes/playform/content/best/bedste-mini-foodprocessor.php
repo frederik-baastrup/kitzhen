@@ -43,15 +43,15 @@ HTML,
 			'less'    => [ 'Dig, der vil holde prisen nede' ],
 		],
 		[
-			'ean'     => '0622356219730',
-			'price'   => 349,
-			'name'    => 'Ninja Express Chop',
+			'ean'     => '7044876099433',
+			'price'   => 339,
+			'name'    => 'Wilfa Essential Chop MC3B-400S minihakker',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],
-			'verdict' => 'Kompakt minihakker, der hakker, mixer og purerer – til en lav pris.',
+			'verdict' => 'Minihakker på 400 W med en skål på 1,2 liter og tre aftagelige knive – meget plads for pengene.',
 			'why'     => <<<'HTML'
-<p>Ninja Express Chop er et af de billigste valg i guiden. Den er en løsning til køkkener med begrænset bordplads, hvor du kan hakke, mixe og purere ingredienserne til aftensmaden uden at finde den store foodprocessor frem.</p>
-<p>Til prisen er den et godt sted at starte, hvis du ikke har haft en minihakker før.</p>
+<p>Wilfa Essential Chop er en enkel minihakker, der betjenes med én stor knap på toppen af låget. Motoren er på 400 W, og skålen rummer 1,2 liter, så der er plads til mere end et enkelt løg – nødder, chokolade, krydderurter og pesto klarer den også.</p>
+<p>Den har tre aftagelige knive, og tilbehørsdelene kan komme i opvaskemaskinen, så den er hurtig at gøre klar igen. Til prisen er den et godt sted at starte, hvis du ikke har haft en minihakker før.</p>
 HTML,
 			'good'    => [ 'Dig, der vil prøve en minihakker', 'Små køkkener' ],
 			'less'    => [ 'Daglig brug til store mængder' ],

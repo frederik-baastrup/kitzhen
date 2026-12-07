@@ -58,34 +58,35 @@ HTML,
 			'less'    => [ 'Dig, der vil have en kande, der kan tåle hårdhændet brug' ],
 		],
 		[
-			'ean'     => '8006363011617',
-			'price'   => 219,
-			'name'    => 'Bialetti Moka Express 1 kop',
+			'ean'     => '8006363011662',
+			'eans'    => [ '8006363011662', '8006363011617' ],
+			'price'   => 719,
+			'name'    => 'Bialetti Moka Express 12 kopper',
 			'role'    => 'Den klassiske original',
 			'reviews' => [],
-			'verdict' => 'Den ikoniske Moka Express i aluminium i den mindste størrelse – én stærk, italiensk kop på gas, el og keramisk.',
+			'verdict' => 'Den ikoniske Moka Express i aluminium i den største udgave – stærk, italiensk kaffe til 12 kopper på gas, el og keramisk.',
 			'why'     => <<<'HTML'
 <p>Bialetti Moka Express er kanden, som de fleste har set på et italiensk komfur. Den brygger med damp, tryk og varme, og det er hele hemmeligheden. Du fylder vand i bunden, sætter tragten i, kommer kaffen i og skruer de to dele godt sammen. Så skal den bare stå på komfuret ved middel varme.</p>
-<p>Når kaffen er færdig, tager du kanden af og skænker direkte fra den. Udgaven til 1 kop er lavet til dig, der drikker én lille, stærk kop ad gangen – og fordi en mokkakande altid skal fyldes helt, spilder du hverken kaffe eller vand. Den fylder næsten ingenting og er nem at have med i sommerhuset.</p>
+<p>Når kaffen er færdig, tager du kanden af og skænker direkte fra den. Udgaven til 12 kopper er til husstanden eller selskabet, hvor flere skal have kaffe på samme tid. Husk, at en mokkakande altid skal fyldes helt, så den passer bedst, når I faktisk er mange om kaffen.</p>
 <p>Den er i aluminium og virker på gas, el og keramiske kogeplader, men ikke på induktion. Skyl den i hånden – den tåler ikke opvaskemaskine.</p>
 HTML,
-			'good'    => [ 'Dig, der vil have originalen', 'Én person og én kop ad gangen', 'Gas, el og keramisk komfur' ],
-			'less'    => [ 'Induktion', 'Opvaskemaskine', 'Kaffe til flere på én gang' ],
+			'good'    => [ 'Dig, der vil have originalen', 'Kaffe til mange på én gang', 'Gas, el og keramisk komfur' ],
+			'less'    => [ 'Induktion', 'Opvaskemaskine', 'Én person – kanden skal fyldes helt' ],
 		],
 		[
-			'ean'     => '8006363029087',
-			'price'   => 494,
-			'name'    => 'Bialetti mokkabrygger til induktion 4 kopper',
+			'ean'     => '8006363029100',
+			'eans'    => [ '8006363029100', '8006363029087' ],
+			'price'   => 512,
+			'name'    => 'Bialetti mokkabrygger til induktion 2 kopper',
 			'role'    => 'Bedst til induktion',
 			'reviews' => [],
-			'verdict' => 'Mokkakande i to lag: rustfrit stål udenpå til induktion og aluminium indeni for jævn varme – til 4 kopper.',
+			'verdict' => 'Mokkakande i to lag: rustfrit stål udenpå til induktion og aluminium indeni for jævn varme – til 2 kopper.',
 			'why'     => <<<'HTML'
 <p>Har du induktion, er denne Bialetti løsningen. Den er bygget i to lag: Det ydre lag af rustfrit stål gør, at kanden virker på induktionskogeplader, og det indre lag af aluminium fordeler varmen jævnt, så kaffen brygges ensartet.</p>
-<p>Den rummer op til 4 kopper espresso – lidt mere end de mindste kander i guiden – og giver den fyldige, aromatiske kaffe, du kender fra det italienske køkken. Her er den i sort og sølv, men den findes i flere farver, så du kan vælge en, der passer til dit køkken.</p>
-<p>Kanden er kun 18 cm høj og vejer 0,66 kg, så den er nem at gemme i skabet.</p>
+<p>Den brygger 2 kopper espresso ad gangen – passende til én eller to – og giver den fyldige, aromatiske kaffe, du kender fra det italienske køkken.</p>
 HTML,
-			'good'    => [ 'Induktionskogeplader', 'Kaffe til to–fire personer', 'Moderne køkkener' ],
-			'less'    => [ 'Dig uden induktion – Moka Express er billigere' ],
+			'good'    => [ 'Induktionskogeplader', 'Kaffe til én–to personer', 'Moderne køkkener' ],
+			'less'    => [ 'Dig uden induktion – en klassisk aluminiumskande er nok' ],
 		],
 	],
 	'guide'    => <<<'HTML'

@@ -46,15 +46,15 @@ HTML,
 			'less'    => [ 'Dig, der foretrækker faste, solide håndtag' ],
 		],
 		[
-			'ean'     => '3168430383647',
-			'price'   => 535,
-			'name'    => 'Tefal Ingenio Excellence keramisk stegepandesæt 3 dele',
+			'ean'     => '3168430336605',
+			'price'   => 725,
+			'name'    => 'Tefal Ingenio Expertise stegepandesæt 24 + 28 cm, 3 dele',
 			'role'    => 'Bedst til ovn og servering',
 			'reviews' => [],
-			'verdict' => 'Keramisk sæt med Tefals aftagelige Ingenio-håndtag – fra komfur til ovn eller direkte på bordet.',
+			'verdict' => 'To pander på 24 og 28 cm med Titanium-belægning, Thermo-Spot og ét aftageligt håndtag.',
 			'why'     => <<<'HTML'
-<p>Kernen i Ingenio Excellence-systemet er det patenterede, aftagelige håndtag. Med et enkelt klik kan du tage håndtaget af og flytte panderne direkte fra komfuret til ovnen – eller bruge dem som stilrene serveringsfade på bordet.</p>
-<p>Sættet har en keramisk belægning og indeholder tre dele, så du har både pander og håndtag, der passer sammen. Det er et godt valg, hvis du har en lille ovn eller bare kan lide at lave mad i få og alsidige redskaber.</p>
+<p>I Tefals Ingenio-sæt sidder håndtaget ikke fast på panden. Du klikker det på, når du steger på komfuret, og tager det af igen, når panden skal videre i ovnen eller stå på bordet som serveringsfad. Uden håndtag kan de to pander også stables og fylde mindre i skabet.</p>
+<p>Expertise-sættet består af en pande på 24 cm, en på 28 cm og ét håndtag. Indersiden har Tefals Titanium-belægning, så maden slipper let, og Thermo-Spot i bunden viser, når panden har den rette temperatur, før du lægger maden på.</p>
 HTML,
 			'good'    => [ 'Retter, der skal fra komfur til ovn', 'Dig, der også vil servere i panden', 'Små skabe' ],
 			'less'    => [ 'Dig, der ikke kan lide, at håndtaget skal tages af og sættes på' ],

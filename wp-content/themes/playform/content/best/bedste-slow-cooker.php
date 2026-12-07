@@ -46,19 +46,18 @@ HTML,
 			'less'    => [ 'Små køkkener – den fylder og vejer 15 kg' ],
 		],
 		[
-			'ean'     => '0810102266538',
-			'price'   => 1299,
-			'name'    => 'Instant Pot multicooker 5,7 liter',
+			'ean'     => '0810028585812',
+			'price'   => 899,
+			'name'    => 'Instant Pot Duo Mini 3 multicooker 3 liter',
 			'role'    => 'Bedst til trykkogning',
 			'reviews' => [],
-			'verdict' => 'Trykkoger og slow cooker i én: 5,7 liter til seks portioner og fire pladser til dine egne favoritindstillinger.',
+			'verdict' => 'Kompakt multicooker på 3 liter med 7 funktioner, bl.a. trykkoger, slow cooker, riskoger og yoghurt.',
 			'why'     => <<<'HTML'
-<p>Instant Pot på 5,7 liter er til familien, der vil have både hurtig og langsom mad fra samme gryde. En travl hverdag trykkoger du gryderetten på kort tid, og i weekenden slår du over på slow cooking og lader den simre. Den kan også sautere og dampe – i alt 7 funktioner – og rummer op til 6 portioner.</p>
-<p>Har du en ret, du laver tit, gemmer du den som en af 4 egne forindstillinger og starter den med ét tryk. Statusindikatoren viser, hvor langt den er, så du ikke behøver at stå ved siden af. Låget kan låses, og dampen lukkes nemt og sikkert ud.</p>
-<p>Indergryden og låget er i rustfrit stål og tåler opvaskemaskine. Effekten er 1000 W, og den vejer 5 kg.</p>
+<p>Instant Pot Duo Mini er til den lille husstand, der vil have både hurtig og langsom mad fra samme apparat. På en travl hverdag trykkoger du gryderetten eller suppen, så den er klar langt hurtigere end i en almindelig gryde, og i weekenden slår du over på slow cooking og lader den passe sig selv.</p>
+<p>Den har 7 funktioner i alt, og ud over trykkogning og slow cooking kan den også koge ris og lave yoghurt. Med 3 liter fylder den ikke meget på køkkenbordet og passer godt til en eller to personer, men den er for lille, hvis du vil lave mad til en hel familie eller til fryseren.</p>
 HTML,
-			'good'    => [ 'Familier op til 6 personer', 'Hurtige gryderetter på hverdage', 'Dig, der laver de samme retter tit' ],
-			'less'    => [ 'Store selskaber' ],
+			'good'    => [ 'Singler og par', 'Hurtige gryderetter på hverdage', 'Små køkkener' ],
+			'less'    => [ 'Familier og store portioner' ],
 		],
 		[
 			'ean'     => '0810102265463',

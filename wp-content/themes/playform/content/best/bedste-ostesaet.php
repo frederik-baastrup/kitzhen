@@ -30,15 +30,15 @@ HTML,
 			'less'    => [ 'Små budgetter' ],
 		],
 		[
-			'ean'     => '5712087100690',
-			'price'   => 300,
-			'name'    => 'Hâws Laguiole ostesæt 3 dele',
+			'ean'     => '8718719301166',
+			'price'   => 219,
+			'name'    => 'Laguiole Style de Vie osteknivsæt 3 dele',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],
-			'verdict' => 'Tre osteknive i Laguiole-stil til hårde, bløde og smørbare oste – leveres i gaveæske.',
+			'verdict' => 'Tre osteknive fra Laguiole Style de Vie, hver med sin form, så du er dækket ind til de forskellige oste på bordet.',
 			'why'     => <<<'HTML'
-<p>Hâws' ostesæt i Laguiole-stil indeholder tre forskellige osteknive, der dækker både hårde, bløde og smørbare oste, og leveres i gaveæske, klar til oste- eller tapasbordet.</p>
-<p>Til prisen er det et godt sæt at give væk eller have i skuffen til julefrokosten.</p>
+<p>Laguiole Style de Vie har samlet tre osteknive i ét sæt, og hver kniv har sin egen form, så du ikke skal bruge den samme kniv til en fast lagret ost og en blød, cremet ost. Det klassiske Laguiole-udtryk giver lidt fransk stemning på ostebordet.</p>
+<p>Prisen er til at have med at gøre, så det er et godt sæt at give væk eller have liggende i skuffen til julefrokosten og tapasaftenen.</p>
 HTML,
 			'good'    => [ 'Gaver', 'Tapas og ostebord' ],
 			'less'    => [ 'Dig, der vil have et sæt til mange år' ],
