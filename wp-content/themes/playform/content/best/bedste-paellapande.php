@@ -17,7 +17,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '3272343134231',
-			'price'   => 1337,
+			'price'   => 1247,
 			'name'    => 'Staub paellapande 34 cm',
 			'role'    => 'Bedst til komfuret',
 			'reviews' => [],
@@ -47,7 +47,7 @@ HTML,
 		],
 		[
 			'ean'     => '6416571001607',
-			'price'   => 484,
+			'price'   => 389,
 			'name'    => 'Muurikka paellapande 60 cm',
 			'role'    => 'Bedst til store selskaber',
 			'reviews' => [],

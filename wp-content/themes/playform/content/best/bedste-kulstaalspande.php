@@ -33,7 +33,7 @@ HTML,
 		],
 		[
 			'ean'     => '7350101112939',
-			'price'   => 129,
+			'price'   => 329,
 			'name'    => 'Mareld by Garcima kulstålspande 24 cm',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],

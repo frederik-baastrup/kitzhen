@@ -33,7 +33,7 @@ HTML,
 		],
 		[
 			'ean'     => '6410412116994',
-			'price'   => 174,
+			'price'   => 170,
 			'name'    => 'Mustang grillrist 40 x 60 cm, rustfrit stål',
 			'role'    => 'Bedst til stor flade',
 			'reviews' => [],

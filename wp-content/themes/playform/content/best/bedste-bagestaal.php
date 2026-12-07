@@ -46,7 +46,7 @@ HTML,
 		],
 		[
 			'ean'     => '7350100570150',
-			'price'   => 450,
+			'price'   => 373,
 			'name'    => 'Gourmetstål rundt pizzastål 30 cm',
 			'role'    => 'Bedst til grill og små ovne',
 			'reviews' => [],

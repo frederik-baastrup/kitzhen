@@ -33,7 +33,7 @@ HTML,
 		],
 		[
 			'ean'     => '6410412609380',
-			'price'   => 93,
+			'price'   => 91,
 			'name'    => 'Mustang grillhandsker, sort',
 			'role'    => 'Mest for pengene',
 			'reviews' => [],

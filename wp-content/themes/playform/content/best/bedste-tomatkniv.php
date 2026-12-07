@@ -48,7 +48,7 @@ HTML,
 		],
 		[
 			'ean'     => '6424002011606',
-			'price'   => 125,
+			'price'   => 124,
 			'name'    => 'Fiskars Hard Edge tomatkniv 11 cm',
 			'role'    => 'Bedst til holdbar skarphed',
 			'reviews' => [],

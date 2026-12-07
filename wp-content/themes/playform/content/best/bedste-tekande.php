@@ -14,26 +14,26 @@ return [
 	'more_cat' => 'kaffe-drikke',
 	'intro'    => <<<'HTML'
 <p>En god kop te begynder med en god kande. Teen skal have plads til at folde sig ud, vandet skal holde varmen, og kanden skal være let at hælde fra og nem at rengøre. En tekande er ikke bare et serveringskar – den er med til at bestemme, hvordan teen smager.</p>
-<p>Her er vores bud på de 5 bedste tekander lige nu. Vi har valgt kander i forskellige materialer og prisklasser: en klassisk hvid kande, der tåler opvaskemaskine, en stor kande til selskabet, en elegant kande med bambushåndtag, en prisvenlig glaskande og en emaljeret kande, der holder godt på varmen. Til sidst får du en købsguide, der hjælper dig med at vælge materiale, størrelse og filter.</p>
+<p>Her er vores bud på de 5 bedste tekander lige nu. Vi har valgt kander i forskellige materialer og prisklasser: en kande med stempel til løse blade, en stor kande til selskabet, en elegant kande med bambushåndtag, en prisvenlig glaskande og en emaljeret kande, der holder godt på varmen. Til sidst får du en købsguide, der hjælper dig med at vælge materiale, størrelse og filter.</p>
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '6411800184953',
-			'price'   => 397,
-			'name'    => 'Iittala Teema tekande 1 liter',
+			'ean'     => '5706631201544',
+			'price'   => 599,
+			'name'    => 'Eva Solo Nordic Kitchen stempeltekande 1 liter',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Hvid tekande på 1 liter fra Iittalas Teema-serie, der tåler opvaskemaskine, mikrobølgeovn og fryser.',
+			'verdict' => 'Tekande på 1 liter med stempel, så du brygger løse teblade og selv bestemmer, hvornår teen er færdig.',
 			'why'     => <<<'HTML'
-<p>Iittala Teema er en enkel, hvid kande, der passer ind på næsten ethvert bord, både til morgenteen i hverdagen og når der kommer gæster. Den rummer 1 liter, hvilket rækker til to-tre store krus eller fire mindre kopper.</p>
-<p>Det praktiske er, at kanden tåler både opvaskemaskine, mikrobølgeovn og fryser, så du ikke skal tænke over, hvordan den bliver gjort ren. Teema er en stor serie med kopper, skåle og tallerkener i mange størrelser og farver, så kanden er nem at kombinere med det service, du måske allerede har. Brug en tesi eller teposer, hvis du drikker løs te.</p>
+<p>Eva Solos stempeltekande fra Nordic Kitchen-serien er lavet til løs te. Den virker som en stempelkande til kaffe: bladene trækker frit i vandet, og når teen har den styrke, du kan lide, trykker du stemplet ned og stopper trækningen. Så undgår du, at teen trækker for længe og bliver bitter.</p>
+<p>Kanden rummer 1 liter, hvilket passer til to-tre store krus eller en lille runde ved bordet. Fordi stemplet sidder i selve kanden, behøver du hverken tesi eller teposer.</p>
 HTML,
-			'good'    => [ 'Dig, der drikker te hver dag', 'Dig, der vil kunne vaske kanden i maskinen' ],
-			'less'    => [ 'Dig, der vil have en indbygget presse til løse teblade' ],
+			'good'    => [ 'Dig, der drikker løs te hver dag', 'Dig, der vil styre, hvor stærk teen bliver' ],
+			'less'    => [ 'Store selskaber', 'Dig, der mest bruger teposer' ],
 		],
 		[
 			'ean'     => '0699965181154',
-			'price'   => 429,
+			'price'   => 479,
 			'name'    => 'Bodum Columbia tekande 1,5 liter',
 			'role'    => 'Bedst til selskabet',
 			'reviews' => [],
@@ -75,7 +75,7 @@ HTML,
 		],
 		[
 			'ean'     => '3272346500231',
-			'price'   => 1169,
+			'price'   => 1469,
 			'name'    => 'Staub tekande i sort',
 			'role'    => 'Bedst til at holde varmen',
 			'reviews' => [],

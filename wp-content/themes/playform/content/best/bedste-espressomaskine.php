@@ -46,7 +46,7 @@ HTML,
 		],
 		[
 			'ean'     => '8720389025419',
-			'price'   => 3577,
+			'price'   => 4699,
 			'name'    => 'Gaggia Classic E24',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],

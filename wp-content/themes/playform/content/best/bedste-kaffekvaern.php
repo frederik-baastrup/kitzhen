@@ -17,7 +17,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '8017709339883',
-			'price'   => 2295,
+			'price'   => 1495,
 			'name'    => 'Smeg CGF02 kaffekværn',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -32,7 +32,7 @@ HTML,
 		],
 		[
 			'ean'     => '8017790001058',
-			'price'   => 1469,
+			'price'   => 1436,
 			'name'    => 'Eppicotispai Colombia kaffekværn',
 			'role'    => 'Bedst manuel',
 			'reviews' => [],

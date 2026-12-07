@@ -17,7 +17,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '5722000105411',
-			'price'   => 300,
+			'price'   => 350,
 			'name'    => 'Holm Rullepølsepresse 21 x 10 x 7,5 cm',
 			'role'    => 'Vores bud',
 			'reviews' => [],

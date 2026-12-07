@@ -17,7 +17,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '5708642026390',
-			'price'   => 329,
+			'price'   => 256,
 			'name'    => 'OBH Nordica Inox Horizon',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],

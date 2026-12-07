@@ -17,7 +17,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '8006363018944',
-			'price'   => 862,
+			'price'   => 539,
 			'name'    => 'Bialetti Kaffebrygger Italy 6 kopper',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -45,7 +45,7 @@ HTML,
 		],
 		[
 			'ean'     => '5057982086541',
-			'price'   => 719,
+			'price'   => 429,
 			'name'    => 'La Cafetière espressobrygger',
 			'role'    => 'Se kaffen brygge',
 			'reviews' => [],

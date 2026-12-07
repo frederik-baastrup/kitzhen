@@ -19,7 +19,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '0719812742915',
-			'price'   => 104,
+			'price'   => 110,
 			'name'    => 'Oxo Good Grips ballonpiskeris',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -61,7 +61,7 @@ HTML,
 		],
 		[
 			'ean'     => '9334084005714',
-			'price'   => 157,
+			'price'   => 180,
 			'name'    => 'Dreamfarm Flisk sammenklappeligt ballonpiskeris',
 			'role'    => 'Bedst til lille skuffeplads',
 			'reviews' => [],

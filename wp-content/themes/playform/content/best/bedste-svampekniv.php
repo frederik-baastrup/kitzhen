@@ -61,7 +61,7 @@ HTML,
 		],
 		[
 			'ean'     => '8050714890499',
-			'price'   => 324,
+			'price'   => 300,
 			'name'    => 'Legnoart Porcino svampekniv',
 			'role'    => 'Bedst italiensk design',
 			'reviews' => [],

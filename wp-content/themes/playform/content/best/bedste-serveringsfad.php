@@ -19,7 +19,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '5709513280637',
-			'price'   => 187,
+			'price'   => 186,
 			'name'    => 'Rosendahl Grand Cru serveringsfad 34 cm',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -75,7 +75,7 @@ HTML,
 		],
 		[
 			'ean'     => '5713275243687',
-			'price'   => 477,
+			'price'   => 539,
 			'name'    => 'Georg Jensen Koppel ovalt serveringsfad 31 cm',
 			'role'    => 'Bedst til designet',
 			'reviews' => [],

@@ -17,7 +17,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '5413184912970',
-			'price'   => 549,
+			'price'   => 999,
 			'name'    => 'KitchenAid Mini foodprocessor 0,83 liter',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],

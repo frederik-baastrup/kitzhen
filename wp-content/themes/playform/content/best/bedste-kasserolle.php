@@ -75,7 +75,7 @@ HTML,
 		],
 		[
 			'ean'     => '5412191974162',
-			'price'   => 881,
+			'price'   => 861,
 			'name'    => 'Demeyere Black 5 kasserolle 1,5 liter / 16 cm',
 			'role'    => 'Til den kræsne',
 			'reviews' => [],

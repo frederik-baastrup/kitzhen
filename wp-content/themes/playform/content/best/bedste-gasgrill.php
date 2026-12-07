@@ -81,7 +81,7 @@ HTML,
 		],
 		[
 			'ean'     => '0062703123561',
-			'price'   => 6592,
+			'price'   => 6443,
 			'name'    => 'Broil King Crown 480 Shadow',
 			'role'    => 'Bedst til rotisseri',
 			'reviews' => [],

@@ -61,7 +61,7 @@ HTML,
 		],
 		[
 			'ean'     => '7350101114421',
-			'price'   => 299,
+			'price'   => 439,
 			'name'    => 'Mareld fleksibel filetkniv 19 cm, black',
 			'role'    => 'Bedst til fisk',
 			'reviews' => [],

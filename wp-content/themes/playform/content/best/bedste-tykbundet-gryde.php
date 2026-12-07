@@ -18,7 +18,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '5412191973202',
-			'price'   => 1230,
+			'price'   => 1202,
 			'name'    => 'Demeyere Black 5 gryde 20 cm, 3 l',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],

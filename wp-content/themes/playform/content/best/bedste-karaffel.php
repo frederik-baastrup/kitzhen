@@ -19,7 +19,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '9006206311118',
-			'price'   => 299,
+			'price'   => 269,
 			'name'    => 'Riedel Cabernet karaffel 1,05 liter',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -61,7 +61,7 @@ HTML,
 		],
 		[
 			'ean'     => '0026102256138',
-			'price'   => 549,
+			'price'   => 799,
 			'name'    => 'Chef & Sommelier Open Up dekanteringskaraffel 1,4 liter',
 			'role'    => 'Bedst til kraftig rødvin',
 			'reviews' => [],

@@ -74,7 +74,7 @@ HTML,
 		],
 		[
 			'ean'     => '8710103894735',
-			'price'   => 2105,
+			'price'   => 2699,
 			'name'    => 'Philips EP2224/10 fuldautomatisk espressomaskine',
 			'role'    => 'Enkel med damprør',
 			'reviews' => [],

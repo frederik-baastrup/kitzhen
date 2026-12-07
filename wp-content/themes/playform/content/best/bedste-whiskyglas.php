@@ -19,7 +19,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '4003762245463',
-			'price'   => 225,
+			'price'   => 265,
 			'name'    => 'Nachtmann Highland tumblerglas, 4 stk.',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -47,7 +47,7 @@ HTML,
 		],
 		[
 			'ean'     => '9006206513116',
-			'price'   => 169,
+			'price'   => 185,
 			'name'    => 'Riedel Tumbler O whiskeyglas, 2 stk.',
 			'role'    => 'Bedst stilkfri',
 			'reviews' => [],

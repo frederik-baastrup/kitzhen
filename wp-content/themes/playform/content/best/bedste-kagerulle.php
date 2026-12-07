@@ -19,7 +19,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '3272340058547',
-			'price'   => 279,
+			'price'   => 280,
 			'name'    => 'Staub kagerulle 45 cm, silikone og akacietræ',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -33,7 +33,7 @@ HTML,
 		],
 		[
 			'ean'     => '5708184130425',
-			'price'   => 49,
+			'price'   => 59,
 			'name'    => 'Royal Series kagerulle i bøgetræ',
 			'role'    => 'Bedste billige',
 			'reviews' => [],

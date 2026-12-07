@@ -35,7 +35,7 @@ HTML,
 		],
 		[
 			'ean'     => '3016667293171',
-			'price'   => 1326,
+			'price'   => 1293,
 			'name'    => 'OBH Nordica Perfectmix Cook',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],

@@ -71,7 +71,7 @@ HTML,
 		],
 		[
 			'ean'     => '8003299446735',
-			'price'   => 559,
+			'price'   => 614,
 			'name'    => 'Alessi Plissé MDL10 stavblender',
 			'role'    => 'Bedst design',
 			'reviews' => [],

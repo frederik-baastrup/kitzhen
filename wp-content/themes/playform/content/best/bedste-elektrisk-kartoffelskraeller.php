@@ -17,7 +17,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '7391091858896',
-			'price'   => 399,
+			'price'   => 314,
 			'name'    => 'Champion PS110 kartoffelskræller med salatslynge',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -44,7 +44,7 @@ HTML,
 		],
 		[
 			'ean'     => '7350101118191',
-			'price'   => 299,
+			'price'   => 219,
 			'name'    => 'Essentials elektrisk kartoffelskræller',
 			'role'    => 'Med dobbelt sikkerhed',
 			'reviews' => [],

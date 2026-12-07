@@ -33,21 +33,21 @@ HTML,
 			'ean'     => '4011833001269',
 			'price'   => 979,
 			'name'    => 'Steba BM2 bagemaskine',
-			'role'    => 'Til brød, kage og marmelade',
+			'role'    => 'Bedst i stål',
 			'reviews' => [],
-			'verdict' => 'Alt-i-én-maskine, der klarer brød, kage og marmelade uden at du selv skal ælte eller stå ved gryden.',
+			'verdict' => 'Bagemaskine i stål fra Steba, der klarer brød, kage og marmelade, uden at du selv skal ælte eller stå ved gryden.',
 			'why'     => <<<'HTML'
 <p>Steba BM2 er til dig, der kan lide hjemmebag, men ikke har tid til at ælte og passe dejen. Du kommer ingredienserne i, og maskinen ælter, hæver og bager. Den kan også bruges til kage og marmelade, så den ikke kun står fremme på brøddage.</p>
-<p>Steba BM3 længere nede på listen er et andet bud fra samme mærke. Sammenlign de to modellers brødstørrelser og programmer hos butikken, før du vælger – især hvis I er mange, der skal mættes.</p>
+<p>Forskellen til Steba BM3 længere nede er især udseendet: BM2 har et ydre i stål, mens BM3 er hvid og billigere. Vælg BM2, hvis maskinen skal stå fremme ved siden af andre apparater i stål. Tjek brødstørrelser og programmer i produktbeskrivelsen, før du bestiller – især hvis I er mange, der skal mættes.</p>
 HTML,
-			'good'    => [ 'Brød, kage og marmelade i én maskine', 'Dig, der vil bage uden besvær' ],
+			'good'    => [ 'Køkkenet med apparater i stål', 'Brød, kage og marmelade i én maskine' ],
 			'less'    => [ 'Dig, der vil have det størst mulige brød' ],
 		],
 		[
 			'ean'     => '4011833001283',
-			'price'   => 899,
+			'price'   => 729,
 			'name'    => 'Steba BM3',
-			'role'    => 'Godt alternativ',
+			'role'    => 'Bedst til prisen',
 			'reviews' => [],
 			'verdict' => 'Kompakt bagemaskine med touch-display, 12 programmer og forskudt start på op til 13 timer.',
 			'why'     => <<<'HTML'

@@ -17,7 +17,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '7330066164570',
-			'price'   => 2992,
+			'price'   => 3295,
 			'name'    => 'Cavin Northern Collection 83 ølkøleskab',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -32,7 +32,7 @@ HTML,
 		],
 		[
 			'ean'     => '7330066134337',
-			'price'   => 5400,
+			'price'   => 4995,
 			'name'    => 'Cavin Polar Collection PCS45B fritstående vinkøleskab, 45 flasker',
 			'role'    => 'Bedst fritstående',
 			'reviews' => [],

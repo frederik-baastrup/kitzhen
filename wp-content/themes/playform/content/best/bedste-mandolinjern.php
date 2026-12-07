@@ -36,7 +36,7 @@ HTML,
 		],
 		[
 			'ean'     => '4976654641110',
-			'price'   => 360,
+			'price'   => 379,
 			'name'    => 'Benriner mandolinjern 6,4 cm',
 			'role'    => 'Bedste japanske',
 			'reviews' => [
@@ -66,7 +66,7 @@ HTML,
 		],
 		[
 			'ean'     => '4960664452965',
-			'price'   => 229,
+			'price'   => 209,
 			'name'    => 'Kyocera mandolinjern med keramisk blad',
 			'role'    => 'Bedste kompakte',
 			'reviews' => [],
@@ -80,7 +80,7 @@ HTML,
 		],
 		[
 			'ean'     => '3011242012017',
-			'price'   => 1299,
+			'price'   => 1499,
 			'name'    => 'De Buyer La Mandoline Revolution',
 			'role'    => 'Bedst til terninger',
 			'reviews' => [

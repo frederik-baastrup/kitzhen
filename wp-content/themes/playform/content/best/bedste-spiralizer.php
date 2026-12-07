@@ -31,7 +31,7 @@ HTML,
 		],
 		[
 			'ean'     => '0719812049434',
-			'price'   => 265,
+			'price'   => 450,
 			'name'    => 'OXO spiralizer med 3 blade',
 			'role'    => 'Bedst håndholdt',
 			'reviews' => [],

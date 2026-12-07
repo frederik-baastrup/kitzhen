@@ -17,7 +17,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '5055202612532',
-			'price'   => 1519,
+			'price'   => 999,
 			'name'    => 'Robert Welch Radford osteknivsæt 5 dele',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -59,7 +59,7 @@ HTML,
 		],
 		[
 			'ean'     => '8032732823055',
-			'price'   => 309,
+			'price'   => 499,
 			'name'    => 'Legnoart Caseus CK40b osteknivsæt, lyst træ, 3 stk.',
 			'role'    => 'Bedst med træskaft',
 			'reviews' => [],

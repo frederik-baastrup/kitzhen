@@ -19,7 +19,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '4242002824598',
-			'price'   => 799,
+			'price'   => 750,
 			'name'    => 'Bosch Styline TWK8613P elkedel',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -61,7 +61,7 @@ HTML,
 		],
 		[
 			'ean'     => '4977642021150',
-			'price'   => 598,
+			'price'   => 596,
 			'name'    => 'Hario V60 Buono elkedel 0,8 liter',
 			'role'    => 'Bedst til filterkaffe',
 			'reviews' => [],

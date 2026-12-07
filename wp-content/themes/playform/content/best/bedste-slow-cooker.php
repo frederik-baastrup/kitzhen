@@ -17,7 +17,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '4895156692775',
-			'price'   => 1873,
+			'price'   => 1774,
 			'name'    => 'GreenPan Elite Slowcooker',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -32,7 +32,7 @@ HTML,
 		],
 		[
 			'ean'     => '0622356245050',
-			'price'   => 2499,
+			'price'   => 2999,
 			'name'    => 'Ninja Foodi OL750EU',
 			'role'    => 'Bedst multicooker',
 			'reviews' => [],
@@ -46,22 +46,22 @@ HTML,
 			'less'    => [ 'Små køkkener – den fylder og vejer 15 kg' ],
 		],
 		[
-			'ean'     => '0810028585812',
-			'price'   => 899,
-			'name'    => 'Instant Pot Duo Mini 3 multicooker 3 liter',
+			'ean'     => '0810028585973',
+			'price'   => 1999,
+			'name'    => 'Instant Pot Duo Crisp 6 multicooker 5,7 liter',
 			'role'    => 'Bedst til trykkogning',
 			'reviews' => [],
-			'verdict' => 'Kompakt multicooker på 3 liter med 7 funktioner, bl.a. trykkoger, slow cooker, riskoger og yoghurt.',
+			'verdict' => 'Elektrisk trykkoger på 5,7 liter med 11 funktioner, der også kan slow-cooke og airfrye.',
 			'why'     => <<<'HTML'
-<p>Instant Pot Duo Mini er til den lille husstand, der vil have både hurtig og langsom mad fra samme apparat. På en travl hverdag trykkoger du gryderetten eller suppen, så den er klar langt hurtigere end i en almindelig gryde, og i weekenden slår du over på slow cooking og lader den passe sig selv.</p>
-<p>Den har 7 funktioner i alt, og ud over trykkogning og slow cooking kan den også koge ris og lave yoghurt. Med 3 liter fylder den ikke meget på køkkenbordet og passer godt til en eller to personer, men den er for lille, hvis du vil lave mad til en hel familie eller til fryseren.</p>
+<p>Instant Pot Duo Crisp 6 er til familien, der vil have både hurtig og langsom mad fra samme apparat. På en travl hverdag trykkoger du gryderetten eller suppen, så den er klar langt hurtigere end i en almindelig gryde, og når der er tid, slår du over på slow cooking og lader retten simre for sig selv.</p>
+<p>Den har 11 funktioner, og airfry-funktionen giver dig mulighed for at give maden en sprød overflade i samme apparat. Med 5,7 liter er der plads til en familie og lidt til madpakken dagen efter, og den er mindre end Ninja Foodi længere oppe, hvis du ikke har brug for den helt store gryde.</p>
 HTML,
-			'good'    => [ 'Singler og par', 'Hurtige gryderetter på hverdage', 'Små køkkener' ],
-			'less'    => [ 'Familier og store portioner' ],
+			'good'    => [ 'Familier', 'Hurtige gryderetter på hverdage', 'Sprød mad uden friture' ],
+			'less'    => [ 'Store selskaber' ],
 		],
 		[
 			'ean'     => '0810102265463',
-			'price'   => 549,
+			'price'   => 618,
 			'name'    => 'Instant Superior Slow Cooker 7 liter',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],

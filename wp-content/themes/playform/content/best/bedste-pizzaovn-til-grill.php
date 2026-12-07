@@ -32,7 +32,7 @@ HTML,
 		],
 		[
 			'ean'     => '6414676023272',
-			'price'   => 775,
+			'price'   => 785,
 			'name'    => 'Muurikka Pizzaovn til stegepladesæt 58 cm',
 			'role'    => 'Bedst til Muurikka-stegepladen',
 			'reviews' => [],

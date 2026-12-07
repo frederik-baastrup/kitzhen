@@ -19,7 +19,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '6410412869265',
-			'price'   => 362,
+			'price'   => 402,
 			'name'    => 'Mustang transportabel gasgrill Caravan, sort',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],
@@ -47,7 +47,7 @@ HTML,
 		],
 		[
 			'ean'     => '5710441424598',
-			'price'   => 927,
+			'price'   => 969,
 			'name'    => 'Hay Outdoor Market transportabel kulgrill, rustfrit stål',
 			'role'    => 'Bedst til designet',
 			'reviews' => [],

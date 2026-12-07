@@ -62,7 +62,7 @@ HTML,
 		],
 		[
 			'ean'     => '7350101112854',
-			'price'   => 349,
+			'price'   => 199,
 			'name'    => 'Mareld Boston shaker barsæt, 6 dele',
 			'role'    => 'Bedst som barsæt',
 			'reviews' => [],

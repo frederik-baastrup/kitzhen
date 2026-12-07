@@ -48,7 +48,7 @@ HTML,
 		],
 		[
 			'ean'     => '4001627012540',
-			'price'   => 850,
+			'price'   => 985,
 			'name'    => 'Graef Sliced Kitchen G52',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],

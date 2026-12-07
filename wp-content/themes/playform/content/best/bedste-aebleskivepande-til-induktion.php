@@ -17,7 +17,7 @@ HTML,
 	'picks'    => [
 		[
 			'ean'     => '7350013822407',
-			'price'   => 549,
+			'price'   => 329,
 			'name'    => 'Carl Victor æbleskivepande i støbejern 21 cm',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
@@ -31,7 +31,7 @@ HTML,
 		],
 		[
 			'ean'     => '7350013822117',
-			'price'   => 549,
+			'price'   => 329,
 			'name'    => 'Carl Victor æbleskivepande 21 cm',
 			'role'    => 'Med bred bund',
 			'reviews' => [],

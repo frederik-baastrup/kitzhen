@@ -33,7 +33,7 @@ HTML,
 		],
 		[
 			'ean'     => '7350101119549',
-			'price'   => 199,
+			'price'   => 379,
 			'name'    => 'Mareld champagneglas 16 cl, 6 stk.',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],
