@@ -47,7 +47,7 @@ Samme som Fitbase:
 
 ## Shops (Partner-ads, partnerid 14854)
 
-KitchenOne.dk (~27.700 produkter), HvidevareShoppen.dk (~9.300), Barlife.dk (~7.500), Japanske kokkeknive, Køge Kafferisteri, Cibumic.dk, Bagestålet.dk. Moreland (mest havemøbler) kun med grill, grilltilbehør og pizzaovne via `category_map` (~21 produkter). Gourmetshoppen.com er med (feedet havde ca. 530 varer 10. nov. 2026). Shop ↔ feed-link er bekræftet ud fra `bannerid` i feedets `vareurl`.
+KitchenOne.dk (~27.700 produkter), HvidevareShoppen.dk (~9.300), Barlife.dk (~7.500), Japanske kokkeknive, Cibumic.dk, Bagestålet.dk. Moreland (mest havemøbler) kun med grill, grilltilbehør og pizzaovne via `category_map` (~21 produkter). Gourmetshoppen.com er med (feedet havde ca. 530 varer 10. nov. 2026). Shop ↔ feed-link er bekræftet ud fra `bannerid` i feedets `vareurl`.
 
 Tilføjet 10. nov. 2026: Kitcho (borddækning og redskaber; indretning, opvask, tekstiler og vaser bliver ukategoriseret/udelukket), Fornello DK (brødmaskine m.m.), SA-Service.dk (hvidevarer – som HvidevareShoppen kun køkkenapparater via de almindelige regler; brugte varer og festudlejning udelukkes), Skeen & Piskeriset (træredskaber, `category_map` + `refine`) og Happyhoola (kun bageudstyr via `category_map` + `refine`; muffinspapirforme, kagepynt, hobby og fest udelukkes). Millida (madkasser, drikkedunke, køletasker) er ikke med – passer ikke i Kitzhens kategorier.
 
@@ -105,3 +105,5 @@ Som Fitbase: hvid baggrund, sort tekst, BDO Grotesk, afrundede hjørner, tynde l
 Én fuld import i døgnet (kl. 05:30; 17:30-kørslen springes over i `Cli::import`, `--force` tvinger), feeds over 50 MB højst én gang i døgnet, varer under 100 kr kun med, når de er på tilbud (`Config::min_price()`, `Importer::too_cheap()`), udsolgt hos alle butikker i over 60 dage → kladde (`ProductSync::daily_cleanup()`), prishistorik over 12 mdr. slettes, WooCommerce Admin/Analytics slået fra (`inc/bots.php`). Robot-403 må aldrig caches. Proshop er fjernet fra Outdoorland og Myappeal.
 
 **Købsguides (ejerens ønske 6. dec. 2026):** 3–7 modeller pr. guide, afhængigt af hvad der giver mening for emnet. Titlen gentager ikke søgeordet (`playform_guide_subtitle()`: "Bedste knivblok: Vores bud på de 5 bedste", ikke "… bedste knivblokke").
+
+**Køge Kafferisteri** lukkede sit Partner-ads-program 7. dec. 2026 og er fjernet fra `Config::shops()`; reclassify udelukker dets tilbud. Ingen købsguides var afhængige af det.

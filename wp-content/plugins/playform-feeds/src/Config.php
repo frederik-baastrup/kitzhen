@@ -38,7 +38,6 @@ final class Config {
 			'japanske-kokkeknive' => [ 'name' => 'Japanske kokkeknive', 'url' => "$base&bannerid=58102&feedid=1060" ],
 			'kitchenone'          => [ 'name' => 'KitchenOne.dk', 'url' => "$base&bannerid=79283&feedid=1862" ],
 			'hvidevareshoppen'    => [ 'name' => 'HvidevareShoppen.dk', 'url' => "$base&bannerid=56457&feedid=1000" ],
-			'koege-kafferisteri'  => [ 'name' => 'Køge Kafferisteri', 'url' => "$base&bannerid=79640&feedid=1878" ],
 			'barlife'             => [ 'name' => 'Barlife.dk', 'url' => "$base&bannerid=46609&feedid=651" ],
 			// Tilføjet 5. nov. 2026 (godkendte programmer, testet mod kategorierne).
 			'kirlund'             => [ 'name' => 'Kirlund', 'url' => "$base&bannerid=116914&feedid=4306" ],
