@@ -29,4 +29,6 @@ return [
 	'bedste-urtekniv' => 'urtekniv',
 	'bedste-vandglas' => 'servering',
 	'bedste-whiskyglas' => 'servering',
+	'bedste-oelglas' => 'servering',
+	'bedste-springform' => 'springform',
 ];
