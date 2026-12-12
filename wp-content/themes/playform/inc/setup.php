@@ -994,6 +994,22 @@ add_action(
 		}
 		$big = $wpdb->get_results( "SELECT option_name n, ROUND(LENGTH(option_value)/1024) kb, autoload a FROM {$wpdb->options} ORDER BY LENGTH(option_value) DESC LIMIT 12", ARRAY_A );
 		$t = $wpdb->get_results( $wpdb->prepare( 'SELECT table_name n, table_rows r, ROUND((data_length+index_length)/1048576) mb, ROUND(data_free/1048576) free FROM information_schema.tables WHERE table_schema = %s ORDER BY (data_length+index_length) DESC LIMIT 20', DB_NAME ), ARRAY_A );
+		if ( ! empty( $_GET['cats'] ) ) { // phpcs:ignore -- prisfordeling pr. kategori (12. dec. 2026)
+			$rows = $wpdb->get_results( "SELECT t.slug s, tt.parent par, CAST(pm.meta_value AS DECIMAL(12,2)) pr FROM {$wpdb->posts} p JOIN {$wpdb->term_relationships} tr ON tr.object_id=p.ID JOIN {$wpdb->term_taxonomy} tt ON tt.term_taxonomy_id=tr.term_taxonomy_id AND tt.taxonomy='product_cat' JOIN {$wpdb->terms} t ON t.term_id=tt.term_id JOIN {$wpdb->postmeta} pm ON pm.post_id=p.ID AND pm.meta_key='_price' JOIN {$wpdb->postmeta} st ON st.post_id=p.ID AND st.meta_key='_pf_in_stock' AND st.meta_value='1' WHERE p.post_type='product' AND p.post_status='publish'", ARRAY_A );
+			$by = [];
+			foreach ( $rows as $r ) {
+				$by[ $r['s'] ]['p'][] = (float) $r['pr'];
+				$by[ $r['s'] ]['par'] = (int) $r['par'];
+			}
+			$out = [];
+			foreach ( $by as $slug => $d ) {
+				sort( $d['p'] );
+				$n = count( $d['p'] );
+				$out[] = [ $slug, $d['par'] ? 'u' : 'H', $n, (int) $d['p'][ intdiv( $n, 2 ) ], (int) round( 100 * count( array_filter( $d['p'], static fn( $x ) => $x < 700 ) ) / $n ) ];
+			}
+			usort( $out, static fn( $x, $y ) => $x[3] <=> $y[3] );
+			wp_send_json( $out );
+		}
 		wp_send_json( [
 			'tables'       => $t,
 			'big_options'  => $big,
