@@ -1105,3 +1105,37 @@ add_action(
 	},
 	0
 );
+
+/**
+ * Nye afsnit i guider, som redaktøren har rettet i WordPress (12. dec. 2026): playform_seed_best() lader rettede indlæg
+ * være, så "Det skal du undgå" og prisudviklingen sættes ind ved visning, hvis de mangler – før FAQ'en.
+ */
+add_filter(
+	'the_content',
+	static function ( string $html ): string {
+		if ( ! is_singular( 'post' ) || ! in_the_loop() || ! is_main_query() ) {
+			return $html;
+		}
+		$slug = (string) get_post_field( 'post_name', get_the_ID() );
+		$file = get_template_directory() . '/content/best/' . $slug . '.php';
+		if ( ! preg_match( '~^[a-z0-9-]+$~', $slug ) || ! is_file( $file ) ) {
+			return $html;
+		}
+		$add = '';
+		if ( ! str_contains( $html, 'Prisudvikling de seneste' ) && ! str_contains( (string) get_post_field( 'post_content', get_the_ID() ), 'fitbase_prisudvikling' ) ) {
+			$add .= do_shortcode( '[fitbase_prisudvikling]' );
+		}
+		if ( ! str_contains( $html, 'Det skal du undgå' ) ) {
+			$a = require $file;
+			if ( is_array( $a ) && preg_match( '~<h3>Det skal du undgå</h3>.*$~s', (string) ( $a['guide'] ?? '' ), $m ) ) {
+				$add .= '<h2>Det skal du undgå</h2>' . substr( $m[0], strlen( '<h3>Det skal du undgå</h3>' ) );
+			}
+		}
+		if ( '' === $add ) {
+			return $html;
+		}
+		$pos = strpos( $html, '<h2>Ofte stillede spørgsmål' );
+		return false === $pos ? $html . $add : substr_replace( $html, $add, $pos, 0 );
+	},
+	9
+);
