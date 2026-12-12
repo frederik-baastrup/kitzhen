@@ -277,3 +277,25 @@ add_action(
 	},
 	1
 );
+
+/**
+ * Personlig del af bioen (12. dec. 2026, ejerens egne ord: altid interesseret i mad og gastronomi). Sættes ind én gang
+ * efter den eksisterende bio; står ordet "gastronomi" der allerede, røres intet.
+ */
+add_action(
+	'init',
+	static function (): void {
+		if ( get_option( 'playform_author_food_v1' ) ) {
+			return;
+		}
+		foreach ( get_users( [ 'search' => 'Frederik Jensen', 'search_columns' => [ 'display_name' ], 'number' => 1 ] ) as $u ) {
+			$bio = trim( (string) get_user_meta( $u->ID, 'description', true ) );
+			if ( ! str_contains( $bio, 'gastronomi' ) ) {
+				$add = 'Frederik har altid interesseret sig for mad og gastronomi, og for ham hænger godt udstyr og god mad tæt sammen: en skarp kniv, en gryde, der fordeler varmen jævnt, eller en grill, der holder temperaturen, gør det både nemmere og sjovere at lave mad. Den interesse er grunden til Kitzhen – et sted, hvor man kan sammenligne køkkenudstyret i ro og mag og få hjælp til at vælge det, der passer til ens eget køkken.';
+				update_user_meta( $u->ID, 'description', trim( $bio . "\n\n" . $add ) );
+			}
+		}
+		update_option( 'playform_author_food_v1', 1, false );
+	},
+	30
+);

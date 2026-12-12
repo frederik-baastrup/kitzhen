@@ -230,12 +230,37 @@ function playform_front_og_image(): string {
 
 /** Må produktet i Google? Kun med egen, godkendt tekst (ellers er siden tynd: specifikationer og pris). */
 function playform_product_indexable( int $id ): bool {
-	// 12. dec. 2026 (Kitzhen faldt >90 % ved kerneopdateringen i november): kun produktsider, der giver noget ekstra,
-	// må i Google – på lager, med egen tekst og enten en rigtig prissammenligning (mindst 2 butikker) eller valgt i en købsguide.
-	// Resten bliver stående på sitet (noindex, follow) og ude af sitemap, så tusindvis af tynde sider ikke trækker sitet ned.
-	return get_post_meta( $id, '_pf_ai_status', true ) === 'approved'
-		&& (string) get_post_meta( $id, '_pf_in_stock', true ) === '1'
-		&& ( (int) get_post_meta( $id, '_pf_shop_count', true ) >= 2 || in_array( (string) get_post_meta( $id, '_pf_ean', true ), playform_guide_eans(), true ) );
+	// 12. dec. 2026 (Kitzhen faldt >90 % ved kerneopdateringen i november): kun produktsider med egen tekst, som folk
+	// søger på og køber, må i Google: prissammenligning (2+ butikker), valgt i en købsguide, fra 500 kr, eller klikket videre
+	// til butikken inden for 90 dage. Billige småting uden klik bliver på sitet (noindex, follow) og ude af sitemap.
+	// Udsolgt: bliver i Google de første 30 dage (varen kommer ofte hurtigt igen), så siden ikke svinger ind og ud.
+	if ( get_post_meta( $id, '_pf_ai_status', true ) !== 'approved' ) {
+		return false;
+	}
+	if ( (string) get_post_meta( $id, '_pf_in_stock', true ) !== '1' ) {
+		$since = (string) get_post_meta( $id, '_pf_oos_since', true );
+		if ( '' === $since || strtotime( $since ) < strtotime( '-30 days' ) ) {
+			return false;
+		}
+	}
+	return (int) get_post_meta( $id, '_pf_shop_count', true ) >= 2
+		|| (float) get_post_meta( $id, '_price', true ) >= 500
+		|| in_array( (string) get_post_meta( $id, '_pf_ean', true ), playform_guide_eans(), true )
+		|| isset( playform_clicked_slugs()[ (string) get_post_field( 'post_name', $id ) ] );
+}
+
+/** Produkter (slug), der er klikket videre til en butik de seneste 90 dage (cache 12 timer). */
+function playform_clicked_slugs(): array {
+	static $set = null;
+	if ( null === $set ) {
+		$set = get_transient( 'playform_clicked_slugs' );
+		if ( ! is_array( $set ) ) {
+			global $wpdb;
+			$set = array_fill_keys( (array) $wpdb->get_col( "SELECT DISTINCT item FROM {$wpdb->prefix}pf_clicks WHERE day >= DATE_SUB(CURDATE(), INTERVAL 90 DAY)" ), true ); // phpcs:ignore
+			set_transient( 'playform_clicked_slugs', $set, 12 * HOUR_IN_SECONDS );
+		}
+	}
+	return $set;
 }
 
 /** EAN'er fra alle købsguidernes produktvalg (cache 12 timer). */
@@ -265,13 +290,13 @@ add_filter(
 	'wp_sitemaps_posts_query_args',
 	static function ( array $args, string $post_type ): array {
 		if ( 'product' === $post_type ) {
-			$or = [ 'relation' => 'OR', [ 'key' => '_pf_shop_count', 'value' => 2, 'compare' => '>=', 'type' => 'NUMERIC' ] ];
+			$or = [ 'relation' => 'OR', [ 'key' => '_pf_shop_count', 'value' => 2, 'compare' => '>=', 'type' => 'NUMERIC' ], [ 'key' => '_price', 'value' => 500, 'compare' => '>=', 'type' => 'NUMERIC' ] ];
 			if ( playform_guide_eans() ) {
 				$or[] = [ 'key' => '_pf_ean', 'value' => playform_guide_eans(), 'compare' => 'IN' ];
 			}
 			$args['meta_query'] = array_merge( // phpcs:ignore
 				(array) ( $args['meta_query'] ?? [] ),
-				[ [ 'key' => '_pf_ai_status', 'value' => 'approved' ], [ 'key' => '_pf_in_stock', 'value' => '1' ], $or ]
+				[ [ 'key' => '_pf_ai_status', 'value' => 'approved' ], [ 'relation' => 'OR', [ 'key' => '_pf_in_stock', 'value' => '1' ], [ 'key' => '_pf_oos_since', 'value' => gmdate( 'Y-m-d', strtotime( '-30 days' ) ), 'compare' => '>=' ] ], $or ]
 			);
 		}
 		return $args;
