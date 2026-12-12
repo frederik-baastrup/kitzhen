@@ -1009,6 +1009,8 @@ add_action(
 				'tekst_godkendt' => (int) $wpdb->get_var( "SELECT COUNT(*) FROM {$wpdb->postmeta} WHERE meta_key='_pf_ai_status' AND meta_value='approved'" ),
 				'flere_butikker' => (int) $wpdb->get_var( "SELECT COUNT(*) FROM {$wpdb->postmeta} WHERE meta_key='_pf_shop_count' AND CAST(meta_value AS UNSIGNED) >= 2" ),
 				'guide_eans'     => count( playform_guide_eans() ),
+				'en_butik'       => $wpdb->get_row( "SELECT COUNT(*) alle, SUM(pr.meta_value >= 300) o300, SUM(pr.meta_value >= 500) o500, SUM(pr.meta_value >= 1000) o1000, SUM(k.item IS NOT NULL) klik90 FROM {$wpdb->posts} p JOIN {$wpdb->postmeta} a ON a.post_id=p.ID AND a.meta_key='_pf_ai_status' AND a.meta_value='approved' JOIN {$wpdb->postmeta} st ON st.post_id=p.ID AND st.meta_key='_pf_in_stock' AND st.meta_value='1' JOIN {$wpdb->postmeta} sc ON sc.post_id=p.ID AND sc.meta_key='_pf_shop_count' AND CAST(sc.meta_value AS UNSIGNED) < 2 JOIN {$wpdb->postmeta} pr ON pr.post_id=p.ID AND pr.meta_key='_price' LEFT JOIN ( SELECT DISTINCT item FROM {$wpdb->prefix}pf_clicks WHERE day >= DATE_SUB(CURDATE(), INTERVAL 90 DAY) ) k ON k.item=p.post_name WHERE p.post_type='product' AND p.post_status='publish'", ARRAY_A ),
+				'klik90_alle'    => (int) $wpdb->get_var( "SELECT COUNT(DISTINCT item) FROM {$wpdb->prefix}pf_clicks WHERE day >= DATE_SUB(CURDATE(), INTERVAL 90 DAY)" ),
 				'i_sitemap'      => (int) ( new WP_Query( apply_filters( 'wp_sitemaps_posts_query_args', [ 'post_type' => 'product', 'post_status' => 'publish', 'fields' => 'ids', 'posts_per_page' => 1 ], 'product' ) ) )->found_posts,
 			],
 		] );
