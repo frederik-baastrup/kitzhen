@@ -230,7 +230,34 @@ function playform_front_og_image(): string {
 
 /** Må produktet i Google? Kun med egen, godkendt tekst (ellers er siden tynd: specifikationer og pris). */
 function playform_product_indexable( int $id ): bool {
-	return get_post_meta( $id, '_pf_ai_status', true ) === 'approved' && (string) get_post_meta( $id, '_pf_in_stock', true ) !== '';
+	// 12. dec. 2026 (Kitzhen faldt >90 % ved kerneopdateringen i november): kun produktsider, der giver noget ekstra,
+	// må i Google – på lager, med egen tekst og enten en rigtig prissammenligning (mindst 2 butikker) eller valgt i en købsguide.
+	// Resten bliver stående på sitet (noindex, follow) og ude af sitemap, så tusindvis af tynde sider ikke trækker sitet ned.
+	return get_post_meta( $id, '_pf_ai_status', true ) === 'approved'
+		&& (string) get_post_meta( $id, '_pf_in_stock', true ) === '1'
+		&& ( (int) get_post_meta( $id, '_pf_shop_count', true ) >= 2 || in_array( (string) get_post_meta( $id, '_pf_ean', true ), playform_guide_eans(), true ) );
+}
+
+/** EAN'er fra alle købsguidernes produktvalg (cache 12 timer). */
+function playform_guide_eans(): array {
+	static $eans = null;
+	if ( null !== $eans ) {
+		return $eans;
+	}
+	$eans = get_transient( 'playform_guide_eans' );
+	if ( ! is_array( $eans ) ) {
+		$eans = [];
+		foreach ( (array) get_option( 'playform_root_posts', [] ) as $pid ) {
+			foreach ( (array) get_post_meta( (int) $pid, '_pf_picks', true ) as $pick ) {
+				if ( ! empty( $pick['ean'] ) ) {
+					$eans[] = (string) $pick['ean'];
+				}
+			}
+		}
+		$eans = array_values( array_unique( $eans ) );
+		set_transient( 'playform_guide_eans', $eans, 12 * HOUR_IN_SECONDS );
+	}
+	return $eans;
 }
 
 // Sitemap: kun produkter, der må indekseres; ingen forfatter-sitemap (forfattersiden ligger under /viden/forfatter/).
@@ -238,7 +265,14 @@ add_filter(
 	'wp_sitemaps_posts_query_args',
 	static function ( array $args, string $post_type ): array {
 		if ( 'product' === $post_type ) {
-			$args['meta_query'] = array_merge( (array) ( $args['meta_query'] ?? [] ), [ [ 'key' => '_pf_ai_status', 'value' => 'approved' ] ] ); // phpcs:ignore
+			$or = [ 'relation' => 'OR', [ 'key' => '_pf_shop_count', 'value' => 2, 'compare' => '>=', 'type' => 'NUMERIC' ] ];
+			if ( playform_guide_eans() ) {
+				$or[] = [ 'key' => '_pf_ean', 'value' => playform_guide_eans(), 'compare' => 'IN' ];
+			}
+			$args['meta_query'] = array_merge( // phpcs:ignore
+				(array) ( $args['meta_query'] ?? [] ),
+				[ [ 'key' => '_pf_ai_status', 'value' => 'approved' ], [ 'key' => '_pf_in_stock', 'value' => '1' ], $or ]
+			);
 		}
 		return $args;
 	},

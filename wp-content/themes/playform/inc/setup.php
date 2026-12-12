@@ -1005,6 +1005,12 @@ add_action(
 			'next'         => wp_next_scheduled( 'playform_purge_excluded' ),
 			'reclass_next' => wp_next_scheduled( 'playform_reclassify' ),
 			'products'     => $wpdb->get_results( "SELECT post_status s, COUNT(*) c FROM {$wpdb->posts} WHERE post_type='product' GROUP BY post_status", ARRAY_A ),
+			'idx'          => [
+				'tekst_godkendt' => (int) $wpdb->get_var( "SELECT COUNT(*) FROM {$wpdb->postmeta} WHERE meta_key='_pf_ai_status' AND meta_value='approved'" ),
+				'flere_butikker' => (int) $wpdb->get_var( "SELECT COUNT(*) FROM {$wpdb->postmeta} WHERE meta_key='_pf_shop_count' AND CAST(meta_value AS UNSIGNED) >= 2" ),
+				'guide_eans'     => count( playform_guide_eans() ),
+				'i_sitemap'      => (int) ( new WP_Query( apply_filters( 'wp_sitemaps_posts_query_args', [ 'post_type' => 'product', 'post_status' => 'publish', 'fields' => 'ids', 'posts_per_page' => 1 ], 'product' ) ) )->found_posts,
+			],
 		] );
 	},
 	1
