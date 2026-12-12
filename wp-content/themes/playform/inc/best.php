@@ -276,7 +276,7 @@ add_shortcode(
 		if ( ! class_exists( '\\Playform\\Feeds\\PriceHistory' ) ) {
 			return '';
 		}
-		$key  = 'pf_prisudv_' . get_the_ID();
+		$key  = 'pf_prisudv2_' . get_the_ID();
 		$html = get_transient( $key );
 		if ( is_string( $html ) ) {
 			return $html;
@@ -298,7 +298,7 @@ add_shortcode(
 			$high   = max( $prices );
 			$avg    = array_sum( $prices ) / count( $prices );
 			$diff   = $avg > 0 ? (int) round( ( $now - $avg ) / $avg * 100 ) : 0;
-			$note   = $now <= $low + 0.5 ? 'Laveste pris i perioden' : ( $diff <= -5 ? abs( $diff ) . ' % under gennemsnittet' : ( $diff >= 5 ? $diff . ' % over gennemsnittet' : 'Omkring gennemsnittet' ) );
+			$note   = $high - $low < 1 ? 'Uændret i perioden' : ( $now <= $low + 0.5 ? 'Laveste pris i perioden' : ( $diff <= -5 ? abs( $diff ) . ' % under gennemsnittet' : ( $diff >= 5 ? $diff . ' % over gennemsnittet' : 'Omkring gennemsnittet' ) ) );
 			$rows  .= '<tr><td><a href="#valg-' . ( $i + 1 ) . '">' . esc_html( $p->get_name() ) . '</a></td><td>' . esc_html( playform_kr( $now ) ) . '</td><td>'
 				. esc_html( playform_kr( $low ) ) . '</td><td>' . esc_html( playform_kr( $high ) ) . '</td><td>' . esc_html( $note ) . '</td></tr>';
 			++$n;
