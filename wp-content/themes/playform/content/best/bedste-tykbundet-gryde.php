@@ -103,6 +103,13 @@ HTML,
 <p>Kig efter et tætsluttende låg, håndtag, der ikke bliver for varme, og om gryden – også låget og knoppen – kan tåle ovnen. Det giver langt flere muligheder for gryderetter og brød.</p>
 <h3>Pleje</h3>
 <p>Varm ikke en tom gryde op på høj varme, og lad den køle lidt af, før du skyller den. Brændt mad i bunden af en stålgryde kan ofte løsnes ved at koge lidt vand i gryden. Se alle <a href="/gryder-pander/gryde/">gryder</a> med aktuelle priser, eller hele udvalget af <a href="/gryder-pander/">gryder og pander</a>.</p>
+<h3>Det skal du undgå</h3>
+<p><strong>En tynd gryde med en tyk plade limet under bunden.</strong> Den fordeler varmen i bunden, men siderne bliver tynde og varme hurtigt – og retter med meget væske eller sauce brænder lettere på langs kanten. Står der "lag hele vejen op" eller flerlagsstål (fx 3-ply eller 5-ply), er hele gryden bygget til jævn varme.</p>
+<p><strong>For stor gryde til den mængde, du laver.</strong> En stor gryde med lidt indhold varmer ujævnt og får maden til at brænde på i kanterne. Vælg efter det, du laver oftest – til 2–4 personer er 3–5 liter typisk nok.</p>
+<p><strong>Plastikhåndtag, hvis du vil bruge ovnen.</strong> En tykbundet gryde er perfekt til at starte på kogepladen og gøre færdig i ovnen. Det kræver håndtag og låg, der tåler ovnvarme.</p>
+<p><strong>Støbejern, hvis du ikke kan løfte det.</strong> En emaljeret støbejernsgryde holder på varmen som intet andet, men den er tung, især fuld. Er det et problem, er flerlagsstål et lettere valg.</p>
+<h3>Sådan undgår du, at maden brænder på</h3>
+<p>Varm gryden op ved middel varme, før du kommer fedtstof i, og skru ned, når den er varm – en tyk bund holder på varmen, så du behøver sjældent fuld styrke. Brænder noget alligevel på, så lad gryden stå i blød med varmt vand og lidt opvaskemiddel i stedet for at skrubbe med stålsvamp.</p>
 HTML,
 	'faq'      => [
 		[ 'Hvad er en tykbundet gryde?', 'En gryde med en kraftig bund, typisk af flere lag metal eller af støbejern, der fordeler og holder på varmen. Det gør, at maden ikke så let brænder på.' ],

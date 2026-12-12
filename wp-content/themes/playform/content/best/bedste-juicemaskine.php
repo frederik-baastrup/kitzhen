@@ -85,6 +85,13 @@ HTML,
 <h3>Rengøring</h3>
 <p>Juicemaskiner har mange dele. Skyl dem lige efter brug, før frugtkødet tørrer fast, og kig efter dele, der tåler opvaskemaskine.</p>
 <p>Se alle <a href="/koekkenmaskiner/juicemaskine/">juicemaskiner</a> og <a href="/koekkenmaskiner/slow-juicer/">slow juicere</a>, eller se guiden til den bedste <a href="/bedste-blender/">blender</a>.</p>
+<h3>Det skal du undgå</h3>
+<p><strong>En centrifuge, hvis du mest vil juice grønt.</strong> Spinat, grønkål og hvedegræs giver meget lidt saft i en centrifuge. Vil du lave grønne juicer, er en slow juicer det bedre valg.</p>
+<p><strong>En slow juicer, hvis du har travlt om morgenen.</strong> Den presser langsomt, og den smalle påfyldning betyder ofte, at frugten skal skæres i mindre stykker. Vil du have et glas juice på et par minutter, er en centrifuge med bred påfyldning hurtigere.</p>
+<p><strong>Mange små dele, der skal skilles ad.</strong> Den juicemaskine, du gider gøre ren, er den, du bruger. Se efter få dele, en rengøringsbørste til sien og dele, der tåler opvaskemaskine.</p>
+<p><strong>At tro, at mere watt giver mere juice.</strong> I en slow juicer siger effekten ikke meget om udbyttet. Det er sneglens form og sien, der afgør, hvor tør pulpen bliver.</p>
+<h3>Juice eller smoothie?</h3>
+<p>En juicemaskine skiller saften fra fibrene, så du får en klar juice. Vil du beholde fibrene, er en blender det rigtige valg i stedet. Mange vælger at have begge dele, men har du kun plads til én maskine, så tænk over, hvad du helst drikker.</p>
 HTML,
 	'faq'      => [
 		[ 'Hvad er forskellen på en juicer og en blender?', 'En juicer skiller saften fra frugtkødet. En blender blender hele frugten med fibre.' ],

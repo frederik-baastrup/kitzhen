@@ -110,6 +110,13 @@ HTML,
 <p>Tjek, om regulator og slange følger med, og hvilken gasflaske grillen passer til. Bor du i lejlighed, så tjek reglerne i din bolig- eller ejerforening, før du køber en gasgrill til altanen – mange har regler for grill og gasflasker. Stil altid grillen på et stabilt underlag med god afstand til husmur og ting, der kan brænde.</p>
 <h3>Gas, kul eller pellets?</h3>
 <p>Gas er hurtigst og nemmest. Kul giver mere røgsmag, og en kamado eller pelletgrill er bedre til lang og langsom grilning. Se alle <a href="/grill/gasgrill/">gasgrills</a> med aktuelle priser, eller hele udvalget af <a href="/grill/">grill og grilltilbehør</a>.</p>
+<h3>Det skal du undgå</h3>
+<p><strong>At købe efter antal brændere alene.</strong> Fire tynde brændere i en spinkel kasse giver ikke nødvendigvis mere varme end tre gode. Se i stedet på, hvor tykt låget og brændkammeret er, og om risten er af støbejern eller kraftigt rustfrit stål, der holder på varmen.</p>
+<p><strong>Tynde, forkromede riste.</strong> De er billige at producere, men ruster og mister varmen, så du ikke får rigtige grillstriber. Emaljeret støbejern eller massivt rustfrit stål holder i mange år.</p>
+<p><strong>Ingen plads til indirekte grill.</strong> Vil du lave andet end pølser og bøffer – fx kylling, flæskesteg eller pulled pork – skal du kunne slukke én brænder og lade maden stå ved siden af. Med kun én eller to brændere er det svært.</p>
+<p><strong>At glemme fedtbakken.</strong> En fedtbakke, der er svær at komme til, bliver ikke tømt, og så kommer opflamningerne. Tjek, at den kan trækkes ud forfra.</p>
+<h3>Første gang du tænder op</h3>
+<p>Brænd grillen af på fuld varme med lukket låg i 15–20 minutter, før du lægger mad på. Så forsvinder rester af olie fra produktionen. Tjek altid slangen og samlingerne med sæbevand: kommer der bobler, er der en utæthed.</p>
 HTML,
 	'faq'      => [
 		[ 'Hvor mange brændere skal en gasgrill have?', 'Til de fleste familier er tre brændere et godt valg, fordi du kan lave både en varm og en kold zone. To brændere er nok til en eller to personer.' ],

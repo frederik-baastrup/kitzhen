@@ -100,6 +100,13 @@ HTML,
 <h3>Rengøring</h3>
 <p>Skyl sigten lige efter brug med den medfølgende børste, før frugtkødet tørrer fast.</p>
 <p>Se alle <a href="/koekkenmaskiner/slow-juicer/">slow juicere og saftpressere</a>, eller sammenlign med andre <a href="/bedste-juicemaskine/">juicemaskiner</a>.</p>
+<h3>Det skal du undgå</h3>
+<p><strong>En meget smal påfyldning, hvis du juicer meget frugt.</strong> Den er sikker, men du skal skære alt i stykker først. Modeller med en bred åbning eller et stort kammer, hvor du kan lægge hele æbler i, sparer mange minutter hver gang.</p>
+<p><strong>At fylde for hurtigt på.</strong> En slow juicer arbejder langsomt med vilje. Presser du for meget i ad gangen, kan sneglen stoppe, og så skal den køre baglæns for at løsne sig. Fyld langsomt på, og skift mellem bløde og hårde råvarer.</p>
+<p><strong>At lade pulpen tørre ind.</strong> Fibrene sætter sig fast i sien og er svære at få ud, når de er tørret. Skyl delene lige efter brug – så tager rengøringen kun et par minutter.</p>
+<p><strong>En model uden reservedele.</strong> Sien og sneglen slides med tiden. Vælg et mærke, hvor du kan købe nye dele, så du ikke skal udskifte hele maskinen.</p>
+<h3>Lodret eller vandret i praksis</h3>
+<p>Lodrette slow juicere fylder mindre på køkkenbordet og er gode til frugt og grønt i blanding. Vandrette modeller er ofte bedre til bladgrønt og hvedegræs og kan nogle gange også lave nøddesmør eller pasta.</p>
 HTML,
 	'faq'      => [
 		[ 'Hvad er en slow juicer?', 'En juicemaskine, der presser saften ud med en langsomt roterende snegl i stedet for at rive frugten ved høj hastighed.' ],

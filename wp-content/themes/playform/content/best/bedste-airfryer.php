@@ -99,6 +99,13 @@ HTML,
 <h3>Strøm</h3>
 <p>En airfryer bliver hurtigt varm, fordi den er lille, og derfor bruger den typisk mindre strøm end en stor ovn til små portioner.</p>
 <p>Se alle <a href="/ovne-apparater/airfryer/">airfryere</a> med aktuelle priser og tilbud.</p>
+<h3>Det skal du undgå</h3>
+<p><strong>For lille kurv til din husstand.</strong> En airfryer virker bedst, når maden ligger i ét lag med plads til luften. Er kurven for lille, skal du lave flere omgange – og så går det hurtige ved den tabt. Til to personer er 4–5 liter nok, til en familie skal du op omkring 7–8 liter eller to kurve.</p>
+<p><strong>At fylde kurven helt op.</strong> Pommes frites og grøntsager bliver bløde i stedet for sprøde, hvis de ligger i flere lag. Ryst kurven halvvejs, eller del maden op.</p>
+<p><strong>Kun én kurv, hvis du laver hele måltider.</strong> Med to kurve kan du lave kød og tilbehør samtidig, ved forskellige temperaturer, og få det færdigt på samme tid.</p>
+<p><strong>At bruge metalredskaber i kurven.</strong> Belægningen ridser let, og en ridset kurv bliver hurtigt svær at gøre ren. Brug træ- eller silikoneredskaber.</p>
+<h3>Hvad koster den i strøm?</h3>
+<p>En airfryer bruger typisk mindre strøm end en almindelig ovn til små portioner, fordi der er et lille rum at varme op, og maden bliver hurtigere færdig. Til store mængder eller en hel steg kan ovnen stadig være det bedre valg.</p>
 HTML,
 	'faq'      => [
 		[ 'Er en airfryer sundere end en frituregryde?', 'Ja, i den forstand at du bruger meget mindre olie – ofte kun en skefuld eller ingen.' ],

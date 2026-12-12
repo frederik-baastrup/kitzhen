@@ -76,6 +76,13 @@ HTML,
 <p>Det er normalt, at en kedel kan summe eller brumme lidt på induktion, især på høj effekt. Det skyldes magnetfeltet og materialerne i bunden og betyder ikke, at noget er galt.</p>
 <h3>Komfurkedel eller elkedel?</h3>
 <p>Induktion er hurtig, så en kedel på komfuret kan sagtens følge med en elkedel. Elkedlen slukker til gengæld selv og fylder ikke en kogezone. Vil du hellere have en elkedel, kan du se alle <a href="/kaffe-drikke/kedel/">kedler og elkedler</a> med aktuelle priser. Mangler du også gryder til induktionen, så se vores guide til <a href="/bedste-tykbundet-gryde/">tykbundede gryder</a>.</p>
+<h3>Det skal du undgå</h3>
+<p><strong>En kedel uden magnetisk bund.</strong> Kobber-, glas- og rene aluminiumskedler virker ikke på induktion, selv om de ser solide ud. Tag en køleskabsmagnet med i butikken eller tjek produktbeskrivelsen: står der ikke "induktion", så regn med, at den ikke virker.</p>
+<p><strong>En bund, der er meget mindre end kogezonen.</strong> Mange induktionsplader starter slet ikke, hvis gryden eller kedlen dækker for lidt af zonen. Sammenlign bundens diameter med din mindste og største zone, før du køber.</p>
+<p><strong>At koge den tør.</strong> Induktion varmer meget hurtigt op, og en tom kedel kan blive så varm, at emaljen eller bunden tager skade. En fløjte er derfor mere end pynt – den fortæller dig, når vandet koger.</p>
+<p><strong>Plastichåndtag tæt på bunden.</strong> På induktion bliver selve kedlen varm, ikke pladen. Et håndtag, der sidder højt og er isoleret, er rarere at tage fat i end et, der sidder tæt på kanten.</p>
+<h3>Sådan holder du den pæn</h3>
+<p>Kalk sætter sig hurtigt i bunden, især i hårdt vand. Kog en blanding af vand og eddike eller citronsyre op en gang imellem, og hæld kalken ud. Tør kedlen af udvendigt, mens den er lun – så undgår du kalkpletter på stål og emalje.</p>
 HTML,
 	'faq'      => [
 		[ 'Kan man bruge en almindelig kedel på induktion?', 'Kun hvis bunden er magnetisk. Hold en magnet mod bunden – sidder den fast, virker kedlen på induktion.' ],

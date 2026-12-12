@@ -98,6 +98,13 @@ HTML,
 <h3>Antal riste</h3>
 <p>Flere riste giver mere plads. Riste i rustfrit stål holder længere og er nemme at gøre rene.</p>
 <p>Se alle <a href="/ovne-apparater/dehydrator/">dehydratorer</a>, og gem de tørrede varer bedre med en <a href="/bedste-vakuumpakker/">vakuumpakker</a>.</p>
+<h3>Det skal du undgå</h3>
+<p><strong>For lav maksimal temperatur, hvis du vil lave kød.</strong> Til frugt og grønt er lav varme nok, men til jerky anbefaler den amerikanske fødevaremyndighed USDA, at kødet varmes op til mindst 71 °C, før eller mens det tørres. Vælg en model, hvor du kan skrue op, og tjek temperaturområdet i produktbeskrivelsen.</p>
+<p><strong>Ujævn tørring i modeller med luftstrøm nedefra.</strong> Hvis blæseren sidder i bunden, bliver de nederste riste ofte hurtigere færdige end de øverste. Det kan løses ved at bytte rundt på ristene undervejs – men en model med blæser bagpå (vandret luftstrøm) tørrer mere ens.</p>
+<p><strong>Ingen timer.</strong> Tørring tager mange timer. En timer, der slukker selv, gør det muligt at starte om aftenen uden at stå op om natten.</p>
+<p><strong>For få riste.</strong> Tørret frugt fylder meget mindre end frisk. Skal du bruge et helt net æbler eller en stor høst fra haven, er fem riste hurtigt for lidt.</p>
+<h3>Sådan får du det bedste resultat</h3>
+<p>Skær i lige tykke skiver – en mandolin gør det nemt – og læg dem i ét lag uden at de overlapper. Lad det tørrede køle helt af, før det kommer i en lufttæt beholder; ellers samler der sig fugt, og det kan mugne.</p>
 HTML,
 	'faq'      => [
 		[ 'Hvor lang tid tager det at tørre frugt i en dehydrator?', 'Typisk 6–12 timer, afhængigt af frugten og tykkelsen.' ],
