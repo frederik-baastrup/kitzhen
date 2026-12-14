@@ -31,18 +31,17 @@ HTML,
 			'less'    => [ 'Bladgrønt som spinat og grønkål' ],
 		],
 		[
-			'ean'     => '0622356308694',
-			'price'   => 936,
-			'name'    => 'Ninja koldpresset juicemaskine',
+			'ean'     => '4038437035124',
+			'price'   => 799,
+			'name'    => 'Caso Slow Juicer',
 			'role'    => 'Bedst koldpresser til prisen',
 			'reviews' => [],
-			'verdict' => 'Koldpresser med to filtre, så du selv vælger klar juice eller juice med frugtkød.',
+			'verdict' => 'Kompakt slow juicer med en påfyldningsåbning på 105 mm, så hele frugter og grøntsager kan komme i.',
 			'why'     => <<<'HTML'
-<p>Ninjas koldpressede juicemaskine er til dig, der vil lave ingefærshots og grønne juicer fra bunden og selv bestemme, hvad der kommer i glasset. I stedet for hurtige knive presser en snegl med ni spiralformede sektioner saften langsomt ud. Det giver klarere farver, langt mindre skum og mere saft pr. glas end en centrifuge.</p>
-<p>Med to filtre styrer du selv konsistensen: Det sorte giver helt klar og glat juice, det orange en fyldigere juice med mere frugtkød. Et system mod blokering og en baglænsfunktion løsner skræl og seje fibre, hvis de sætter sig fast.</p>
-<p>Frugtkødet samles i en beholder på 1,1 liter. De aftagelige dele tåler opvaskemaskine, og motordelen tørres bare af med en fugtig klud. Med en bredde på 18,2 cm tager den ikke meget bordplads.</p>
+<p>Caso Slow Juicer er et godt sted at begynde, hvis du vil prøve koldpresset juice uden at give meget for maskinen. Den presser saften langsomt ud i stedet for at slynge den ud, og det er netop den metode, der passer til grønne juicer og bladgrønt.</p>
+<p>Påfyldningsåbningen er 105 mm i diameter, så du kan komme hele frugter og grøntsager i og spare en del tid med kniven. Samtidig er modellen kompakt, så den kan få en fast plads på køkkenbordet uden at fylde for meget.</p>
 HTML,
-			'good'    => [ 'Grønne juicer og ingefærshots', 'Dig, der vil vælge konsistensen', 'Små køkkener' ],
+			'good'    => [ 'Dig, der vil prøve en slow juicer', 'Hele frugter og grøntsager', 'Små køkkener' ],
 			'less'    => [ 'Dig, der vil have juice på få sekunder' ],
 		],
 		[
@@ -64,11 +63,11 @@ HTML,
 			'ean'     => '8021098004499',
 			'price'   => 1499,
 			'name'    => 'Braun SJ7000 MultiJuice 7 slowjuicer',
-			'role'    => 'Billigste slowjuicer',
+			'role'    => 'Støjsvag slowjuicer',
 			'reviews' => [],
 			'verdict' => 'Støjsvag slowjuicer med plads til 2 liter, der klarer både bløde bær og hårde rodfrugter.',
 			'why'     => <<<'HTML'
-<p>Braun SJ7000 er til dig, der vil i gang med koldpresset juice uden at bruge mange penge. Den presser saften langsomt ud og klarer både bløde, sarte bær og faste rodfrugter. Start dagen med appelsinjuice, bland æble og bær, eller lav en grøn juice af bladgrønt og grøntsager.</p>
+<p>Braun SJ7000 er til dig, der vil have en slowjuicer, der ikke larmer om morgenen. Den presser saften langsomt ud og klarer både bløde, sarte bær og faste rodfrugter. Start dagen med appelsinjuice, bland æble og bær, eller lav en grøn juice af bladgrønt og grøntsager.</p>
 <p>Den kraftige motor og udvindingssystemet er bygget til at få mest muligt saft ud af råvarerne, så der går mindre til spilde. Med en kapacitet på 2 liter kan du lave juice til flere på én gang. Motoren er støjsvag, så du kan lave morgenjuice uden at vække resten af huset.</p>
 <p>Bagefter skiller du den let ad, og de løse dele gør opvasken hurtig. Den måler 26 × 23,5 cm og er 40,2 cm høj og vejer 4 kg.</p>
 HTML,

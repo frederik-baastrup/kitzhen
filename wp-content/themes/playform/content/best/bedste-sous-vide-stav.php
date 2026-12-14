@@ -74,19 +74,18 @@ HTML,
 			'less'    => [ 'Dig, der også mangler en vakuumpakker' ],
 		],
 		[
-			'ean'     => '7391091851347',
-			'price'   => 800,
-			'name'    => 'Champion Sous Vide Precision Circulator',
+			'ean'     => '7350101117453',
+			'price'   => 799,
+			'name'    => 'NOD sous vide-stav',
 			'role'    => 'Billigst',
 			'reviews' => [],
-			'verdict' => 'Den billige vej ind i sous vide: 800 W, timer, display og temperaturen holdt inden for 0,1 °C.',
+			'verdict' => 'Slank og støjsvag stav på 1200 W, der sættes fast på gryden og varmer 8–10 liter vand op.',
 			'why'     => <<<'HTML'
-<p>Champion Sous Vide Precision Circulator er til dig, der vil prøve sous vide uden at bruge mange penge. Du sætter den i din egen gryde, lægger de vakuumpakkede råvarer i vandet og indstiller temperatur og tid. Resten klarer den selv.</p>
-<p>Vandet cirkulerer hele tiden, så temperaturen holdes inden for ±0,1 °C. Det betyder mørt kød med præcis den stegegrad, du har valgt. Den har 800 W, kan stilles fra 0 til 92 °C og klarer op til 15 liter vand. Displayet viser temperaturen, og timeren holder styr på tiden.</p>
-<p>Den er nem at gøre ren, og ledningen er 1,2 m lang. Giv bøffen 30 sekunder på hver side på en varm pande til sidst, så får du også stegeskorpen.</p>
+<p>NODs sous vide-stav er til dig, der vil i gang med sous vide uden at give meget for udstyret. Den er slank og støjsvag, og du sætter den fast på kanten af den gryde, du allerede har. Så indstiller du temperaturen, lægger de vakuumpakkede råvarer i, og staven holder vandbadet varmt.</p>
+<p>Med 1200 W varmer den hurtigt 8–10 liter vand op, og det er rigeligt til et par bøffer, laks eller grøntsager til aftensmaden. Til sidst giver du kødet en hurtig tur på en meget varm pande, så får det også stegeskorpe.</p>
 HTML,
-			'good'    => [ 'Begyndere og lavt budget', 'Hverdagsmad til familien', 'Bøffer med præcis stegegrad' ],
-			'less'    => [ 'Store vandbade over 15 liter' ],
+			'good'    => [ 'Begyndere og lavt budget', 'Hverdagsmad i mindre portioner', 'Dig, der vil bruge din egen gryde' ],
+			'less'    => [ 'Store vandbade – den er lavet til 8–10 liter' ],
 		],
 	],
 	'guide'    => <<<'HTML'

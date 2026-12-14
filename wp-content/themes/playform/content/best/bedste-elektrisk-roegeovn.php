@@ -12,7 +12,7 @@ return [
 	'more_cat' => 'roegeovn',
 	'intro'    => <<<'HTML'
 <p>En elektrisk røgeovn er den nemmeste måde at komme i gang med at røge mad på. Et varmelegeme varmer en bakke med træspåner op, så de ulmer og giver røg, mens maden ligger på ristene ovenover. Du skal ikke holde øje med kul eller gas – du sætter strømmen til, og ovnen holder varmen.</p>
-<p>Herunder er vores bud på de 3 bedste elektriske røgeovne fra de butikker, vi samarbejder med, lige nu – fra en prisvenlig model til at komme i gang med til et stort røgeskab til haven. Nederst finder du en købsguide til størrelse, effekt og varm- og koldrøgning.</p>
+<p>Herunder er vores bud på de 3 bedste elektriske røgeovne fra de butikker, vi samarbejder med, lige nu – fra en prisvenlig model til at komme i gang med til en kraftig model på 1650 W. Nederst finder du en købsguide til størrelse, effekt og varm- og koldrøgning.</p>
 HTML,
 	'picks'    => [
 		[
@@ -30,18 +30,18 @@ HTML,
 			'less'    => [ 'Dig, der kun røger et par fisk om året' ],
 		],
 		[
-			'ean'     => '6410412404299',
-			'price'   => 2870,
-			'name'    => 'Mustang Elektrisk rygeovn',
-			'role'    => 'Mest plads',
+			'ean'     => '6414676025375',
+			'price'   => 1390,
+			'name'    => 'Muurikka Elektrisk røgeovn 1200W Pro',
+			'role'    => 'Mellemvejen',
 			'reviews' => [],
-			'verdict' => 'Røgeskab med fire stålriste på 37 x 33 cm og fedtopsamling – til store portioner.',
+			'verdict' => 'Elektrisk røgeovn på 1200 W til kød, fisk, grøntsager, ost og desserter – et trin op fra den mindste Muurikka.',
 			'why'     => <<<'HTML'
-<p>Mustangs elektriske rygeovn er et røgeskab med god plads. Den leveres med fire stålriste, der måler 37 x 33 centimeter, og en praktisk fedtopsamling, og den kan bruges til grøntsager, fisk, kød og andre råvarer.</p>
-<p>Fire riste giver plads til at røge en hel fangst eller pålæg til en fest på én gang.</p>
+<p>Muurikka 1200W Pro er den lidt kraftigere søster til 1100W Pro længere nede på listen. Med 1200 W ligger den mellem den billigste model og Mareld, både i effekt og pris, og den er lavet til både nye og erfarne røgere.</p>
+<p>Du kan bruge den til meget mere end fisk: kød, grøntsager, ost og endda desserter kan få en tur i røgen. Vælg den, hvis du vil have mere effekt end i den mindste model, men ikke har brug for den kraftigste ovn i guiden.</p>
 HTML,
-			'good'    => [ 'Store mængder fisk og kød', 'Haven og terrassen' ],
-			'less'    => [ 'Små altaner' ],
+			'good'    => [ 'Dig, der vil røge mere end fisk', 'Et mellemled mellem pris og effekt' ],
+			'less'    => [ 'Dig, der vil have den kraftigste ovn' ],
 		],
 		[
 			'ean'     => '6414676025368',

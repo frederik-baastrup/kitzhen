@@ -16,19 +16,34 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '6410413247352',
-			'price'   => 1279,
-			'name'    => 'Mustang Gourmet 57',
+			'ean'     => '0077924922220',
+			'price'   => 2790,
+			'name'    => 'Weber Master-Touch GBS C-5755 57 cm',
+			'slug'    => 'weber-master-touch-gbs-c-5755-kulgrill-57-cm-smoke-grey',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Kuglegrill i porcelænsemaljeret stål med rustfri grillrist på 54 cm, låg-termometer og to store hjul.',
+			'verdict' => 'Webers klassiske 57 cm kuglegrill med GBS-rist, One-Touch askesystem, låg-termometer og 10 års begrænset garanti.',
 			'why'     => <<<'HTML'
-<p>Mustang Gourmet 57 er den klassiske kuglegrill til dig, der vil grille for hele familien i haven. Grillristen har en diameter på 54 cm, så der er plads til pølser, bøffer og grøntsager på én gang. Både låg og grillskål er porcelænsemaljeret, og det løfter den op i den bedre ende af kuglegrillene.</p>
-<p>Risten er i rustfrit stål og er en multi-grillrist: Midten kan tages ud, så du kan sætte tilbehør fra Mustangs multi-grillserie i og udvide grillen efter behov. Termometeret i låget viser temperaturen, og med ventilerne i låg og skål styrer du, hvor meget luft kullene får.</p>
-<p>Asken falder ned i en aftagelig askeopsamler, som du bare tømmer. Et kraftigt håndtag og to store hjul gør det nemt at trille grillen på plads, og lågets håndtag er varmebeskyttet.</p>
+<p>Weber Master-Touch er kuglegrillen til dig, der vil have den klassiske Weber med alle de praktiske detaljer. Grillfladen på 57 cm giver plads til 6–8 personer, og kedel og låg er porcelænsemaljerede i røggrå, så de holder på varmen og modstår rust og ridser.</p>
+<p>Risten i rustfrit stål har to sider, du kan klappe op, så du nemt fylder kul på undervejs. Midten passer til Webers runde GBS-tilbehør, fx pizzasten og wok (sælges separat). Spjæld i låg og kedel styrer varmen, termometeret i låget viser temperaturen, og låget kan hænges på siden af kedlen, mens du griller.</p>
+<p>Efter grillningen fejer One-Touch-systemet asken ned i en lukket askebeholder. Aluminiumsbenene giver 5 cm ekstra arbejdshøjde, og hjulene gør den nem at flytte. Weber giver 10 års begrænset garanti.</p>
 HTML,
-			'good'    => [ 'Familier og havegrill', 'Dig, der vil styre varmen med ventiler', 'Udvidelse med multi-grilltilbehør' ],
+			'good'    => [ 'Familier op til 6–8 personer', 'Dig, der vil udbygge med GBS-tilbehør', 'Nem tømning af aske' ],
 			'less'    => [ 'Dig, der vil have sidebord til fade og redskaber' ],
+		],
+		[
+			'ean'     => '6410416057347',
+			'price'   => 849,
+			'name'    => 'Mustang Basic 57',
+			'role'    => 'Bedst til prisen',
+			'reviews' => [],
+			'verdict' => 'Enkel og prisvenlig kulgrill med en grillflade på 54 cm i diameter – plads til familien eller et par venner.',
+			'why'     => <<<'HTML'
+<p>Mustang Basic 57 er til dig, der vil have den ægte kulsmag uden at bruge mange penge på grillen. Grillfladen har en diameter på 54 cm, så der er god plads til aftensmaden for familien eller en lille flok venner.</p>
+<p>Den har ikke alle de ekstra detaljer, som de dyrere grills i guiden har, men til pølser, bøffer og grøntsager over gløderne kommer du langt med en enkel kulgrill. Tøm asken og børst risten efter hver grilldag – det er god pleje af enhver kulgrill.</p>
+HTML,
+			'good'    => [ 'Dig, der vil i gang med kul for få penge', 'Familier og havegrill' ],
+			'less'    => [ 'Dig, der vil have mange ekstra funktioner' ],
 		],
 		[
 			'ean'     => '0062703114705',
@@ -59,22 +74,6 @@ HTML,
 HTML,
 			'good'    => [ 'Picnic, strand og sommerhus', 'Dig, der vil have en flot grill', 'Små altaner og terrasser' ],
 			'less'    => [ 'Store familier og mange gæster' ],
-		],
-		[
-			'ean'     => '0077924922220',
-			'price'   => 2790,
-			'name'    => 'Weber Master-Touch GBS C-5755 57 cm',
-			'slug'    => 'weber-master-touch-gbs-c-5755-kulgrill-57-cm-smoke-grey',
-			'role'    => 'Klassisk Weber-kuglegrill',
-			'reviews' => [],
-			'verdict' => 'Webers klassiske 57 cm kuglegrill med GBS-rist, One-Touch askesystem, låg-termometer og 10 års begrænset garanti.',
-			'why'     => <<<'HTML'
-<p>Weber Master-Touch er kuglegrillen til dig, der vil have den klassiske Weber med alle de praktiske detaljer. Grillfladen på 57 cm giver plads til 6–8 personer, og kedel og låg er porcelænsemaljerede i røggrå, så de holder på varmen og modstår rust og ridser.</p>
-<p>Risten i rustfrit stål har to sider, du kan klappe op, så du nemt fylder kul på undervejs. Midten passer til Webers runde GBS-tilbehør, fx pizzasten og wok (sælges separat). Spjæld i låg og kedel styrer varmen, termometeret i låget viser temperaturen, og låget kan hænges på siden af kedlen, mens du griller.</p>
-<p>Efter grillningen fejer One-Touch-systemet asken ned i en lukket askebeholder. Aluminiumsbenene giver 5 cm ekstra arbejdshøjde, og hjulene gør den nem at flytte. Weber giver 10 års begrænset garanti.</p>
-HTML,
-			'good'    => [ 'Familier op til 6–8 personer', 'Dig, der vil udbygge med GBS-tilbehør', 'Nem tømning af aske' ],
-			'less'    => [ 'Dig, der vil have sidebord til fade og redskaber' ],
 		],
 		[
 			'ean'     => '0077924907449',

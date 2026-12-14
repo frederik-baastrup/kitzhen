@@ -58,18 +58,17 @@ HTML,
 			'less'    => [ 'Dig, der vil have en timer, der slukker selv' ],
 		],
 		[
-			'ean'     => '5708642026321',
-			'price'   => 279,
-			'name'    => 'OBH Nordica Classic flad brødrister',
-			'role'    => 'Med signal, når brødet er klar',
+			'ean'     => '5707582995780',
+			'price'   => 350,
+			'name'    => 'Witt Classic flad brødrister',
+			'role'    => 'Til flere slags brød',
 			'reviews' => [],
-			'verdict' => 'Flad brødrister med en risteflade på 20 x 25 cm, trinløs ristegrad og et signal, når brødet er færdigt.',
+			'verdict' => 'Enkel flad brødrister med et risteareal på 25 x 20 cm – plads til flere slags brød på én gang.',
 			'why'     => <<<'HTML'
-<p>OBH Nordica Classic er til dig, der vil have den store risteflade i et enkelt, klassisk design. Fladen måler 20 x 25 cm, så der er plads til flere boller, rundstykker eller skiver rugbrød på én gang – samme størrelse som Inox Horizon.</p>
-<p>Du stiller ristegraden trinløst, og når brødet er klar, giver brødristeren et signal. Så kan du hælde kaffe op eller dække bord imens uden at stå og holde øje med den.</p>
-<p>Effekten er 700 W, og krummebakken kan tages ud, så det er nemt at holde den ren efter morgenmaden.</p>
+<p>Witt Classic er et godt bud, hvis morgenbordet byder på lidt af hvert. Ristearealet er 25 x 20 cm, så der er plads til flere boller eller et par skiver rugbrød i samme omgang.</p>
+<p>Den flade form gør det let at riste brød, der ikke passer i en almindelig toaster, og den er oplagt til weekendens brunch, hvor der skal ristes til flere på én gang.</p>
 HTML,
-			'good'    => [ 'Boller, rundstykker og rugbrød', 'Travle morgener', 'Nem rengøring' ],
+			'good'    => [ 'Brunch og morgenmad til flere', 'Boller, rundstykker og rugbrød' ],
 			'less'    => [ 'Dig, der ikke vil vende brødet undervejs' ],
 		],
 	],

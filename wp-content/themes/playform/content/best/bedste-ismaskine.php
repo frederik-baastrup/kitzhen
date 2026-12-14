@@ -31,19 +31,19 @@ HTML,
 			'less'    => [ 'Store portioner til mange gæster', 'Dig, der kun laver is et par gange om året' ],
 		],
 		[
-			'ean'     => '5413184909314',
-			'price'   => 849,
-			'name'    => 'KitchenAid 5KSMICM ismaskine',
-			'role'    => 'Bedst til KitchenAid',
+			'ean'     => '7350061088787',
+			'price'   => 999,
+			'name'    => 'Ankarsrum Assistent Original ismaskinetilbehør 1,5 liter',
+			'role'    => 'Bedst til Ankarsrum',
 			'reviews' => [],
-			'verdict' => 'Isskål på 1,9 liter, der gør din KitchenAid-røremaskine til en ismaskine – cremet is på under 30 minutter.',
+			'verdict' => 'Istilbehør på 1,5 liter med spatel, der gør din Ankarsrum Assistent Original til en ismaskine – is på 20–30 minutter.',
 			'why'     => <<<'HTML'
-<p>Har du allerede en KitchenAid-røremaskine, er 5KSMICM den nemmeste vej til hjemmelavet is. Isskålen sættes på maskinen, og røreredskabet drejer rundt og skraber siderne, så isen fryser jævnt og bliver tyk og cremet. På under 30 minutter har du is eller sorbet klar.</p>
-<p>Skålen rummer 1,9 liter, så der er nok til hele familien eller børnefødselsdagen. Prøv klassikere som vanilje, chokolade og jordbær, eller gå på opdagelse med lakrids, basilikum eller safran. Den nyeste udgave har nye håndtag og en ny samling, så skålen er hurtigere at sætte på.</p>
-<p>Husk at lægge skålen i fryseren 16 timer før brug. Tilbehøret fylder kun lidt i skabet, og KitchenAid giver 2 års garanti.</p>
+<p>Står der allerede en Ankarsrum Assistent Original i køkkenet, behøver du ikke en ekstra maskine for at lave is. Med dette tilbehør bruger du røremaskinen, du har, og på 20–30 minutter er isen klar.</p>
+<p>Der er plads til op til 1,5 liter ad gangen, så der er nok til familien efter aftensmaden eller til desserten, når der kommer gæster. En spatel følger med i købet.</p>
+<p>Tjek vejledningen, før du går i gang. Istilbehør til røremaskiner har ofte en skål, der skal i fryseren i forvejen, så planlæg isen i god tid.</p>
 HTML,
-			'good'    => [ 'Dig med en KitchenAid-røremaskine', 'Store portioner på 1,9 liter', 'Dig med lidt plads i skabene' ],
-			'less'    => [ 'Dig uden KitchenAid-røremaskine', 'Spontan is – skålen skal fryses 16 timer' ],
+			'good'    => [ 'Dig med en Ankarsrum Assistent Original', 'Portioner til hele familien', 'Dig, der ikke vil have en maskine mere' ],
+			'less'    => [ 'Dig uden Ankarsrum-røremaskine', 'Dig, der vil have en selvkølende maskine' ],
 		],
 		[
 			'ean'     => '7350101117743',
