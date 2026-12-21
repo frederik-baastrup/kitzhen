@@ -46,19 +46,18 @@ HTML,
 			'less'    => [ 'Dig, der vil have mange ekstra funktioner' ],
 		],
 		[
-			'ean'     => '0062703114705',
-			'price'   => 7499,
-			'name'    => 'Broil King KEG 5000',
+			'ean'     => '6410413243064',
+			'price'   => 4569,
+			'name'    => 'Mustang Georgia off-set smoker L',
 			'role'    => 'Bedst til rygning',
 			'reviews' => [],
-			'verdict' => 'Dobbeltvægget kulgrill på 47 cm, der holder varmen længe – med askeskuffe, sidehylder og 10 års garanti på kammeret.',
+			'verdict' => 'Off-set smoker til amerikansk barbecue, der både kan ryge og grille direkte og indirekte.',
 			'why'     => <<<'HTML'
-<p>Broil King KEG 5000 er kulgrillen til dig, der gerne vil ryge og langtidsstege – men også bare grille en hurtig aftensmad. Kammeret er dobbeltvægget og isoleret, så varmen bliver inde, og temperaturen holder sig stabil, også når maden skal have mange timer.</p>
-<p>Med Deluxe Accu-Temp-termometeret holder du øje med varmen, og ristens højde kan justeres, så du kan grille hårdt tæt på gløderne eller lade maden passe sig selv længere oppe. Du fyrer op med briketter eller trækul. Ovnrummet er porcelænsbelagt og modstår rust, og der er 10 års garanti på det (2 år på øvrige dele og lak).</p>
-<p>De flytbare sidehylder har kroge til grillværktøjet, og der sidder en oplukker på kabinettet. Asken samles i en skuffe, der tages af og tømmes. Grillen vejer 60 kg, men står på hjul, så du kan flytte den rundt på terrassen.</p>
+<p>Mustang Georgia er til dig, der drømmer om amerikansk barbecue med pulled pork, brisket og ribs, der har fået mange timer i røgen. En off-set smoker har brændkammeret ved siden af hovedkammeret, så maden ligger væk fra flammerne og får varm røg og indirekte varme i stedet for direkte glød.</p>
+<p>Den er samtidig alsidig: ud over røgning kan du grille både direkte og indirekte, så den også klarer en hurtig aftensmad med pølser og bøffer. Vælg den, hvis rygning og langtidsstegning er det, du glæder dig mest til, og du har plads til en grill med to kamre på terrassen.</p>
 HTML,
-			'good'    => [ 'Rygning og langtidsstegning', 'Dig, der vil styre varmen præcist', 'Grill med plads til værktøjet' ],
-			'less'    => [ 'Tung at flytte langt (60 kg)', 'Lavt budget' ],
+			'good'    => [ 'Rygning og langtidsstegning', 'Dig, der elsker amerikansk barbecue' ],
+			'less'    => [ 'Små altaner og terrasser', 'Dig, der vil have en enkel kuglegrill' ],
 		],
 		[
 			'ean'     => '5710441424598',

@@ -72,25 +72,24 @@ HTML,
 			'less'    => [ 'Dig, der vil have tern i flere faste størrelser' ],
 		],
 		[
-			'ean'     => '8710755145445',
-			'price'   => 219,
-			'name'    => 'Brabantia Tasty+ manuel hakker',
+			'ean'     => '7392753592776',
+			'price'   => 149,
+			'name'    => 'Dorre Lola multihakker med pisker',
 			'role'    => 'Hakker og pisker',
 			'reviews' => [],
-			'verdict' => 'Trækhakker uden strøm med tre stålknive, 0,6 liter beholder og medfølgende pisker til flødeskum og dressing.',
+			'verdict' => 'Manuel multihakker uden strøm, der hakker løg og grøntsager – og har en pisker med i pakken.',
 			'why'     => <<<'HTML'
-<p>Brabantia Tasty+ er til dig, der laver mad fra bunden og vil hakke løg, hvidløg og friske urter på et øjeblik – uden strøm og næsten uden en lyd. Du trækker i håndtaget, og tre skarpe knive i rustfrit stål roterer. Jo flere træk, jo finere bliver det, så du selv bestemmer, om det skal være groft eller næsten glat.</p>
-<p>Beholderen på 0,6 liter passer til en hjemmelavet salsa, en pesto eller grundlaget til en gryderet. Med den medfølgende pisker kan du også lave flødeskum, æggemasse og cremede dressinger.</p>
-<p>Bagefter kan både beholder og knive komme i opvaskemaskinen. Den fås her i en lysegrøn farve.</p>
+<p>Dorre Lola er til dig, der vil have aftensmaden hurtigere fra hånden uden at finde en elektrisk maskine frem. Den arbejder helt manuelt, så der er ingen ledning, og knivene klarer løg og grøntsager på kort tid. Jo længere du hakker, jo finere bliver resultatet, så du selv styrer, om det skal være groft eller fint.</p>
+<p>Med piskeren kan den samme lille hjælper også bruges til fx flødeskum eller en dressing. Den fylder ikke meget i skuffen og er et godt valg, hvis du mest skal hakke små portioner til hverdag.</p>
 HTML,
-			'good'    => [ 'Løg, hvidløg og krydderurter', 'Pesto, salsa og dressing', 'Dig, der også vil piske fløde' ],
+			'good'    => [ 'Løg og grøntsager til hverdagsmaden', 'Dig, der også vil piske fløde eller dressing' ],
 			'less'    => [ 'Dig, der vil have helt ensartede tern', 'Store mængder ad gangen' ],
 		],
 	],
 	'guide'    => <<<'HTML'
 <h2>Sådan vælger du den rigtige grøntsagshakker</h2>
 <h3>Gitterhakker, trykhakker eller trækhakker?</h3>
-<p>En gitterhakker (som Alligator) presser grøntsagen gennem et gitter af knive og giver ens tern. Den er bedst til løg, kartofler og rodfrugter, men du skal skære grøntsagen i skiver først. En trykhakker eller trækhakker (som Zick-Zick, Tefal og Brabantia Tasty+) hakker med roterende knive og er hurtigere til små mængder, men stykkerne bliver ikke lige store.</p>
+<p>En gitterhakker (som Alligator) presser grøntsagen gennem et gitter af knive og giver ens tern. Den er bedst til løg, kartofler og rodfrugter, men du skal skære grøntsagen i skiver først. En trykhakker eller trækhakker (som Zick-Zick og Tefal) hakker med roterende knive og er hurtigere til små mængder, men stykkerne bliver ikke lige store.</p>
 <h3>Størrelsen på ternene</h3>
 <p>Tænk over, hvad du laver mest. Fine tern er gode til sovs, kødsovs og salsa. Store tern er til kartofler, gryderetter og ovnbagte grøntsager. Nogle hakkere har udskiftelige gitre, så du kan skifte størrelse.</p>
 <h3>Rengøring</h3>

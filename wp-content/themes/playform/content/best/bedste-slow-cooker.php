@@ -16,8 +16,9 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '4895156692775',
-			'price'   => 1774,
+			'ean'     => '4895156692812',
+			'eans'    => [ '4895156692812', '4895156692775' ],
+			'price'   => 1780,
 			'name'    => 'GreenPan Elite Slowcooker',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],

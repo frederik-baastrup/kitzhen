@@ -76,19 +76,18 @@ HTML,
 			'less'    => [ 'Dig, der vil komme hele frugter i uden at skære dem' ],
 		],
 		[
-			'ean'     => '8710103795629',
-			'price'   => 1599,
-			'name'    => 'Philips Viva Collection slowjuicer HR1889/70',
-			'role'    => 'Hurtigst at gøre ren',
+			'ean'     => '4016432401465',
+			'price'   => 1173,
+			'name'    => 'Gastroback Vita Fresh Slow Juicer',
+			'role'    => 'Bedst til bladgrønt',
 			'reviews' => [],
-			'verdict' => 'Bred 70 mm påfyldning til hele frugter og QuickClean, så maskinen er ren på cirka 90 sekunder.',
+			'verdict' => 'Slow juicer med 200 W motor og bred påfyldningstragt, bygget til bladgrønt, urter og bær.',
 			'why'     => <<<'HTML'
-<p>Philips Viva Collection er til dig, der vil have frisk juice uden lang forberedelse og lang oprydning. Påfyldningsrøret er 70 mm bredt, så de fleste frugter og store stykker grønt kan komme i hele. Den 150 W motor presser langsomt og under højt tryk, og den klarer alt fra bløde bær til rødbeder og grønkål. Udbyttet er op til 80 % af råvarernes indhold.</p>
-<p>Rengøringen er tænkt ind fra starten. Med QuickClean og en lille, glat si kan du skylle den ren på omkring 90 sekunder, og alle aftagelige dele tåler opvaskemaskine. Et indbygget drypstop holder bordet rent mellem glassene.</p>
-<p>Den er kun 13,65 cm bred, og beholderen til frugtkød kan stå inde i juicetragten, når den skal stilles væk. HomeID-appen giver idéer til nye opskrifter.</p>
+<p>Gastroback Vita Fresh er til dig, der især vil have grønne juicer. Bladgrøntsager, friske urter og bær er svære at få meget saft ud af i en klassisk centrifuge, og det er netop de råvarer, denne slow juicer er gjort til at klare godt. Spinat, grønkål og mynte kan altså sagtens komme med i glasset.</p>
+<p>Motoren på 200 W giver kræfter til at presse fibrene, og den brede påfyldningstragt gør det lettere at komme frugt og grønt i uden at skære alt i småstykker. Vælg den, hvis morgenjuicen skal være grøn, og du vil holde dig i midten af prislejet.</p>
 HTML,
-			'good'    => [ 'Dig, der hader opvask', 'Hele frugter uden at skære', 'Små køkkener' ],
-			'less'    => [ 'Dig, der vil holde prisen nede' ],
+			'good'    => [ 'Grønne juicer med spinat og grønkål', 'Urter og bær' ],
+			'less'    => [ 'Dig, der mest presser citrusfrugter' ],
 		],
 	],
 	'guide'    => <<<'HTML'

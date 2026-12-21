@@ -45,17 +45,17 @@ HTML,
 			'less'    => [ 'Dig, der vil have stor skærm og brugerprofiler' ],
 		],
 		[
-			'ean'     => '4260083467794',
-			'price'   => 7499,
-			'name'    => 'Nivona CafeRomatica 779',
+			'ean'     => '8004399026629',
+			'price'   => 5999,
+			'name'    => 'De\'Longhi Rivelia EXAM440.55.W',
 			'role'    => 'Mest personlig',
 			'reviews' => [],
-			'verdict' => 'Fuldautomatisk maskine i luksusklassen, hvor du kan tilpasse dine kaffedrikke.',
+			'verdict' => 'Fuldautomatisk maskine med Bean Switch System, så du kan skifte mellem forskellige bønner og tilpasse hver kop.',
 			'why'     => <<<'HTML'
-<p>Nivona er et tysk mærke med fokus på fuldautomatiske espressomaskiner. CafeRomatica 779 er en maskine i luksusklassen, hvor du selv bestemmer, hvordan kaffen skal smage – fra espresso og cappuccino til americano.</p>
-<p>Den er et godt valg, hvis flere i husstanden drikker kaffe på hver sin måde.</p>
+<p>De'Longhi Rivelia er til dig, der ikke vil nøjes med én slags bønner. Med Bean Switch System kan du skifte mellem dine bønnetyper, så der kan være en mørk ristning til morgenens espresso og en lysere til eftermiddagskoppen.</p>
+<p>Samtidig kan du tilpasse hver kop efter din smag. Det gør Rivelia til et godt valg, hvis flere i husstanden drikker kaffe på hver sin måde – og den er et trin op fra Magnifica Evo, hvis du vil have mere at skrue på.</p>
 HTML,
-			'good'    => [ 'Husstande med forskellige kaffevaner', 'Mælkedrikke' ],
+			'good'    => [ 'Husstande med forskellige kaffevaner', 'Dig, der kan lide at skifte mellem bønner' ],
 			'less'    => [ 'Dig, der bare vil have én slags kaffe' ],
 		],
 		[

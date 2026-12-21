@@ -74,18 +74,18 @@ HTML,
 			'less'    => [ 'Dig, der foretrækker en gryde i rustfrit stål' ],
 		],
 		[
-			'ean'     => '6424002017141',
-			'price'   => 899,
-			'name'    => 'Fiskars Norden gryde 3 liter',
-			'role'    => 'Bedst nordisk design',
+			'ean'     => '7350101112298',
+			'price'   => 629,
+			'name'    => 'Mareld 5-lags gryde 4 liter',
+			'role'    => 'Bedst i flerlagsstål',
 			'reviews' => [],
-			'verdict' => 'Gryde i rustfrit stål fra Fiskars med flerlagsbund og en aluminiumskerne, der går fra kant til kant.',
+			'verdict' => 'Gryde i 5-lags rustfrit stål med aluminiumskerne og en 2,5 mm tyk konstruktion, der fordeler varmen jævnt.',
 			'why'     => <<<'HTML'
-<p>Fiskars Norden er til dig, der vil have en tykbundet stålgryde med et rent, nordisk udtryk. Serien er formgivet med naturen som inspiration, og gryden er lavet i rustfrit stål. Med 3 liter er den en god størrelse til sovs, risengrød, kogte kartofler og gryderetter til en mindre husstand.</p>
-<p>Bunden er tyk og bygget op af flere lag med en kerne af aluminium, som strækker sig helt ud til kanten. Det giver en jævn varme over hele bunden, så det, der simrer, ikke brænder fast midt i gryden. Har du andre dele fra Norden-serien, passer den fint ind ved siden af dem.</p>
+<p>Mareld 5-lags gryde er til dig, der vil have en solid stålgryde, hvor tykkelsen ikke kun sidder i bunden. Den er bygget af fem lag rustfrit stål med en kerne af aluminium, og hele konstruktionen er 2,5 mm tyk. Det gør gryden robust og giver en jævn varmefordeling, så sovsen og risengrøden ikke brænder på et enkelt sted.</p>
+<p>Med 4 liter er den en god hverdagsstørrelse til kartofler, pasta, supper og gryderetter til familien. Vælg den, hvis du vil have flerlagsstål uden at skulle op i prisklassen for de dyreste mærker.</p>
 HTML,
-			'good'    => [ 'Dig, der vil have nordisk design', 'Sovs og gryderetter til en mindre husstand' ],
-			'less'    => [ 'Store portioner til mange gæster' ],
+			'good'    => [ 'Dig, der vil have jævn varme i en stålgryde', 'Supper og gryderetter til familien' ],
+			'less'    => [ 'Retter, der skal stå længe i ovnen – vælg støbejern' ],
 		],
 	],
 	'guide'    => <<<'HTML'

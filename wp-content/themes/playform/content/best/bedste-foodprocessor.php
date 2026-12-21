@@ -18,17 +18,17 @@ return [
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '5011423206530',
-			'price'   => 1699,
-			'name'    => 'Kenwood MultiPro Express FDP65.820.SI foodprocessor',
+			'ean'     => '5011423007748',
+			'price'   => 1590,
+			'name'    => 'Kenwood MultiPro OneTouch FDM73.480SS foodprocessor',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Alt-i-én foodprocessor i stål, der hakker, river, skærer, blender og ælter fra den samme basenhed.',
+			'verdict' => 'Foodprocessor i sort og stål, der både hakker og vejer, så forberedelsen går hurtigere.',
 			'why'     => <<<'HTML'
-<p>Kenwood MultiPro Express er tænkt som den ene maskine, der dækker det meste af forarbejdet i et almindeligt køkken. Fra den samme motorenhed kan du hakke, rive, skære, blende og ælte, så du ikke behøver et skab fyldt med enkeltapparater for at komme fra rå grøntsager til færdig ret.</p>
-<p>Prisen ligger i midten af feltet, og det er netop pointen: du får bredden fra en rigtig alt-i-én foodprocessor uden at skulle op i luksusklassen. Kabinettet i stål gør den samtidig pæn nok til at blive stående fremme på bordet, hvor den bliver brugt mest.</p>
+<p>Kenwood MultiPro OneTouch er bygget til dig, der laver mad fra bunden og gerne vil skære ned på tiden ved skærebrættet. Maskinen tager sig af hakningen, og fordi den også kan veje, slipper du for at finde køkkenvægten frem, når opskriften kræver præcise mængder.</p>
+<p>Prisen ligger i midten af feltet, og det er netop pointen: du får en alsidig foodprocessor til hverdagen uden at skulle op i luksusklassen. Det elegante kabinet i sort og stål gør den samtidig pæn nok til at blive stående fremme på bordet, hvor den bliver brugt mest.</p>
 HTML,
-			'good'    => [ 'Familier, der laver mad fra bunden flere gange om ugen', 'Dig, der vil have én maskine til mange slags opgaver' ],
+			'good'    => [ 'Familier, der laver mad fra bunden flere gange om ugen', 'Dig, der vil hakke og veje med samme maskine' ],
 			'less'    => [ 'Dig, der kun skal hakke små mængder' ],
 		],
 		[

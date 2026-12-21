@@ -31,15 +31,15 @@ HTML,
 			'less'    => [ 'Dig, der vil have en lille og let kværn' ],
 		],
 		[
-			'ean'     => '8017790001058',
-			'price'   => 1436,
-			'name'    => 'Eppicotispai Colombia kaffekværn',
+			'ean'     => '4006950013196',
+			'price'   => 837,
+			'name'    => 'Peugeot Nostalgie kaffekværn',
 			'role'    => 'Bedst manuel',
 			'reviews' => [],
-			'verdict' => 'Gammeldags håndkværn med sving på siden og konisk kværn, der maler bønnerne skånsomt.',
+			'verdict' => 'Firkantet håndkværn med håndsving og en indbygget skuffe, der samler den friskmalede kaffe op.',
 			'why'     => <<<'HTML'
-<p>Eppicotispai Colombia er for dig, der godt kan lide, at kaffen tager et øjeblik. Du kommer bønnerne i toppen og drejer selv håndtaget på siden – helt uden ledning og motorstøj, så den også kan bruges tidligt om morgenen uden at vække nogen.</p>
-<p>Inden i sidder en konisk kværn, som knuser bønnerne i stedet for at hakke dem, og som går skånsomt til værks, så aromaen bliver i kaffen. Det klassiske udseende gør, at den lige så godt kan stå fremme på hylden som gemmes væk i et skab.</p>
+<p>Peugeot Nostalgie er for dig, der godt kan lide, at kaffen tager et øjeblik. Du drejer selv håndsvinget – helt uden ledning og motorstøj, så den også kan bruges tidligt om morgenen uden at vække nogen. Den malede kaffe falder ned i en indbygget skuffe, som du trækker ud, når du skal hælde den i filteret eller kanden.</p>
+<p>Grovheden indstiller du ved svinget: drej den ene vej for groftmalet kaffe til stempelkanden og den anden vej for finere kaffe. Den firkantede, klassiske form gør, at den lige så godt kan stå fremme på hylden som gemmes væk i et skab.</p>
 HTML,
 			'good'    => [ 'Dig, der vil have en stille kværn', 'Filterkaffe og stempelkande', 'Klassisk udseende i køkkenet' ],
 			'less'    => [ 'Store mængder kaffe hver morgen – den drejes med hånden', 'Dig, der skal have en kværn med på tur' ],
