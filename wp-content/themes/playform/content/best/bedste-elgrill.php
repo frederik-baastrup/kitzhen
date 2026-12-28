@@ -9,26 +9,26 @@ return [
 	'slug'     => 'bedste-elgrill',
 	'date'     => '2026-11-25 11:00:00',
 	'keyword'  => 'elgrill',
-	'title'    => 'Elgrill: Vores bud på de 5 bedste til altan og terrasse',
-	'excerpt'  => 'En elgrill giver grillmad på altanen eller terrassen uden kul og gas – du sætter bare stikket i. Her er vores bud på de 5 bedste elgrills fra de butikker, vi samarbejder med.',
+	'title'    => 'Elgrill: Vores bud på de 4 bedste til altan og terrasse',
+	'excerpt'  => 'En elgrill giver grillmad på altanen eller terrassen uden kul og gas – du sætter bare stikket i. Her er vores bud på de 4 bedste elgrills fra de butikker, vi samarbejder med.',
 	'more_cat' => 'elgrill',
 	'intro'    => <<<'HTML'
 <p>Bor du i lejlighed, er der ofte regler, der forbyder både kul og gas på altanen. En elgrill er den lette udvej: Den kobles til en stikkontakt, bliver hurtigt varm og ryger mindre end en kulgrill, så naboerne slipper for os, og du slipper for at slæbe gasflasker. Elgrills passer også til dem med have, som bare vil have en nem grill, der er klar på få minutter.</p>
-<p>Herunder er vores bud på de 5 bedste elgrills fra de butikker, vi samarbejder med – fra en kompakt, bærbar model til en kraftig grill, der kan give røgsmag med træpiller. Det er udendørsgrills til altan og terrasse; skal grillen stå midt på spisebordet, kan du i stedet se vores guide til den bedste <a href="/bedste-elektrisk-bordgrill/">elektriske bordgrill</a>.</p>
+<p>Herunder er vores bud på de 4 bedste elgrills fra de butikker, vi samarbejder med – fra en kompakt, bærbar model til en kraftig grill, der kan give røgsmag med træpiller. Det er udendørsgrills til altan og terrasse; skal grillen stå midt på spisebordet, kan du i stedet se vores guide til den bedste <a href="/bedste-elektrisk-bordgrill/">elektriske bordgrill</a>.</p>
 HTML,
 	'picks'    => [
 		[
-			'ean'     => '6414676027324',
-			'price'   => 2184,
-			'name'    => 'Muurikka 48SL elektrisk grill',
+			'ean'     => '5708722297801',
+			'price'   => 1799,
+			'name'    => 'Morsø Balcone elgrill',
 			'role'    => 'Bedst samlet',
 			'reviews' => [],
-			'verdict' => 'Elektrisk bordmodel til altan og terrasse, der opvarmes hurtigt, så du kan gå i gang på få minutter.',
+			'verdict' => 'Elgrill med funktionelt design, der kobles til et almindeligt stik og kan nå temperaturer på op til 250 grader.',
 			'why'     => <<<'HTML'
-<p>Muurikka 48SL er lavet til dig, der vil have en klassisk grilloplevelse uden åben ild. Den er en bordmodel, som passer på altanen, terrassen eller udepladsen, og den opvarmes hurtigt, så der ikke går lang tid fra stikket sættes i, til du kan lægge maden på.</p>
-<p>Den er et godt valg som den alsidige hverdagsgrill: Den er stor nok til familien, men ikke så stor, at den fylder en lille altan. Den sorte grill er nem at stille på et solidt bord eller en bænk og tage ind igen.</p>
+<p>Morsø Balcone er navngivet efter altanen, og den er netop lavet til den. Den kobles let og hurtigt til et stik i væggen og kan komme op på temperaturer på op til 250 grader – nok til, at du kan brune og få grillstriber på kød og grøntsager.</p>
+<p>Designet er funktionelt, så den let kan tages frem til brug og stilles væk igen. Du får en grill, der kan lige så meget som en traditionel, men uden gasflasker og kul.</p>
 HTML,
-			'good'    => [ 'Altaner og terrasser', 'Hurtig grillmad uden kul og gas' ],
+			'good'    => [ 'Dem, der vil have høj varme og gode grillstriber', 'Altanen' ],
 			'less'    => [ 'Dig, der vil have røgsmag fra træ' ],
 		],
 		[
@@ -44,20 +44,6 @@ HTML,
 HTML,
 			'good'    => [ 'Små altaner og lejligheder', 'Dig, der vil kunne flytte grillen rundt' ],
 			'less'    => [ 'Store selskaber med mange mætte munde' ],
-		],
-		[
-			'ean'     => '5708722297801',
-			'price'   => 1799,
-			'name'    => 'Morsø Balcone elgrill',
-			'role'    => 'Bedst til høj varme',
-			'reviews' => [],
-			'verdict' => 'Elgrill med funktionelt design, der kobles til et almindeligt stik og kan nå temperaturer på op til 250 grader.',
-			'why'     => <<<'HTML'
-<p>Morsø Balcone er navngivet efter altanen, og den er netop lavet til den. Den kobles let og hurtigt til et stik i væggen og kan komme op på temperaturer på op til 250 grader – nok til, at du kan brune og få grillstriber på kød og grøntsager.</p>
-<p>Designet er funktionelt, så den let kan tages frem til brug og stilles væk igen. Du får en grill, der kan lige så meget som en traditionel, men uden gasflasker og kul.</p>
-HTML,
-			'good'    => [ 'Dem, der vil have høj varme og gode grillstriber', 'Altanen' ],
-			'less'    => [ 'Det stramme budget' ],
 		],
 		[
 			'ean'     => '0622356276573',

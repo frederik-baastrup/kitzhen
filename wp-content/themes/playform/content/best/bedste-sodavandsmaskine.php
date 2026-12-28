@@ -31,14 +31,15 @@ HTML,
 			'less'    => [ 'Dig, der kun drikker danskvand' ],
 		],
 		[
-			'ean'     => '5905954887200',
-			'price'   => 1399,
-			'name'    => 'Bubliq sodavandsmaskine, rustfrit stål',
+			'ean'     => '5905954887217',
+			'eans'    => [ '5905954887217', '5905954887200' ],
+			'price'   => 1396,
+			'name'    => 'Bubliq sodavandsmaskine',
 			'role'    => 'Bedst design',
 			'reviews' => [],
-			'verdict' => 'Rustfrit stål og glasflaske, der tåler opvaskemaskine – en sodavandsmaskine, der må stå fremme.',
+			'verdict' => 'Enkelt design og en glasflaske, der tåler opvaskemaskine – en sodavandsmaskine, der må stå fremme.',
 			'why'     => <<<'HTML'
-<p>Bubliq i rustfrit stål er til dig, der vil have en sodavandsmaskine, der pynter på køkkenbordet i stedet for at gemme sig i skabet. Designet er enkelt og skandinavisk, og den robuste konstruktion i stål er bygget til mange års brug.</p>
+<p>Bubliq er til dig, der vil have en sodavandsmaskine, der pynter på køkkenbordet i stedet for at gemme sig i skabet. Designet er enkelt og skandinavisk, og den robuste konstruktion er bygget til mange års brug.</p>
 <p>Du får en glasflaske på 1 liter med plads til 650 ml vand op til stregen. Flasken tåler opvaskemaskine, så den er nem at holde ren i hverdagen. Med Turnlock-mekanismen sætter du flasken i med én hånd og drejer en kvart omgang – så er du klar.</p>
 <p>Et par tryk, og postevandet er blevet til danskvand. Maskinen passer til alle kulsyrepatroner på 425–450 g med skruegevind, så du ikke er låst til ét mærke.</p>
 HTML,

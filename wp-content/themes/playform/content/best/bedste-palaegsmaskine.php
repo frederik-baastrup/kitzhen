@@ -47,18 +47,18 @@ HTML,
 			'less'    => [ 'Skiver tykkere end 15 mm' ],
 		],
 		[
-			'ean'     => '4001627012540',
-			'price'   => 985,
-			'name'    => 'Graef Sliced Kitchen G52',
+			'ean'     => '7044876020284',
+			'price'   => 949,
+			'name'    => 'Wilfa FS-200W',
 			'role'    => 'Bedst til prisen',
 			'reviews' => [],
-			'verdict' => 'Kompakt maskine i metal med to klinger – en glat til pålæg og en bølget til brød.',
+			'verdict' => 'Kraftig pålægsmaskine med multiblad i rustfrit stål, der klarer kød, ost og brød i skiver fra 1 til 15 mm.',
 			'why'     => <<<'HTML'
-<p>Graef Sliced Kitchen G52 er et godt valg, hvis du vil skære skinke, hamburgerryg og andet kødpålæg selv uden at gå op i den dyre ende. Den er kompakt, så den ikke fylder hele køkkenbordet, når den står fremme.</p>
-<p>Med i kassen er to klinger: en glat, der giver rene skiver pålæg og ost, og en bølget, der tager fat i brødskorpen. Selve maskinen er i metal og står på en skridsikker fod. En sikkerhedslås gør det nemmere at skifte klinge, slæden har børnesikring, og ledningen kan rulles ind i et kabelrum.</p>
+<p>Wilfa FS-200W er til dig, der vil skære dit eget pålæg uden at betale for en stor maskine i metal. Den er bygget til at tage både kødpålæg, ost og brød, så den kan bruges til hverdagens madpakker og til frokostbordet i weekenden.</p>
+<p>Med følger et multiblad i rustfrit stål, så du ikke skal skifte klinge, når du går fra skinke til rugbrød. Tykkelsen stiller du selv mellem 1 og 15 mm, og maskinen kan skilles ad, når den skal gøres ren – det er vigtigt på en pålægsmaskine, hvor fedt og krummer samler sig ved klingen og slæden.</p>
 HTML,
-			'good'    => [ 'Pålæg og brød på samme maskine', 'Familier med børn i køkkenet' ],
-			'less'    => [ 'Dig, der vil have den helt store maskine til julefrokosten' ],
+			'good'    => [ 'Pålæg, ost og brød på samme klinge', 'Nem rengøring' ],
+			'less'    => [ 'Skiver tykkere end 15 mm' ],
 		],
 		[
 			'ean'     => '4004822501093',
