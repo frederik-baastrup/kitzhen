@@ -1230,3 +1230,25 @@ add_action(
 	},
 	60
 );
+
+// Én gang (30. dec. 2026): den igangværende oprydning opdaterede varerne enkeltvis og ville tage timer.
+add_action(
+	'init',
+	static function (): void {
+		if ( get_option( 'playform_fast_drop_v' ) !== '1' ) {
+			update_option( 'playform_fast_drop_v', '1', true );
+			wp_schedule_single_event( time(), 'playform_fast_drop' );
+		}
+	},
+	61
+);
+add_action(
+	'playform_fast_drop',
+	static function (): void {
+		@set_time_limit( 0 ); // phpcs:ignore
+		\Playform\Feeds\Importer::draft_excluded();
+		do_action( 'playform_purge_excluded' );
+		wp_cache_flush();
+		do_action( 'litespeed_purge_all' );
+	}
+);
