@@ -380,8 +380,16 @@ final class Importer {
 			}
 			$changed[ (int) $r['product_id'] ] = true;
 		}
+		// Blev en tidligere kørsel afbrudt, kan produkter stå udgivet, selvom alle deres tilbud er udelukket: tag dem med.
+		foreach ( (array) $wpdb->get_col( "SELECT p.ID FROM {$wpdb->posts} p WHERE p.post_type = 'product' AND p.post_status = 'publish' AND EXISTS ( SELECT 1 FROM $t x WHERE x.product_id = p.ID AND x.category = 'exclude' ) AND NOT EXISTS ( SELECT 1 FROM $t x WHERE x.product_id = p.ID AND x.active = 1 AND x.category <> 'exclude' )" ) as $pid ) {
+			$changed[ (int) $pid ] = true;
+		}
+		update_option( 'playform_reclassify_progress', gmdate( 'H:i:s' ) . ' fundet ' . count( $changed ), false );
 		$today = current_time( 'Y-m-d' );
 		foreach ( array_keys( $changed ) as $n => $id ) {
+			if ( $n % 200 === 0 ) {
+				update_option( 'playform_reclassify_progress', gmdate( 'H:i:s' ) . " $n af " . count( $changed ), false );
+			}
 			ProductSync::refresh( $id, $today );
 			if ( ! Offers::for_product( $id ) ) {
 				wp_update_post( [ 'ID' => $id, 'post_status' => 'draft' ] );

@@ -303,8 +303,8 @@ function playform_run_upgrades(): void {
 		if ( get_option( 'playform_config_hash' ) === md5( $raw ) ) { // gammel nøgle (hele filen) – skift uden omsortering
 			update_option( 'playform_config_hash', $hash, false );
 		}
-		if ( ( get_option( 'playform_config_hash' ) !== $hash || get_option( 'playform_resub_v' ) !== '1' ) && ! wp_next_scheduled( 'playform_reclassify' ) ) {
-			update_option( 'playform_resub_v', '1', false );
+		if ( ( get_option( 'playform_config_hash' ) !== $hash || get_option( 'playform_resub_v' ) !== '2' ) && ! wp_next_scheduled( 'playform_reclassify' ) ) {
+			update_option( 'playform_resub_v', '2', false );
 			wp_schedule_single_event( time() + 60, 'playform_reclassify' );
 		}
 	}
@@ -975,6 +975,15 @@ add_action(
 	'playform_reclassify',
 	static function () {
 		@set_time_limit( 0 ); // phpcs:ignore
+		update_option( 'playform_reclassify_progress', gmdate( 'H:i:s' ) . ' startet ' . PHP_SAPI, false );
+		register_shutdown_function(
+			static function () {
+				$e = error_get_last();
+				if ( $e && in_array( $e['type'], [ E_ERROR, E_CORE_ERROR, E_COMPILE_ERROR, E_RECOVERABLE_ERROR ], true ) ) {
+					update_option( 'playform_reclassify_progress', gmdate( 'H:i:s' ) . ' FEJL ' . mb_substr( $e['message'], 0, 300 ) . ' ' . basename( $e['file'] ) . ':' . $e['line'], false );
+				}
+			}
+		);
 		$res = \Playform\Feeds\Importer::reclassify();
 		update_option( 'playform_config_hash', md5( (string) preg_replace( '~public static function site\(\).*?\n\t}\n~s', '', (string) file_get_contents( WP_PLUGIN_DIR . '/playform-feeds/src/Config.php' ) ) ), false ); // phpcs:ignore
 		update_option( 'playform_reclassify_last', [ 'time' => current_time( 'mysql' ) ] + $res, false );
@@ -1075,6 +1084,7 @@ add_action(
 			'purged'       => get_option( 'playform_purge_excluded_count' ),
 			'done'         => get_option( 'playform_purge_excluded_done' ),
 			'reclass'      => get_option( 'playform_reclassify_last' ),
+			'progress'     => get_option( 'playform_reclassify_progress' ),
 			'next'         => wp_next_scheduled( 'playform_purge_excluded' ),
 			'reclass_next' => wp_next_scheduled( 'playform_reclassify' ),
 			'products'     => $wpdb->get_results( "SELECT post_status s, COUNT(*) c FROM {$wpdb->posts} WHERE post_type='product' GROUP BY post_status", ARRAY_A ),
