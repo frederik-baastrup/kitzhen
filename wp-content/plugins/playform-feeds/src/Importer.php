@@ -365,7 +365,11 @@ final class Importer {
 		$changed = [];
 		$moves   = [];
 		$shops   = Config::shops();
-		foreach ( $rows as $r ) {
+		foreach ( $rows as $i => $r ) {
+			if ( $i % 1000 === 0 ) {
+				update_option( 'playform_reclassify_progress', gmdate( 'H:i:s' ) . " sorterer $i af " . count( $rows ), false );
+				update_option( 'playform_reclassify_due', time(), true ); // livstegn
+			}
 			$offer = [ 'shop' => (string) $r['shop'], 'name' => (string) $r['name'], 'brand' => (string) $r['brand'], 'shop_category' => (string) $r['shop_category'], 'price' => (float) $r['price'], 'ean' => (string) $r['ean'] ];
 			// Butikker, der er fjernet fra Config (fx lukkede programmer), ryddes væk (som Outdoorland).
 			$cat   = ! isset( $shops[ $r['shop'] ] ) ? 'exclude' : ( self::too_cheap( $offer + [ 'list_price' => (float) $r['list_price'] ] ) ? 'exclude' : Classifier::classify( $offer ) );

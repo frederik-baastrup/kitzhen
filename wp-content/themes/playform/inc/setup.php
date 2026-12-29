@@ -303,7 +303,7 @@ function playform_run_upgrades(): void {
 		if ( get_option( 'playform_config_hash' ) === md5( $raw ) ) { // gammel nøgle (hele filen) – skift uden omsortering
 			update_option( 'playform_config_hash', $hash, false );
 		}
-		if ( ( get_option( 'playform_config_hash' ) !== $hash || get_option( 'playform_resub_v' ) !== '3' ) && ! wp_next_scheduled( 'playform_reclassify' ) ) {
+		if ( ( get_option( 'playform_config_hash' ) !== $hash || get_option( 'playform_resub_v' ) !== '3' ) && ! wp_next_scheduled( 'playform_reclassify' ) && ! get_option( 'playform_reclassify_due' ) ) {
 			update_option( 'playform_resub_v', '3', false );
 			update_option( 'playform_reclassify_due', 1, true ); // genstartes af vagthunden nedenfor, hvis cron-opgaven går tabt
 			wp_schedule_single_event( time() + 60, 'playform_reclassify' );
@@ -1217,12 +1217,12 @@ add_action(
 );
 
 // Vagthund: omsorteringen startes igen, hvis cron-opgaven er gået tabt (et andet langt job kan overskrive cron-listen),
-// eller hvis kørslen blev afbrudt (intet livstegn i 15 min). Værdien er 1 = venter, ellers tidspunktet for sidste livstegn.
+// eller hvis kørslen blev afbrudt (intet livstegn i 60 min). Værdien er 1 = venter, ellers tidspunktet for sidste livstegn.
 add_action(
 	'init',
 	static function (): void {
 		$due = (int) get_option( 'playform_reclassify_due' );
-		if ( $due && $due < time() - 15 * MINUTE_IN_SECONDS && ! wp_next_scheduled( 'playform_reclassify' ) ) {
+		if ( $due && $due < time() - 60 * MINUTE_IN_SECONDS && ! wp_next_scheduled( 'playform_reclassify' ) ) {
 			wp_schedule_single_event( time(), 'playform_reclassify' );
 		}
 	},
