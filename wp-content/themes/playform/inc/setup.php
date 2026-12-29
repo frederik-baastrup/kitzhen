@@ -303,8 +303,9 @@ function playform_run_upgrades(): void {
 		if ( get_option( 'playform_config_hash' ) === md5( $raw ) ) { // gammel nøgle (hele filen) – skift uden omsortering
 			update_option( 'playform_config_hash', $hash, false );
 		}
-		if ( ( get_option( 'playform_config_hash' ) !== $hash || get_option( 'playform_resub_v' ) !== '2' ) && ! wp_next_scheduled( 'playform_reclassify' ) ) {
-			update_option( 'playform_resub_v', '2', false );
+		if ( ( get_option( 'playform_config_hash' ) !== $hash || get_option( 'playform_resub_v' ) !== '3' ) && ! wp_next_scheduled( 'playform_reclassify' ) ) {
+			update_option( 'playform_resub_v', '3', false );
+			update_option( 'playform_reclassify_due', 1, true ); // genstartes af vagthunden nedenfor, hvis cron-opgaven går tabt
 			wp_schedule_single_event( time() + 60, 'playform_reclassify' );
 		}
 	}
@@ -975,6 +976,7 @@ add_action(
 	'playform_reclassify',
 	static function () {
 		@set_time_limit( 0 ); // phpcs:ignore
+		update_option( 'playform_reclassify_due', time(), true );
 		update_option( 'playform_reclassify_progress', gmdate( 'H:i:s' ) . ' startet ' . PHP_SAPI, false );
 		register_shutdown_function(
 			static function () {
@@ -987,9 +989,8 @@ add_action(
 		$res = \Playform\Feeds\Importer::reclassify();
 		update_option( 'playform_config_hash', md5( (string) preg_replace( '~public static function site\(\).*?\n\t}\n~s', '', (string) file_get_contents( WP_PLUGIN_DIR . '/playform-feeds/src/Config.php' ) ) ), false ); // phpcs:ignore
 		update_option( 'playform_reclassify_last', [ 'time' => current_time( 'mysql' ) ] + $res, false );
-		if ( ! wp_next_scheduled( 'playform_purge_excluded' ) ) {
-			wp_schedule_single_event( time() + 120, 'playform_purge_excluded' );
-		}
+		do_action( 'playform_purge_excluded' );
+		delete_option( 'playform_reclassify_due' );
 		do_action( 'litespeed_purge_all' );
 	}
 );
@@ -1188,7 +1189,8 @@ add_action(
 		}
 		update_option( 'playform_purge_excluded_count', (int) get_option( 'playform_purge_excluded_count', 0 ) + count( $ids ), false );
 		wp_cache_flush();
-		wp_schedule_single_event( time() + 60, 'playform_purge_excluded' );
+		update_option( 'playform_reclassify_due', time(), true );
+		do_action( 'playform_purge_excluded' ); // næste portion med det samme
 	}
 );
 
@@ -1212,4 +1214,17 @@ add_action(
 		wp_defer_term_counting( false );
 		do_action( 'litespeed_purge_all' );
 	}
+);
+
+// Vagthund: omsorteringen startes igen, hvis cron-opgaven er gået tabt (et andet langt job kan overskrive cron-listen),
+// eller hvis kørslen blev afbrudt (intet livstegn i 15 min). Værdien er 1 = venter, ellers tidspunktet for sidste livstegn.
+add_action(
+	'init',
+	static function (): void {
+		$due = (int) get_option( 'playform_reclassify_due' );
+		if ( $due && $due < time() - 15 * MINUTE_IN_SECONDS && ! wp_next_scheduled( 'playform_reclassify' ) ) {
+			wp_schedule_single_event( time(), 'playform_reclassify' );
+		}
+	},
+	60
 );

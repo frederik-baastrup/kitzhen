@@ -389,6 +389,7 @@ final class Importer {
 		foreach ( array_keys( $changed ) as $n => $id ) {
 			if ( $n % 200 === 0 ) {
 				update_option( 'playform_reclassify_progress', gmdate( 'H:i:s' ) . " $n af " . count( $changed ), false );
+				update_option( 'playform_reclassify_due', time(), true ); // livstegn
 			}
 			ProductSync::refresh( $id, $today );
 			if ( ! Offers::for_product( $id ) ) {
