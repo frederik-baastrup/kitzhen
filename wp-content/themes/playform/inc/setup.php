@@ -151,6 +151,8 @@ add_filter(
 		if ( isset( $_GET['pf_deploy'] ) && $response instanceof WP_REST_Response ) { // phpcs:ignore
 			$response->header( 'X-PF-Upgrade', ! empty( $GLOBALS['pf_upgrade_ran'] ) ? 'ran' : 'skipped' );
 			$response->header( 'X-PF-Step', rawurlencode( (string) get_option( 'playform_upgrade_step', '-' ) . ' | fejl: ' . get_option( 'playform_upgrade_error', '-' ) ) );
+			$pf_n = wp_count_posts( 'product' );
+			$response->header( 'X-PF-Status', rawurlencode( get_option( 'playform_reclassify_progress', '-' ) . ' | sidst faerdig ' . ( ( (array) get_option( 'playform_reclassify_last' ) )['time'] ?? '-' ) . ' | udgivet ' . $pf_n->publish . ' kladder ' . $pf_n->draft . ' | slettet ' . (int) get_option( 'playform_purge_excluded_count' ) . ' | due ' . get_option( 'playform_reclassify_due', '-' ) . ' next ' . wp_next_scheduled( 'playform_reclassify' ) . ' | nu ' . gmdate( 'H:i:s' ) . ' ' . time() ) );
 			$response->header( 'X-PF-Purge', (string) get_option( 'playform_last_purge', 'never' ) );
 			$response->header( 'X-PF-Css', (string) filemtime( get_template_directory() . '/assets/css/main.css' ) );
 			// Produkter i købsguides, der ikke kan købes: guide:EAN=status (status, lager, kategori).
