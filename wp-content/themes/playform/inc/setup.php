@@ -316,8 +316,10 @@ function playform_run_upgrades(): void {
 	playform_upgrade_step( 'playform_guide_topics' );
 	playform_guide_topics();
 	if ( class_exists( '\Playform\Feeds\Sales' ) ) {
-		playform_upgrade_step( 'Sales::refresh_all' );
-		\Playform\Feeds\Sales::refresh_all( current_time( 'Y-m-d' ) ); // kontrollerede førpriser
+		// Tungt trin (alle tilbud): i cron, ellers bliver opdateringen afbrudt og starter forfra hvert 5. minut (29. dec. 2026).
+		if ( ! wp_next_scheduled( 'playform_sales_refresh' ) ) {
+			wp_schedule_single_event( time() + 30, 'playform_sales_refresh' );
+		}
 	}
 	foreach ( [ 'playform_front_popular', 'playform_front_deals', 'playform_front_new', 'playform_price_ranges', 'playform_front_cat_espressomaskine', 'playform_front_cat_gasgrill', 'playform_front_cat_roeremaskine', 'playform_front_cat_pizzaovn', 'playform_front_cat_airfryer' ] as $t ) {
 		delete_transient( $t );
@@ -1122,4 +1124,15 @@ add_action(
 		}
 	},
 	42
+);
+
+// Kontrollerede førpriser efter en udrulning (planlægges i playform_run_upgrades()).
+add_action(
+	'playform_sales_refresh',
+	static function (): void {
+		if ( class_exists( '\\Playform\\Feeds\\Sales' ) ) {
+			@set_time_limit( 0 ); // phpcs:ignore
+			\Playform\Feeds\Sales::refresh_all( current_time( 'Y-m-d' ) );
+		}
+	}
 );
