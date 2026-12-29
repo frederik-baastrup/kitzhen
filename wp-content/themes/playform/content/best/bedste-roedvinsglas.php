@@ -97,7 +97,7 @@ HTML,
 <p>Krystalglas kan laves tyndere og har en klarere klang. Blyfri krystal er i dag standard og tåler som regel opvaskemaskine. Almindeligt glas er billigere og ofte mere robust.</p>
 <h3>Opvask</h3>
 <p>Mange glas tåler opvaskemaskine, men de holder længere, hvis de vaskes i hånden. Tør dem med et fnugfrit viskestykke.</p>
-<p>Se alle <a href="/servering/vinglas/">vinglas</a> og <a href="/servering/karafler/">karafler</a> – eller vores guide til <a href="/bedste-store-vinglas/">store vinglas</a>. Skal vinen holdes på den rigtige temperatur, så se guiden til <a href="/bedste-koeleskab-til-drikkevarer/">køleskab til drikkevarer</a>.</p>
+<p>Se alle <a href="/servering/vinglas/">vinglas</a> og karafler – eller vores guide til <a href="/bedste-store-vinglas/">store vinglas</a>. Skal vinen holdes på den rigtige temperatur, så se guiden til <a href="/bedste-koeleskab-til-drikkevarer/">køleskab til drikkevarer</a>.</p>
 HTML,
 	'faq'      => [
 		[ 'Hvad er forskellen på et rødvinsglas og et hvidvinsglas?', 'Et rødvinsglas har en større skål, så vinen kan få luft. Et hvidvinsglas er mindre, så vinen holder sig kølig.' ],

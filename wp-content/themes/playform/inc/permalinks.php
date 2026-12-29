@@ -184,6 +184,10 @@ function playform_dropped_categories(): array {
 
 /** Sletter fjernede underkategorier. Produkterne bliver liggende i hovedkategorien. */
 function playform_remove_dropped_categories(): void {
+	$old = get_page_by_path( 'julegave-under-200-kr' );
+	if ( $old ) {
+		wp_trash_post( $old->ID );
+	}
 	foreach ( playform_dropped_categories() as $slug => $parent ) {
 		$t = get_term_by( 'slug', $slug, 'product_cat' );
 		$p = get_term_by( 'slug', $parent, 'product_cat' );

@@ -336,18 +336,37 @@ final class Importer {
 	public static function too_cheap( array $offer ): bool {
 		$min = method_exists( Config::class, 'min_price' ) ? (float) Config::min_price() : 0.0;
 		$p   = (float) ( $offer['price'] ?? 0 );
-		return $min > 0 && $p > 0 && $p < $min && ! ( (float) ( $offer['list_price'] ?? 0 ) > $p );
+		// Normalprisen tæller: en vare til 400 kr på tilbud til 250 kr bliver, en vare til 150 kr på tilbud gør ikke (29. dec. 2026).
+		if ( $min <= 0 || $p <= 0 || max( $p, (float) ( $offer['list_price'] ?? 0 ) ) >= $min || self::in_guide( $offer ) ) {
+			return false;
+		}
+		return ! self::other_shop_above_min( $offer, $min );
+	}
+
+	/** Købsguidernes varer kommer altid med. */
+	public static function in_guide( array $offer ): bool {
+		return isset( Config::guide_eans()[ ltrim( (string) ( $offer['ean'] ?? '' ), '0' ) ] );
+	}
+
+	/** Har en anden butik varen over mindsteprisen? Så skal det billige tilbud med, ellers viser vi en forkert laveste pris. */
+	private static function other_shop_above_min( array $offer, float $min ): bool {
+		$ean = (string) ( $offer['ean'] ?? '' );
+		if ( '' === $ean ) {
+			return false;
+		}
+		global $wpdb;
+		return (bool) $wpdb->get_var( $wpdb->prepare( 'SELECT 1 FROM ' . Offers::table() . " WHERE ean = %s AND shop <> %s AND active = 1 AND category <> 'exclude' AND GREATEST( price, list_price ) >= %f LIMIT 1", $ean, (string) ( $offer['shop'] ?? '' ), $min ) );
 	}
 
 	public static function reclassify(): array {
 		global $wpdb;
 		$t       = Offers::table();
-		$rows    = $wpdb->get_results( "SELECT id, product_id, shop, name, brand, shop_category, price, list_price, category FROM $t", ARRAY_A );
+		$rows    = $wpdb->get_results( "SELECT id, product_id, shop, name, brand, shop_category, price, list_price, ean, category FROM $t", ARRAY_A );
 		$changed = [];
 		$moves   = [];
 		$shops   = Config::shops();
 		foreach ( $rows as $r ) {
-			$offer = [ 'shop' => (string) $r['shop'], 'name' => (string) $r['name'], 'brand' => (string) $r['brand'], 'shop_category' => (string) $r['shop_category'], 'price' => (float) $r['price'] ];
+			$offer = [ 'shop' => (string) $r['shop'], 'name' => (string) $r['name'], 'brand' => (string) $r['brand'], 'shop_category' => (string) $r['shop_category'], 'price' => (float) $r['price'], 'ean' => (string) $r['ean'] ];
 			// Butikker, der er fjernet fra Config (fx lukkede programmer), ryddes væk (som Outdoorland).
 			$cat   = ! isset( $shops[ $r['shop'] ] ) ? 'exclude' : ( self::too_cheap( $offer + [ 'list_price' => (float) $r['list_price'] ] ) ? 'exclude' : Classifier::classify( $offer ) );
 			if ( $cat === $r['category'] ) {

@@ -98,6 +98,23 @@ add_action(
 	30
 );
 
+/** Produkter i en hovedkategori, hvis navn passer til en fjernet underkategori (content/dropped-categories.php). */
+function playform_gift_ids_by_name( string $slug, string $parent ): array {
+	$words = [
+		'isterningmaskine' => 'isterningmaskine', 'pastamaskine' => 'pastamaskine', 'mandolinjern' => 'mandolin', 'knivmagnet' => 'knivmagnet',
+		'paellapande' => 'paellapande', 'raclette-grill' => 'raclette', 'fonduegryde' => 'fondue', 'stegetermometer' => 'termometer', 'pizzaspade' => 'pizzaspade',
+		'grillpande' => 'grillpande', 'paellabraender' => 'paellabrænder', 'kulstaalspande' => 'kulstål', 'karafler' => 'karaf', 'bageforme' => 'bageform',
+		'springform' => 'springform', 'kagerulle' => 'kagerulle', 'spisestel' => 'spisestel', 'ostesaet' => 'ostesæt', 'koekkenvaegt' => 'køkkenvægt',
+		'peberkvaern' => 'peberkværn', 'skaerebraet' => 'skærebræt', 'strygestaal' => 'strygestål', 'haevekurv' => 'hævekurv', 'bageplade' => 'bageplade',
+		'universalkniv' => 'universalkniv', 'urtekniv' => 'urtekniv', 'vaffeljern' => 'vaffeljern',
+	];
+	if ( ! isset( $words[ $slug ] ) ) {
+		return [];
+	}
+	global $wpdb;
+	return array_map( 'intval', (array) $wpdb->get_col( $wpdb->prepare( "SELECT p.ID FROM {$wpdb->posts} p JOIN {$wpdb->term_relationships} r ON r.object_id = p.ID JOIN {$wpdb->term_taxonomy} x ON x.term_taxonomy_id = r.term_taxonomy_id AND x.taxonomy = 'product_cat' JOIN {$wpdb->terms} t ON t.term_id = x.term_id WHERE t.slug = %s AND p.post_type = 'product' AND p.post_status = 'publish' AND p.post_title LIKE %s LIMIT 600", $parent, '%' . $wpdb->esc_like( $words[ $slug ] ) . '%' ) ) );
+}
+
 /** Produkt-id'er til et afsnit: faste EAN'er først, derefter kategori + prisinterval. Caches 12 timer. */
 function playform_gift_products( array $s ): array {
 	$n    = max( 1, min( 24, (int) ( $s['antal'] ?? 20 ) ) );
@@ -137,19 +154,30 @@ function playform_gift_products( array $s ): array {
 		$pool  = [];
 		$parts = $s['parts'] ?? [ [ 'kategori' => $s['kategori'], 'not' => $s['not'] ?? '' ] ];
 		foreach ( $parts as $part ) {
+			// Underkategorier, der er fjernet, slås op i hovedkategorien på varens navn.
+			$slugs = array_map( 'trim', explode( ',', (string) $part['kategori'] ) );
+			$gone  = array_intersect_key( playform_dropped_categories(), array_flip( $slugs ) );
+			$live  = array_values( array_diff( $slugs, array_keys( $gone ) ) );
+			$by_name = [];
+			foreach ( $gone as $g_slug => $g_parent ) {
+				$by_name = array_merge( $by_name, playform_gift_ids_by_name( $g_slug, $g_parent ) );
+			}
 			$own  = ! empty( $part['not'] ) ? '~' . $part['not'] . '~iu' : '';
-			$cand = get_posts(
+			$cand = $live ? get_posts(
 				[
 					'post_type'      => 'product',
 					'post_status'    => 'publish',
 					'fields'         => 'ids',
 					'posts_per_page' => count( $parts ) > 1 ? 80 : 300,
 					'post__not_in'   => $ids ?: [ 0 ],
-					'tax_query'      => [ [ 'taxonomy' => 'product_cat', 'field' => 'slug', 'terms' => array_map( 'trim', explode( ',', (string) $part['kategori'] ) ), 'include_children' => true ] ],
+					'tax_query'      => [ [ 'taxonomy' => 'product_cat', 'field' => 'slug', 'terms' => $live, 'include_children' => true ] ],
 					'meta_query'     => $mq,
 					'orderby'        => 'rand',
 				]
-			);
+			) : [];
+			if ( $by_name ) {
+				$cand = array_merge( $cand, get_posts( [ 'post_type' => 'product', 'post_status' => 'publish', 'fields' => 'ids', 'posts_per_page' => 80, 'post__in' => array_diff( $by_name, $ids ) ?: [ 0 ], 'meta_query' => $mq, 'orderby' => 'rand' ] ) ); // phpcs:ignore
+			}
 			foreach ( $cand as $pid ) {
 				$name = get_the_title( $pid );
 				if ( ! preg_match( $not, $name ) && ! ( $own && preg_match( $own, $name ) ) ) {
@@ -413,8 +441,7 @@ function playform_gift_tiers( string $slug, array $g ): array {
 
 function playform_gift_tier_labels(): array {
 	return [
-		[ 50, 200, 'Gaveidéer under 200 kr', 'Små gaver, der bliver brugt – oplagte til pakkeleg, kalendergaver eller som en ekstra lille pakke.' ],
-		[ 200, 500, 'Gaveidéer fra 200 til 500 kr', 'Det klassiske julegavebudget: gaver, der føles som noget, uden at budgettet sprænges.' ],
+		[ 100, 500, 'Gaveidéer under 500 kr', 'Det klassiske julegavebudget: gaver, der føles som noget, uden at budgettet sprænges.' ],
 		[ 500, 1000, 'Gaveidéer fra 500 til 1.000 kr', 'Til den nærmeste familie og kæresten – gaver af en kvalitet, der holder i mange år.' ],
 		[ 1000, 50000, 'Den store gave – over 1.000 kr', 'Skal det være den helt store julegave, er her udstyr, der virkelig gør en forskel i hverdagen.' ],
 	];

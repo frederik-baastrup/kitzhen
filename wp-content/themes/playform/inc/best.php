@@ -480,6 +480,7 @@ add_filter(
  */
 function playform_legacy_redirects(): array {
 	return [
+		'julegave-under-200-kr' => '/julegave-under-500-kr/', // varer under 300 kr er fjernet 29. dec. 2026
 		// Fra redirect-planen (Matomo + WordPress-eksport 4. nov. 2026). 410 = fjernet uden erstatning.
 		'kedel-til-induktion' => '/bedste-kedel-til-induktion/', // 212 indgange
 		'tykbundet-gryde' => '/bedste-tykbundet-gryde/', // 154 indgange

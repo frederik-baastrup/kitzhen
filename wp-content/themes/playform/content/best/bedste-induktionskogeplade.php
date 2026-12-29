@@ -96,7 +96,7 @@ HTML,
 <h3>Gryder og pander til induktion</h3>
 <p>Induktion kræver gryder og pander med magnetisk bund. Hold en magnet mod bunden – sidder den fast, virker den. Mangler du nyt udstyr, så se vores guides til det <a href="/bedste-grydesaet/">bedste grydesæt</a>, den <a href="/bedste-stegepande/">bedste stegepande</a> og den <a href="/bedste-kedel-til-induktion/">bedste kedel til induktion</a>.</p>
 <h3>Rengøring</h3>
-<p>Tør pladen af, når den er kølet af, og brug en glasskraber til fastbrændte rester. Undgå skuresvampe, der kan ridse glasset. Se alle <a href="/ovne-apparater/induktionskogeplade/">induktionskogeplader</a> med aktuelle priser, eller sammenlign med en <a href="/ovne-apparater/gaskogeplade/">gaskogeplade</a> og vores guide til det <a href="/bedste-gaskomfur/">bedste gaskomfur</a>.</p>
+<p>Tør pladen af, når den er kølet af, og brug en glasskraber til fastbrændte rester. Undgå skuresvampe, der kan ridse glasset. Se alle <a href="/ovne-apparater/induktionskogeplade/">induktionskogeplader</a> med aktuelle priser, eller sammenlign med en gaskogeplade og vores guide til det <a href="/bedste-gaskomfur/">bedste gaskomfur</a>.</p>
 HTML,
 	'faq'      => [
 		[ 'Hvad er forskellen på en induktionskogeplade og en keramisk kogeplade?', 'En keramisk plade varmer glasset op, som så varmer gryden. Induktion varmer gryden direkte. Det går hurtigere, reagerer med det samme, når du skruer ned, og glasset bliver kun varmt der, hvor gryden står.' ],

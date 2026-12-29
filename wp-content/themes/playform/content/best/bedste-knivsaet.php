@@ -87,7 +87,7 @@ HTML,
 			'why'     => <<<'HTML'
 <p>MAC er et japansk knivmærke, og i Professionel-serien er der lagt vægt på skarphed og balance. Sættet samler de tre knive, der dækker det meste i et hjemmekøkken: en kokkekniv til grøntsager, kød og fisk, en mindre universalkniv (utility) til det fine arbejde og en brødkniv.</p>
 <p>Fordi alle tre er fra samme serie, får du et sæt, der hænger sammen i både stål og greb. Det er en større udgift end de fleste knivsæt, men gode knive, der bliver passet, holder i mange år.</p>
-<p>Vask knivene i hånden, tør dem af med det samme, og opbevar dem på en <a href="/knive-redskaber/knivmagnet/">knivmagnet</a> eller i en blok, så æggen ikke slås mod andre redskaber.</p>
+<p>Vask knivene i hånden, tør dem af med det samme, og opbevar dem på en knivmagnet eller i en blok, så æggen ikke slås mod andre redskaber.</p>
 HTML,
 			'good'    => [ 'Dig, der vil have det bedste', 'Præcist knivarbejde' ],
 			'less'    => [ 'Opvaskemaskinen', 'Et stramt budget' ],
@@ -98,13 +98,13 @@ HTML,
 <h3>Hvor mange knive har du brug for?</h3>
 <p>De fleste klarer sig med tre knive: en kokkekniv eller santoku til det grove arbejde, en brødkniv og en lille urte- eller skrællekniv. Et sæt med fem til syv knive giver flere specialknive – fx til at filetere eller udbene – men tjek, at du faktisk vil bruge dem. Et lille sæt i høj kvalitet slår ofte et stort sæt med knive, der bliver liggende.</p>
 <h3>Knivblok, boks eller magnet?</h3>
-<p>En knivblok med knive er den nemme løsning: alt er samlet, og knivene er beskyttet. En selvslibende blok holder samtidig æggen ved lige. Sæt i en æske eller boks er gode som gave, men så skal du bruge en <a href="/knive-redskaber/knivblok/">knivblok</a> eller <a href="/knive-redskaber/knivmagnet/">knivmagnet</a> derhjemme. Undgå at lade gode knive ligge løst i skuffen.</p>
+<p>En knivblok med knive er den nemme løsning: alt er samlet, og knivene er beskyttet. En selvslibende blok holder samtidig æggen ved lige. Sæt i en æske eller boks er gode som gave, men så skal du bruge en <a href="/knive-redskaber/knivblok/">knivblok</a> eller knivmagnet derhjemme. Undgå at lade gode knive ligge løst i skuffen.</p>
 <h3>Japansk eller europæisk?</h3>
 <p>Japanske knive har som regel tyndere blade og en spidsere slibevinkel. De skærer meget præcist, men kræver lidt mere omhu. Europæiske knive fra fx Zwilling og Wüsthof er kraftigere og tåler lidt hårdere hænder. Vil du læse mere, så se vores bud på de bedste <a href="/bedste-japanske-kokkekniv/">japanske kokkeknive</a> og de bedste <a href="/bedste-kokkekniv/">kokkeknive</a>.</p>
 <h3>Rustfrit stål eller kulstål?</h3>
 <p>Rustfrit stål er nemmest i hverdagen. Kulstål kan blive meget skarpt, men skal tørres af med det samme og får en mørk patina med tiden. Begge dele holder i mange år, hvis du passer dem.</p>
 <h3>Pleje</h3>
-<p>Vask knivene i hånden, og tør dem af med det samme. Brug et skærebræt i træ eller plast – aldrig glas eller sten. Slib eller stryg knivene jævnligt med en <a href="/knive-redskaber/knivsliber/">knivsliber</a> eller et <a href="/knive-redskaber/strygestaal/">strygestål</a>, så bliver de ved med at være en fornøjelse at bruge.</p>
+<p>Vask knivene i hånden, og tør dem af med det samme. Brug et skærebræt i træ eller plast – aldrig glas eller sten. Slib eller stryg knivene jævnligt med en <a href="/knive-redskaber/knivsliber/">knivsliber</a> eller et strygestål, så bliver de ved med at være en fornøjelse at bruge.</p>
 <p>Se alle <a href="/knive-redskaber/knivsaet/">knivsæt</a>, eller find <a href="/bedste-steakknive/">steakknive</a> til spisebordet.</p>
 HTML,
 	'faq'      => [

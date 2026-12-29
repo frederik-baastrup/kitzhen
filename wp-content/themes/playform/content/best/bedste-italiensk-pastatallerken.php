@@ -97,7 +97,7 @@ HTML,
 <p>Mål dine skabe og din opvaskemaskine, før du køber store tallerkener. En 30 cm tallerken kan være for stor til nogle tallerkenstativer.</p>
 <h3>Tål opvaskemaskine og mikroovn</h3>
 <p>Tjek, at tallerkenerne tåler opvaskemaskine og mikroovn, hvis du bruger dem hver dag. Det står som regel i beskrivelsen hos butikken.</p>
-<p>Se alle <a href="/servering/tallerkener/">tallerkener</a> og <a href="/servering/spisestel/">spisestel</a> – eller find redskaberne til selv at lave pasta i vores <a href="/pizza-bagning/pastamaskine/">pastamaskiner</a>.</p>
+<p>Se alle <a href="/servering/tallerkener/">tallerkener</a> og spisestel – eller find redskaberne til selv at lave pasta i vores pastamaskiner.</p>
 HTML,
 	'faq'      => [
 		[ 'Hvad er en italiensk pastatallerken?', 'En stor, dyb tallerken med en bred, flad kant. Den dybe midte holder på sovsen og gør det nemt at sno spaghetti om gaflen.' ],

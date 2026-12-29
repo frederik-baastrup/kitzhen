@@ -152,8 +152,6 @@ final class Config {
 				'pizzaovn'    => [ 'name' => 'Pizzaovn', 'match' => 'pizzaovn|pizza ?ovn|pizza oven', 'not' => 'termometer|børste|træpiller|^demo\b|kamadogrill|kulgrill|\bmed\b[^|]*pizzaovn|\\+[^|]*pizzaovn|' . self::acc( 'pizza ?ovn' ) ],
 				'pizzasten'   => [ 'name' => 'Pizzasten og bagestål', 'match' => 'pizzasten|pizza ?sten|bagesten|bagest[åa]l|pizzastål', 'not' => 'kulgrill|kamadogrill|\bmed\b[^|]*(bagesten|pizzasten)|' . self::acc( 'pizzasten|bagesten|bagestål' ) ],
 				'broedmaskine'=> [ 'name' => 'Brødmaskine', 'match' => 'brødmaskine|bagemaskine' ],
-				'pastamaskine'=> [ 'name' => 'Pastamaskine', 'match' => 'pastamaskine|pasta ?maker', 'not' => 'tilbehør til|bordbeslag|' . self::acc( 'pastamaskine' ) ],
-				'pizzaspade'  => [ 'name' => 'Pizzaspade', 'match' => 'pizzaspade|pizza ?spade|pizzaskovl|pizza ?peel', 'not' => 'pizzasten|bagesten|' . self::acc( 'pizzaspade' ) ],
 			],
 			'kaffe-drikke' => [
 				// Espressomaskiner med indbygget kværn hører til her (ikke som kaffekværn).
@@ -164,37 +162,26 @@ final class Config {
 				'kedel'                => [ 'name' => 'Kedel', 'match' => 'elkedel|el-kedel|vandkoger|\bkedel\b|kedel til|fløjtekedel', 'not' => 'brødrister|kaffemaskine|pakke|\\+|' . self::acc( 'kedel' ) ],
 				'elkedel'              => [ 'name' => 'Elkedel', 'match' => 'elkedel|el-kedel|el kedel|vandkoger|vandelkedel', 'not' => 'brødrister|kaffemaskine|pakke|\\+|' . self::acc( 'kedel' ) ],
 				'sodavandsmaskine'     => [ 'name' => 'Sodavandsmaskine', 'match' => 'sodavandsmaskine|sodastream|kulsyremaskine|soda ?maker|danskvandsmaskine|carbonat(o|e)r', 'not' => '^(?:(?!maskine).)*\b(glas)?flask|kulsyreflaske|^(?:(?!maskine).)*cylinder|' . self::acc( 'sodavandsmaskine|kulsyremaskine' ) ],
-				'isterningmaskine'     => [ 'name' => 'Isterningmaskine', 'match' => 'isterninge?maskine|ice ?maker' ],
 				'vinkoeleskab'         => [ 'name' => 'Vinkøleskab', 'match' => 'drikkevarekøleskab|køleskab til drikke|vinkøleskab|vinskab|minikøleskab|barkøleskab' ],
 				'toendekoeler'         => [ 'name' => 'Tøndekøler', 'match' => 'tøndekøler|party ?cooler' ],
 			],
 			'ovne-apparater' => [
 				'mikroovn'    => [ 'name' => 'Mikroovn', 'match' => 'mikroovn|mikrobølge', 'not' => 'mikrobølgesikker|rengøring|damper|låg til|beskyttelsesmåtte|omeletform|pastakoger|dampkoger|popcorn|madkasse|' . self::acc( 'mikro' ) ],
-				'indbygningsmikroovn' => [ 'name' => 'Indbygningsmikroovn', 'match' => 'indbygningsmikroovn|indbygningsmikrobølgeovn|(indbygget|integreret)[^,]*mikro|mikro[^,]*(til )?indbygning', 'not' => self::acc( 'mikro' ) ],
 				'miniovn'     => [ 'name' => 'Miniovn', 'match' => 'miniovn|mini ?ovn\b|bordovn' ],
 				'airfryer'    => [ 'name' => 'Airfryer', 'match' => 'airfryer|air ?fryer|varmluftsfriture', 'not' => $af_acc . '|' . self::acc( 'air ?fryer' ) ],
 				'broedrister' => [ 'name' => 'Brødrister', 'match' => 'brødrister|toaster', 'not' => 'sandwich|kedel|elfedel|bollevarmer|toastholder|toaster pan|kaffemaskine|' . self::acc( 'brødrister|toaster' ) ],
-				'paninigrill' => [ 'name' => 'Paninigrill', 'match' => 'paninigrill|panini|sandwichtoaster|kontaktgrill', 'not' => 'plader|snack collection|paninijern|ufo|' . self::acc( 'panini|sandwich' ) ],
-				'riskoger'    => [ 'name' => 'Riskoger', 'match' => 'riskoger|rice ?cooker', 'not' => 'indsats|' . self::acc( 'riskoger' ) ],
 				'slow-cooker' => [ 'name' => 'Slow cooker', 'match' => 'slow ?cooker|langtidskoger' ],
-				'multicooker' => [ 'name' => 'Multicooker', 'match' => 'multicooker|multi ?cooker|multikoger', 'not' => '-?skål\b|' . self::acc( 'multicooker|multi ?cooker' ) ],
-				'trykkoger'   => [ 'name' => 'Trykkoger', 'match' => 'trykkoger|pressure ?cooker', 'not' => 'pakning|ventil|' . self::acc( 'trykkoger' ) ],
 				'sous-vide'   => [ 'name' => 'Sous vide', 'match' => 'sous ?vide', 'not' => '^sousvidetools®? (?!.*(stav|cirkulator))|kammarvac|isoleringskugler|termometer|opbevaringstaske|\bkar\b|vandbad|beholder|stålkantine|termokasse' ],
 				'dehydrator'  => [ 'name' => 'Dehydrator', 'match' => 'dehydrator|frugttørrer|madtørrer', 'not' => 'ekstra lag|tørreark|\d-pa(ck|k)|' . self::acc( 'dehydrator' ) ],
 				'vakuumpakker'=> [ 'name' => 'Vakuumpakker', 'match' => 'vakuumpakker|vakuumpakning|vakuummaskine', 'not' => self::acc( 'vakuumpakker|vakuummaskine' ) ],
 				'ismaskine'   => [ 'name' => 'Ismaskine', 'match' => '\bismaskine|softice|ice ?cream', 'not' => 'røremaskine|køkkenmaskine|assistent|ismaskinetilbehør|tilbehør|bægre|komfur|fryseskab|blende|' . self::acc( 'ismaskine' ) ],
 				'gaskomfur'   => [ 'name' => 'Gaskomfur', 'match' => 'gaskomfur' ],
-				'gaskogeplade'=> [ 'name' => 'Gaskogeplade', 'match' => 'gaskogeplade|gas ?kogeplade|gasblus', 'not' => 'portab|' . self::acc( 'gaskogeplade|gasblus' ) ],
 				'induktionskogeplade' => [ 'name' => 'Induktionskogeplade', 'match' => 'induktion[^,]*kogeplade|induktionsplade|induktionsblus', 'not' => 'ovn|komfur|hvidevarepakke|bialetti|adapter|' . self::acc( 'kogeplade|induktion' ) ],
-				'vaffeljern'  => [ 'name' => 'Vaffeljern', 'match' => 'vaffeljern|vaffel ?maker|vaffelmaskine', 'not' => 'vaffelplader|' . self::acc( 'vaffeljern' ) ],
-				'frituregryde'=> [ 'name' => 'Frituregryde', 'match' => 'frituregryde|friturekoger|frituremaskine|\bfriture\b', 'not' => 'kurv|ske\b|airfryer|varmluft|' . self::acc( 'friture' ) ],
 			],
 			'koekkenmaskiner' => [
 				'stavblender'      => [ 'name' => 'Stavblender', 'match' => 'stavblender|stavmixer|hand ?blender', 'not' => 'køkkenmaskine|erstatningsknive|tilbehør til|mixerbæger|' . self::acc( 'stavblender|stavmixer' ) ],
 				'blender'          => [ 'name' => 'Blender', 'match' => 'blender|smoothie', 'not' => 'stav|hand ?blender|immersion|blenderkande|blenderbeholder|blendermugg|\bt/|vakuumpumpe|assistent|bægersæt|bæger-sæt|minihakker|' . self::acc( 'blender' ) ],
-				'smoothie-blender' => [ 'name' => 'Smoothie blender', 'match' => 'smoothie ?blender|smoothieblender|smoothie ?maker|sportblender|personal blender|personlig blender', 'not' => 'stav|hakker|' . self::acc( 'blender' ) ],
 				'roeremaskine'     => [ 'name' => 'Røremaskine', 'match' => 'røremaskine|køkkenmaskine|stand ?mixer', 'not' => 'dejkrog|' . self::acc( 'røremaskine|køkkenmaskine|stand ?mixer|k5' ) ],
-				'roeremaskine-tilbehoer' => [ 'name' => 'Tilbehør til røremaskine', 'match' => 'dejkrog|tilbehørspakke til|' . self::acc( 'røremaskine|køkkenmaskine|stand ?mixer|k5\b|kenwood chef|kmix|assistent' ), 'not' => 'køkkenmaskine(,| med| \\+)|røremaskine( med| \\+)|elpisk|håndmixer' ],
 				'foodprocessor'    => [ 'name' => 'Foodprocessor', 'match' => 'foodprocessor|food ?processor', 'not' => 'tilbehør|citruspresser|spiral|' . self::acc( 'foodprocessor' ) ],
 				'minihakker'       => [ 'name' => 'Minihakker', 'match' => 'minihakker|mini ?chopper|chopper|løghakker', 'not' => 'stavblender|' . self::acc( 'blender|minihakker' ) ],
 				'slow-juicer'      => [ 'name' => 'Slow juicer', 'match' => 'slow ?juicer|slowjuicer|koldpresset', 'not' => 'filterpose|klodser|nedstopper|' . self::acc( 'juicer' ) ],
@@ -207,21 +194,12 @@ final class Config {
 				'gryde'          => [ 'name' => 'Gryde', 'match' => 'gryde|kasserolle|dutch ?oven', 'not' => $pot_not ],
 				'stoebejernsgryde' => [ 'name' => 'Støbejernsgryde', 'match' => 'støbejernsgryde|støbejerns ?gryde|(gryde|cocotte|dutch ?oven)[^,]*støbejern|dutch ?oven', 'not' => $pot_not ],
 				'kasserolle'     => [ 'name' => 'Kasserolle', 'match' => 'kasserolle', 'not' => $pot_not ],
-				'fonduegryde'    => [ 'name' => 'Fonduegryde', 'match' => 'fondue', 'not' => 'fonduegafl|raclette|' . self::acc( 'fondue' ) ],
 				'grydesaet'      => [ 'name' => 'Grydesæt', 'match' => 'grydesæt|gryde ?sæt|grytsæt|grytset|grytesæt|gryde-? ?(og|&) ?(stege)?pandesæt|gryde-? ?(og|&) ?kasserollesæt|kasserollesæt|kasserolle sæt|gryder (&|og) pander|stegepande-? og kasserolle|ingenio.*\d+ dele', 'not' => '^(?![^,]*gryde)[^,]*(pandesæt|stegepande|stegepannesæt)|låg, \d|ingenio låg|grydelåg|glaslåg' ],
 				'stegepande'     => [ 'name' => 'Stegepande', 'match' => 'stegepande|stegpande|steg ?pande|frying ?pan|skillet|(?<![a-zæøå-])pande\b|støbejernspande|kulstålspande|jernpande|stålpande', 'not' => $pan_not ],
-				'stegepandesaet' => [ 'name' => 'Stegepandesæt', 'match' => 'stegepandesæt|stegepande ?sæt|stegepannesæt|stekpannesæt|pandesæt|stegepander[^,]*\d-pak|stegepande[^,]*\d-pak|stegepande[^,]*\d+ ?\\+ ?\d+', 'not' => 'gryde|kasserolle|\bwok|bradepande|låg|beskytter' ],
 				'stoebejernspande' => [ 'name' => 'Støbejernspande', 'match' => 'støbejernspande|støbejerns ?stegepande|støbejernsstegpande|(stegepande|stegpande|(?<![a-zæøå-])pande\b|skillet)[^,|]*støbejern|cast iron (pan|skillet)', 'not' => $pan_not ],
-				'kulstaalspande' => [ 'name' => 'Kulstålspande', 'match' => 'kulstålspande|kulstofstålspande|(stegepande|stegpande|(?<![a-zæøå-])pande\b)[^,|]*(kulstål|kulstof|carbon)|(kulstål|carbon ?stål)[^,|]*(stegepande|pande\b)|mineral b|carbone plus', 'not' => $pan_not ],
 				'sauterpande'    => [ 'name' => 'Sauterpande', 'match' => 'saut[eéè]r?pande|saut[eé]pande|satuerpande|sauteuse|sautergryde', 'not' => 'stegepande|grydesæt|\d+ dele|glaslåg|' . self::acc( 'pande' ) ],
-				'traktoerpande'  => [ 'name' => 'Traktørpande', 'match' => 'traktørpande|traktør ?pande|braiserpande|countrypan', 'not' => 'glaslåg til|' . self::acc( 'pande' ) ],
-				'bradepande'     => [ 'name' => 'Bradepande', 'match' => 'bradepande|langpande|ovnpande|roasting ?pan|jelly roll pan|roaster bradepande', 'not' => self::acc( 'bradepande|ovnpande' ) ],
 				'wokpande'       => [ 'name' => 'Wokpande', 'match' => 'wok', 'not' => 'woklåg|wokholder|burner|brænder|bordskåner|grillpande|wokske|wokspatel|hot wok|\bsæt\b|' . self::acc( 'wok' ) ],
-				'grillpande'     => [ 'name' => 'Grillpande', 'match' => 'grillpande', 'not' => 'skraber|melamin|' . self::acc( 'grillpande' ) ],
 				// Blinispande og pandekagepande er to søgeord med hver sin intention (ejeren 10. nov. 2026).
-				'blinispande'    => [ 'name' => 'Blinispande', 'match' => 'blinis?(pande)?\b|blini ?pande', 'not' => self::acc( 'blini' ) ],
-				'pandekagepande' => [ 'name' => 'Pandekagepande', 'match' => 'pandekage ?pande|pancake ?pan', 'not' => '\bsæt\b|' . self::acc( 'pandekage' ) ],
-				'crepepande'     => [ 'name' => 'Crepepande', 'match' => 'cr[eê]pe', 'not' => 'spreder|spatel|' . self::acc( 'cr[eê]pe' ) ],
 			],
 			'grill' => [
 				'gasgrill'     => [ 'name' => 'Gasgrill', 'match' => 'gasgrill|gas ?grill', 'not' => $grill_acc . '|' . self::acc( 'gas ?grill' ) ],
@@ -229,49 +207,28 @@ final class Config {
 				'kamado-grill' => [ 'name' => 'Kamado grill', 'match' => 'kamado[- ]?grill|kamadogrill|keramisk kamado|kamado e6|(big green egg|kamado sumo)[^,]*kulgrill|kamado sumo (classic|icon|signature)[^,]*(junior|large|midi|maxi|pro)|kamado sumo (maxi|midi|mini) (grøn|sort)', 'not' => 'signature (midi|pro) tilbehørspakke|tilbehørssæt|hibachi|bordgrill|' . $grill_acc . '|' . self::acc( 'kamado|grill' ) ],
 				'roegeovn'     => [ 'name' => 'Røgeovn', 'match' => 'røgeovn|smoker|rygeovn', 'not' => $grill_acc . '|' . self::acc( 'røgeovn|rygeovn|smoker' ) ],
 				'bordgrill'    => [ 'name' => 'Bordgrill', 'match' => 'bordgrill|bord-grill|plancha|optigrill', 'not' => 'raclette|grilltænder|grillstænger|vaffelplader|plancha til|^(?!.*bordgrill).*konro|^(?:(?!grill\b).)*(grillspyd|stegeplade|grillhylde|rack|varmerist|fedtopsamling)|' . $grill_acc . '|' . self::acc( 'grill' ) ],
-				'raclette-grill' => [ 'name' => 'Raclette grill', 'match' => 'raclette', 'not' => self::acc( 'raclette' ) ],
 				'elgrill'      => [ 'name' => 'Elgrill', 'match' => 'elgrill|elektrisk grill\b|e-bbq', 'not' => 'grilltænder|multifunktionssæt|' . $grill_acc . '|' . self::acc( 'grill' ) ],
 				// Gasbrænder = håndbrænder til madlavning (guiden /bedste-gasbraender-til-madlavning/). Brændere med ringe og stativ er paellabrændere.
-				'gasbraender'  => [ 'name' => 'Gasbrænder', 'match' => 'gasbrænder|køkkenbrænder|bunsenbrænder|brûlée|brulee|flambérbrænder|torch|handyjet|powerjet', 'not' => '\bring|ringe|stativ|paella|stegeplade|gasblus|karu|storm|butangas|eggniter|gj-one|(?:[4-9]\d|1\d\d) ?cm|' . self::acc( 'gasbrænder|powerjet|handyjet' ) ],
-				'paellabraender' => [ 'name' => 'Paellabrænder', 'match' => '(?=.*(brænder|gasblus))(?=.*(\bring|ringe|stativ|paella|stegeplade|gasblus|d-600))', 'not' => 'paellapande|butangas|karu|' . self::acc( 'gasbrænder|brænder' ) ],
-				'paellapande'  => [ 'name' => 'Paellapande', 'match' => 'paellapande|paella ?pan|paellasæt|paella-pande', 'not' => self::acc( 'paellapande' ) ],
 			],
 			'knive-redskaber' => [
 				'kokkekniv'       => [ 'name' => 'Kokkekniv', 'match' => 'kokkekniv|kokkeknive|chefkniv|chef.?s ?kni(v|fe)|chef knife|gyuto|santoku', 'not' => 'børne|' . $knife_not ],
 				'japansk-kniv'    => [ 'name' => 'Japansk kniv', 'match' => 'santoku|gyuto|nakiri|petty|bunka|sujihiki|kiritsuke|\bdeba\b|yanagiba|usuba|takohiki|honesuki|funayuki|japansk[^|,]*kni[vf]|kni[vf][^|,]*japansk|^(global|kai|shun|miyabi|tojiro|yaxell|satake|mac|masahiro|kasumi|suncraft|sakai|moritaka|ryda|hokiyama|suisin|yoshihiro)\b[^|,]*kniv', 'not' => 'knivblok|knivmagnet|knivliste|knivtaske|knivmappe|knivskede|saya|knivbeskytter|slibesten|knivsliber|strygestål|reserveblad|blad til|startkit|paletkniv|ostekniv|hummerkniv|\\+' ],
 				'santoku-kniv'    => [ 'name' => 'Santoku kniv', 'match' => 'santoku', 'not' => $knife_not ],
-				'nakiri-kniv'     => [ 'name' => 'Nakiri kniv', 'match' => 'nakiri', 'not' => $knife_not ],
 				'knivsaet'        => [ 'name' => 'Knivsæt', 'match' => 'knivsæt|knivesæt|kniv ?sæt|knive i (træ)?blok|knivblok med (\d+ |kokke)?kni', 'not' => 'steak|børne|bestik' ],
 				'broedkniv'       => [ 'name' => 'Brødkniv', 'match' => 'brødkniv|brødsav|bread ?knife', 'not' => $knife_not ],
-				'urtekniv'        => [ 'name' => 'Urtekniv', 'match' => 'urtekniv|skrællekniv|tournerkniv|tournierkniv|paring ?kni', 'not' => $knife_not ],
-				'udbenerkniv'     => [ 'name' => 'Udbenerkniv', 'match' => 'udbenerkniv|udbener|honesuki|boning ?kni', 'not' => 'fiskeben|' . $knife_not ],
-				'filetkniv'       => [ 'name' => 'Filetkniv', 'match' => 'filetkniv|fileteringskniv|filetering|filet ?kniv', 'not' => $knife_not ],
-				'universalkniv'   => [ 'name' => 'Universalkniv', 'match' => 'universalkniv|utility ?kniv|utilitykniv', 'not' => $knife_not ],
-				'steakknive'      => [ 'name' => 'Steakknive', 'match' => 'steakkniv|steak ?kniv|bøfkniv', 'not' => 'saya|knivskede|knivbeskytter' ],
 				'knivblok'        => [ 'name' => 'Knivblok', 'match' => 'knivblok|knivstativ|knivholder', 'not' => 'knivmagnet|magnetisk knivholder|knivholder[^,|]*magnet|' . self::acc( 'knivblok' ) ],
-				'knivmagnet'      => [ 'name' => 'Knivmagnet', 'match' => 'knivmagnet|magnetlist|magnetisk knivholder|knivholder[^,|]*magnet|knivlist', 'not' => 'knivblok' ],
 				'knivsliber'      => [ 'name' => 'Knivsliber', 'match' => 'knivsliber|slibesten|vandsten|strygestål', 'not' => 'kokkekniv|knivsæt|santoku|startkit|slibe-kit|' . self::acc( 'knivsliber|slibesten' ) ],
 				'slibesten'       => [ 'name' => 'Slibesten', 'match' => 'slibesten|vandsten|vådslibesten|whetstone', 'not' => 'kokkekniv|knivsæt|santoku|startkit|holder|stativ|' . self::acc( 'slibesten' ) ],
-				'strygestaal'     => [ 'name' => 'Strygestål', 'match' => 'strygestål|slibestål|honing ?rod', 'not' => 'reservestav|kokkekniv|knivsæt|\\+|kniv og|' . self::acc( 'strygestål' ) ],
 				'rivejern'        => [ 'name' => 'Rivejern', 'match' => 'rivejern|parmesan|microplane', 'not' => 'spiralskræller|slicer|mandolin|høvl|julienne|skræller|handske|' . self::acc( 'rivejern' ) ],
 				'groentsagshakker'=> [ 'name' => 'Grøntsagshakker', 'match' => 'grøntsagshakker|mandolin|hakker', 'not' => 'mini|elektrisk|kniv|kinesisk|kødhakker' ],
-				'mandolinjern'    => [ 'name' => 'Mandolinjern', 'match' => 'mandolin', 'not' => 'handske|' . self::acc( 'mandolin' ) ],
-				'skaerebraet'     => [ 'name' => 'Skærebræt', 'match' => 'skærebræt|skærebrædt', 'not' => 'olie|stativ|holder|knivsæt|' . self::acc( 'skærebræt' ) ],
-				'stegetermometer' => [ 'name' => 'Stegetermometer', 'match' => 'stegetermometer|kødtermometer|madtermometer|grilltermometer|instant ?read|termometer', 'not' => 'udendørs|husholdnings|infrarød|laser|vindue|ovntermometer|frysetermometer|køleskabstermometer|vintermometer|rumtermometer|sukkertermometer|' . self::acc( 'termometer' ) ],
-				'koekkenvaegt'    => [ 'name' => 'Køkkenvægt', 'match' => 'køkkenvægt|digital ?vægt|\bvægt\b', 'not' => 'kaffe|person|bade|bagage|\\+|med vægt|vægtskål|tilbehør|' . self::acc( 'vægt' ) ],
 				// Guiden /bedste-peberkvaern/. Rene saltkværne og krydderikværne er ikke peberkværne; bakker, tragte og holdere er tilbehør.
-				'peberkvaern'     => [ 'name' => 'Peberkværn', 'match' => 'peberkværn|peber ?kværn|pebermølle|pepparkvarn|pepper ?mill', 'not' => 'tragt|bakke|tabletopper|holder|stativ|refill|krydderisalt|' . self::acc( 'peberkværn|kværn' ) ],
 			],
 			'servering' => [
-				'broedkasse'   => [ 'name' => 'Brødkasse', 'match' => 'brødkasse|brødboks', 'not' => 'pose|klæde|' . self::acc( 'brødkasse' ) ],
 				'vinglas'      => [ 'name' => 'Vinglas', 'match' => 'vinglas|rødvinsglas|hvidvinsglas|champagneglas|bordeauxglas|bourgogneglas|bordeaux ?(rød)?vinsglas|dessertvinsglas|portvinsglas', 'not' => 'holder|markør|charms|børste|rengøring|stativ|ophæng|drypring|' . self::acc( 'glas' ) ],
 				'roedvinsglas' => [ 'name' => 'Rødvinsglas', 'match' => 'rødvinsglas|bordeauxglas|bourgogneglas|bordeaux ?(rød)?vinsglas', 'not' => 'holder|markør|børste|rengøring|stativ|' . self::acc( 'glas' ) ],
 				'hvidvinsglas' => [ 'name' => 'Hvidvinsglas', 'match' => 'hvidvinsglas|(chardonnay|riesling|sauvignon)[^,]*glas', 'not' => 'holder|markør|børste|rengøring|stativ|' . self::acc( 'glas' ) ],
 				'champagneglas'=> [ 'name' => 'Champagneglas', 'match' => 'champagneglas|champagne ?flute|champagneskål|crémantglas|proseccoglas|boblevandsglas', 'not' => 'holder|markør|børste|rengøring|stativ|' . self::acc( 'glas' ) ],
 				'tallerkener'  => [ 'name' => 'Tallerkener', 'match' => 'tallerken|pastatallerken|dyb tallerken', 'not' => 'stativ|ophæng|holder|røgklokke|airfryer|krus|\bkop|morgenmadssæt|' . self::acc( 'tallerken' ) ],
-				'spisestel'    => [ 'name' => 'Spisestel', 'match' => '\bstel\b|julestel|spisestel|middagsservice|servicesæt|bordservice|\bservice\b|tallerkensæt', 'not' => 'børn|tallerkenstativ' ],
-				'karafler'     => [ 'name' => 'Karafler', 'match' => 'karaffel|karafler|karafel|dekanter|decanter|vandkande|glaskande|serveringskande|vinkande', 'not' => 'termo|filter|måle|mælk|fløde|kaffe|coffee|melitta|hario|kalita|\bv60|k400|mixer|juice|blender|pour over|moccamaster|rens|ernst vandkande|flora vandkande|globe vandkande|bloom vandkande|' . self::acc( 'karaffel|kande|dekanter' ) ],
-				'termokande'   => [ 'name' => 'Termokande', 'match' => 'termokande|termo-?/?(serverings)?kande|pumpetermokande|thermo ?kande', 'not' => 'kaffemaskine|kaffebrygger|med termokande|' . self::acc( 'termokande' ) ],
 			],
 		];
 	}
@@ -287,7 +244,26 @@ final class Config {
 	/** Produkter, der aldrig skal med (navn eller butikkens kategori). Finjusteres, når feedsne er hentet. */
 	/** Varer under denne pris kommer ikke med, medmindre de er på tilbud (ejerens valg 21. nov. 2026, spar CPU). */
 	public static function min_price(): float {
-		return 100;
+		return 300; // ejerens valg 29. dec. 2026 (før 100): billige varer gav næsten ingen provision og fyldte over halvdelen af sitet
+	}
+
+	/** EAN'er i købsguiderne: kommer altid med, også under mindsteprisen. */
+	public static function guide_eans(): ?array {
+		static $eans = null;
+		if ( null === $eans ) {
+			$eans = [];
+			foreach ( glob( WP_CONTENT_DIR . '/themes/playform/content/best/*.php' ) ?: [] as $f ) {
+				if ( preg_match_all( "~'eans?'\s*=>\s*(?:\[([^\]]*)\]|'(\d{8,14})')~", (string) file_get_contents( $f ), $m, PREG_SET_ORDER ) ) {
+					foreach ( $m as $x ) {
+						preg_match_all( '~\d{8,14}~', ( $x[1] ?? '' ) . ' ' . ( $x[2] ?? '' ), $d );
+						foreach ( $d[0] as $e ) {
+							$eans[ ltrim( $e, '0' ) ] = true;
+						}
+					}
+				}
+			}
+		}
+		return $eans;
 	}
 
 	public static function exclude(): array {
