@@ -150,6 +150,7 @@ add_filter(
 	static function ( $response ) {
 		if ( isset( $_GET['pf_deploy'] ) && $response instanceof WP_REST_Response ) { // phpcs:ignore
 			$response->header( 'X-PF-Upgrade', ! empty( $GLOBALS['pf_upgrade_ran'] ) ? 'ran' : 'skipped' );
+			$response->header( 'X-PF-Step', rawurlencode( (string) get_option( 'playform_upgrade_step', '-' ) . ' | fejl: ' . get_option( 'playform_upgrade_error', '-' ) ) );
 			$response->header( 'X-PF-Purge', (string) get_option( 'playform_last_purge', 'never' ) );
 			$response->header( 'X-PF-Css', (string) filemtime( get_template_directory() . '/assets/css/main.css' ) );
 			// Produkter i købsguides, der ikke kan købes: guide:EAN=status (status, lager, kategori).
@@ -233,27 +234,63 @@ function playform_launch(): void {
 	update_option( 'playform_launched', current_time( 'mysql' ), false );
 }
 
+/** Hvor langt er opdateringen nået? Vises som X-PF-Step ved udrulningens kald, så et trin, der går i stå, kan findes. */
+function playform_upgrade_step( string $step ): void {
+	static $hook = false;
+	$GLOBALS['pf_step'] = $step;
+	update_option( 'playform_upgrade_step', gmdate( 'H:i:s' ) . " $step " . PHP_SAPI, false );
+	if ( ! $hook ) {
+		$hook = true;
+		register_shutdown_function(
+			static function () {
+				$e = error_get_last();
+				if ( $e && in_array( $e['type'], [ E_ERROR, E_PARSE, E_CORE_ERROR, E_COMPILE_ERROR, E_RECOVERABLE_ERROR ], true ) ) {
+					update_option( 'playform_upgrade_error', gmdate( 'H:i:s' ) . ' ' . $GLOBALS['pf_step'] . ': ' . mb_substr( str_replace( [ "\n", "\r" ], ' ', $e['message'] ), 0, 400 ) . ' ' . basename( $e['file'] ) . ':' . $e['line'], false );
+				}
+			}
+		);
+	}
+}
+
 function playform_run_upgrades(): void {
+	playform_upgrade_step( 'playform_launch' );
 	playform_launch();
+	playform_upgrade_step( 'playform_rename_categories' );
 	playform_rename_categories(); // før Install::activate, så der ikke oprettes en ny kategori ved siden af den gamle
+	playform_upgrade_step( 'playform_refresh_multishop' );
 	playform_refresh_multishop();
+	playform_upgrade_step( 'playform_update_legal_pages' );
 	playform_update_legal_pages();
+	playform_upgrade_step( 'playform_ensure_how_page' );
 	playform_ensure_how_page();
+	playform_upgrade_step( 'playform_ensure_method_page' );
 	playform_ensure_method_page();
+	playform_upgrade_step( 'playform_ensure_about_page' );
 	playform_ensure_about_page();
+	playform_upgrade_step( 'playform_remove_dropped_categories' );
 	playform_remove_dropped_categories();
+	playform_upgrade_step( 'playform_fix_default_site_name' );
 	playform_fix_default_site_name();
+	playform_upgrade_step( 'playform_author_profile' );
 	playform_author_profile();
+	playform_upgrade_step( 'playform_hide_imageless_products' );
 	playform_hide_imageless_products();
+	playform_upgrade_step( 'playform_fix_brand_case' );
 	playform_fix_brand_case();
 	// Importens tabeller og kategorier (kolonner, underkategorier, omsortering).
 	if ( class_exists( '\Playform\Feeds\Install' ) ) {
+		playform_upgrade_step( 'Install::activate' );
 		\Playform\Feeds\Install::activate();
 	}
+	playform_upgrade_step( 'playform_restructure_menu_categories' );
 	playform_restructure_menu_categories();
+	playform_upgrade_step( 'playform_seed_category_texts' );
 	playform_seed_category_texts();
+	playform_upgrade_step( 'playform_seed_articles' );
 	playform_seed_articles();
+	playform_upgrade_step( 'playform_fix_author_name' );
 	playform_fix_author_name();
+	playform_upgrade_step( 'playform_seed_best' );
 	playform_seed_best();
 	// Er sorteringsreglerne (Config.php) ændret, sorteres alle tilbud og underkategorier igen i baggrunden.
 	if ( class_exists( '\\Playform\\Feeds\\Importer' ) && method_exists( '\\Playform\\Feeds\\Importer', 'reclassify' ) ) {
@@ -272,10 +309,14 @@ function playform_run_upgrades(): void {
 	if ( function_exists( 'playform_best_check' ) && ! get_option( 'playform_best_checked' ) ) {
 		playform_best_check( false ); // første rapport med det samme
 	}
+	playform_upgrade_step( 'playform_legacy_article_images' );
 	playform_legacy_article_images();
+	playform_upgrade_step( 'playform_article_images' );
 	playform_article_images();
+	playform_upgrade_step( 'playform_guide_topics' );
 	playform_guide_topics();
 	if ( class_exists( '\Playform\Feeds\Sales' ) ) {
+		playform_upgrade_step( 'Sales::refresh_all' );
 		\Playform\Feeds\Sales::refresh_all( current_time( 'Y-m-d' ) ); // kontrollerede førpriser
 	}
 	foreach ( [ 'playform_front_popular', 'playform_front_deals', 'playform_front_new', 'playform_price_ranges', 'playform_front_cat_espressomaskine', 'playform_front_cat_gasgrill', 'playform_front_cat_roeremaskine', 'playform_front_cat_pizzaovn', 'playform_front_cat_airfryer' ] as $t ) {
@@ -294,6 +335,7 @@ function playform_run_upgrades(): void {
 		update_option( 'woocommerce_permalinks', $perma );
 	}
 	flush_rewrite_rules( false );
+	playform_upgrade_step( 'færdig' );
 }
 
 /**
