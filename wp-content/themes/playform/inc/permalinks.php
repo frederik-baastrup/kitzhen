@@ -122,6 +122,12 @@ add_action(
 			return;
 		}
 		$last = end( $segs );
+		$drop = playform_dropped_categories();
+		$last = 'tilbud' === $last && $n > 1 && isset( $drop[ $segs[ count( $segs ) - 2 ] ] ) ? $segs[ count( $segs ) - 2 ] : $last;
+		if ( isset( $drop[ $last ] ) ) { // fjernet underkategori: til hovedkategoriens første side
+			$page = 0;
+			$last = $drop[ $last ];
+		}
 		$last = $aliases[ $last ] ?? $last;
 		$t    = get_term_by( 'slug', sanitize_title( $last ), 'product_cat' );
 		if ( $t ) {
@@ -165,3 +171,24 @@ add_filter(
 	10,
 	3
 );
+
+/** Fjernede underkategorier: slug => hovedkategori (content/dropped-categories.php). */
+function playform_dropped_categories(): array {
+	static $d = null;
+	if ( null === $d ) {
+		$f = get_template_directory() . '/content/dropped-categories.php';
+		$d = is_file( $f ) ? (array) require $f : [];
+	}
+	return $d;
+}
+
+/** Sletter fjernede underkategorier. Produkterne bliver liggende i hovedkategorien. */
+function playform_remove_dropped_categories(): void {
+	foreach ( playform_dropped_categories() as $slug => $parent ) {
+		$t = get_term_by( 'slug', $slug, 'product_cat' );
+		$p = get_term_by( 'slug', $parent, 'product_cat' );
+		if ( $t instanceof WP_Term && $p instanceof WP_Term && (int) $t->parent === (int) $p->term_id ) {
+			wp_delete_term( $t->term_id, 'product_cat' );
+		}
+	}
+}
