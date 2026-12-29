@@ -107,3 +107,5 @@ Som Fitbase: hvid baggrund, sort tekst, BDO Grotesk, afrundede hjørner, tynde l
 **Købsguides (ejerens ønske 6. dec. 2026):** 3–7 modeller pr. guide, afhængigt af hvad der giver mening for emnet. Titlen gentager ikke søgeordet (`playform_guide_subtitle()`: "Bedste knivblok: Vores bud på de 5 bedste", ikke "… bedste knivblokke").
 
 **Køge Kafferisteri** lukkede sit Partner-ads-program 7. dec. 2026 og er fjernet fra `Config::shops()`; reclassify udelukker dets tilbud. Ingen købsguides var afhængige af det.
+
+**Menu og indeksering (ejerens valg 29. dec. 2026):** topmenuen er `playform_menu_top()` (Gryder & pander, Knive, Køkkenmaskiner, Kaffe, Ovne, Grill & pizza – 5-6 underkategorier og 3 guides hver, ingen prislinks). `playform_menu_spec()` har fortsat alle 8 hovedkategorier og styrer URL-reglerne. I Google: kategorier, guides, `/tilbud/` og kun produkter med 2+ butikker, valgt i en guide eller klikket på (fra 19. dec. 2026). `/<kategori>/tilbud/` er noindex. Side 2+ er indekserbar med egen canonical.

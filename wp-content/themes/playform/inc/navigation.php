@@ -315,8 +315,37 @@ function playform_is_tilbud_page(): bool {
 }
 
 /**
- * Topmenuen. Hvert punkt: label, slug, url og 'primary' = kategorierne i venstre kolonne. Hver af dem har
- * 'subs' (midterkolonnen), 'prices' (højre kolonne) og 'tilbud' (link til Tilbud på …).
+ * Topmenuen (ejerens valg 29. dec. 2026): seks punkter med 5-6 underkategorier og 2-3 købsguides hver, så den interne
+ * linkværdi samles på de sider, folk søger efter (før: 808 links i menuen på hver side). De øvrige underkategorier står
+ * som faner på hovedkategorien; Pizza & bagning og Servering ligger i sidefoden og mobilmenuen.
+ * playform_menu_spec() har fortsat alle 8 hovedkategorier – den styrer URL-regler, så den må ikke skæres ned.
+ */
+function playform_menu_top(): array {
+	return [
+		[ 'gryder-pander', 'Gryder & pander', [ 'stegepande', 'gryde', 'stoebejernsgryde', 'grydesaet', 'sauterpande', 'wokpande' ], [ 'bedste-grydesaet' => 'Bedste grydesæt', 'bedste-tykbundet-gryde' => 'Bedste tykbundede gryde', 'bedste-kedel-til-induktion' => 'Bedste kedel til induktion' ] ],
+		[ 'knive-redskaber', 'Knive', [ 'kokkekniv', 'japansk-kniv', 'santoku-kniv', 'knivsaet', 'broedkniv', 'knivsliber' ], [ 'bedste-knivsaet' => 'Bedste knivsæt', 'bedste-groentsagshakker' => 'Bedste grøntsagshakker', 'bedste-parmesan-rivejern' => 'Bedste parmesan rivejern' ] ],
+		[ 'koekkenmaskiner', 'Køkkenmaskiner', [ 'roeremaskine', 'foodprocessor', 'blender', 'stavblender', 'minihakker', 'slow-juicer' ], [ 'bedste-roeremaskine' => 'Bedste røremaskine', 'bedste-foodprocessor' => 'Bedste foodprocessor', 'bedste-blender' => 'Bedste blender' ] ],
+		[ 'kaffe-drikke', 'Kaffe', [ 'espressomaskine', 'kaffekvaern', 'stempelkande', 'mokkakande', 'elkedel' ], [ 'bedste-espressomaskine' => 'Bedste espressomaskine', 'bedste-fuldautomatisk-espressomaskine' => 'Bedste fuldautomatiske espressomaskine', 'bedste-kaffekvaern' => 'Bedste kaffekværn' ] ],
+		[ 'ovne-apparater', 'Ovne', [ 'airfryer', 'mikroovn', 'miniovn', 'broedrister', 'induktionskogeplade' ], [ 'bedste-airfryer' => 'Bedste airfryer', 'bedste-mikroovn' => 'Bedste mikroovn', 'bedste-miniovn-med-varmluft' => 'Bedste miniovn med varmluft' ] ],
+		[ 'grill', 'Grill & pizza', [ 'gasgrill', 'kulgrill', 'kamado-grill', 'roegeovn', 'pizzaovn', 'pizzasten' ], [ 'bedste-gasgrill' => 'Bedste gasgrill', 'bedste-kamado-grill' => 'Bedste kamado grill', 'bedste-pizzaovn' => 'Bedste pizzaovn' ], 'pizza-bagning' ],
+	];
+}
+
+/** Hovedkategorier, der ikke står i topmenuen (sidefod og mobilmenu). */
+function playform_menu_rest(): array {
+	$out = [];
+	foreach ( [ 'pizza-bagning', 'servering' ] as $slug ) {
+		$t = get_term_by( 'slug', $slug, 'product_cat' );
+		if ( $t instanceof WP_Term && $t->count > 0 ) {
+			$out[] = [ playform_cat_label( $t ), playform_category_url( $slug ), $slug ];
+		}
+	}
+	return $out;
+}
+
+/**
+ * Topmenuens data. Hvert punkt: label, slug, url, tilbud, 'all' = "Se alle"-links, 'primary' = underkategorier
+ * og 'guides' = [ navn, url ].
  *
  * @return array<int,array>
  */
@@ -326,47 +355,39 @@ function playform_menu(): array {
 		return $menu;
 	}
 	$menu = [];
-	foreach ( playform_menu_spec() as [ $slug, $cats ] ) {
+	foreach ( playform_menu_top() as $def ) {
+		[ $slug, $label, $cats, $guides ] = $def;
 		$term = get_term_by( 'slug', $slug, 'product_cat' );
 		if ( ! $term ) {
 			continue;
 		}
-		if ( $cats === null ) {
-			$cats = array_map( static fn( $s ) => $s[1]['sub'], playform_sub_links( $slug ) );
-			// Ingen underkategorier (fx Pizzaskærere): vis kategorien selv, så menupanelet ikke står tomt.
-			$cats = $cats ?: [ $slug ];
-		}
 		$primary = [];
-		foreach ( $cats as $c ) {
-			$cslug = is_array( $c ) ? $c[0] : $c;
-			$ct    = get_term_by( 'slug', $cslug, 'product_cat' );
-			if ( ! $ct || $ct->count < 1 ) {
-				continue;
+		foreach ( $cats as $cslug ) {
+			$ct = get_term_by( 'slug', $cslug, 'product_cat' );
+			if ( $ct && $ct->count > 0 ) {
+				$primary[] = [ 'label' => playform_cat_label( $ct ), 'slug' => $cslug, 'url' => playform_category_url( $cslug ), 'tilbud' => playform_tilbud_url( $ct ), 'img' => playform_category_image( $cslug, $slug ), 'subs' => [], 'prices' => [] ];
 			}
-			$subs = [];
-			foreach ( playform_sub_links( $cslug ) as [ $sl, $args ] ) {
-				$subs[] = [ $sl, playform_category_url( $args['sub'] ) ];
+		}
+		$all = [];
+		foreach ( array_filter( [ $slug, $def[4] ?? '' ] ) as $a ) {
+			$t = get_term_by( 'slug', $a, 'product_cat' );
+			if ( $t ) {
+				$all[] = [ 'Se alt i ' . mb_strtolower( playform_cat_label( $t ) ), playform_category_url( $a ) ];
 			}
-			$prices = [];
-			foreach ( playform_price_ranges( $ct ) as [ $pl, $key ] ) {
-				$prices[] = [ $pl, playform_category_url( $cslug, [ 'pris' => $key ] ) ];
-			}
-			$primary[] = [
-				'label'  => playform_cat_label( $ct ),
-				'slug'   => $cslug,
-				'url'    => playform_category_url( $cslug ),
-				'tilbud' => playform_tilbud_url( $ct ),
-				'img'    => playform_category_image( $cslug, $slug ),
-				'subs'   => $subs,
-				'prices' => $prices,
-			];
+		}
+		$links = [];
+		foreach ( $guides as $g => $name ) {
+			$links[] = [ $name, home_url( "/$g/" ) ];
 		}
 		$menu[] = [
-			'label'   => playform_cat_label( $term ),
+			'label'   => $label,
 			'slug'    => $slug,
 			'url'     => playform_category_url( $slug ),
 			'tilbud'  => playform_tilbud_url( $term ),
+			'img'     => playform_category_image( $slug ),
+			'all'     => $all,
 			'primary' => $primary,
+			'guides'  => $links,
 		];
 	}
 	return $menu;
