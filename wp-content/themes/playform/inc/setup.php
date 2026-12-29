@@ -267,8 +267,10 @@ function playform_run_upgrades(): void {
 	playform_ensure_method_page();
 	playform_upgrade_step( 'playform_ensure_about_page' );
 	playform_ensure_about_page();
-	playform_upgrade_step( 'playform_remove_dropped_categories' );
-	playform_remove_dropped_categories();
+	// Sletning af kategorier er tung (varerne tælles om): i cron, ikke i et besøg.
+	if ( ! wp_next_scheduled( 'playform_drop_categories' ) ) {
+		wp_schedule_single_event( time() + 10, 'playform_drop_categories' );
+	}
 	playform_upgrade_step( 'playform_fix_default_site_name' );
 	playform_fix_default_site_name();
 	playform_upgrade_step( 'playform_author_profile' );
@@ -1189,4 +1191,15 @@ add_action(
 		}
 	},
 	1
+);
+
+add_action(
+	'playform_drop_categories',
+	static function (): void {
+		@set_time_limit( 0 ); // phpcs:ignore
+		wp_defer_term_counting( true );
+		playform_remove_dropped_categories();
+		wp_defer_term_counting( false );
+		do_action( 'litespeed_purge_all' );
+	}
 );
