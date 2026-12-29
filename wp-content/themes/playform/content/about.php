@@ -8,23 +8,24 @@ return [
 	'excerpt' => 'Kitzhen er et opslagsværk over køkkenudstyr fra danske webshops med købsguides og priser. Læs, hvem der driver siden, og hvad du kan forvente af den.',
 	'labels'  => [ 'more' => 'Se profil og artikler', 'owner' => 'Ejer', 'editor' => 'Ansvarlig redaktør', 'shops' => 'Butikker, vi samarbejder med', 'shops_url' => '/vores-butikker/', 'contact' => 'Kontakt' ],
 	'html'    => <<<'HTML'
-<p class="lead">Skal gryden have tyk bund? Er den dyre kniv bedre end den til det halve? Kitzhen er til dig, der hellere vil købe køkkenudstyr én gang end tre.</p>
+<p class="lead">Kitzhen er et sted for alle, der holder af at lave mad. Vi samler køkkenudstyr fra flere danske webshops og hjælper dig med at finde det, der passer til dit køkken.</p>
 
-<h2>Hvad finder du på Kitzhen?</h2>
-<p>Siden er delt i to. Den ene del er et katalog med gryder, knive, køkkenmaskiner, grill og service fra <a href="/vores-butikker/">vores partnerbutikker</a>, hvor pris og lager følger butikkernes egne tal. Den anden del er <a href="/koebsguide/">købsguider</a>, der hjælper dig fra "jeg mangler en stegepande" til en kort liste med navngivne modeller.</p>
-<p>Selve handlen sker altid i butikken. Vi viser vejen, men pakker ikke noget ned.</p>
+<h2>Hvad er Kitzhen?</h2>
+<p>Forestil dig en køkkenbutik, hvor hylderne er fyldt af mange forskellige forhandlere. På Kitzhen kan du gå på opdagelse i gryder, pander, knive, køkkenmaskiner, kaffeudstyr, grill og service og se, hvad tingene koster hos <a href="/vores-butikker/">de webshops, vi samarbejder med</a>.</p>
+<p>Leder du efter noget bestemt, kan du sortere og filtrere dig frem. Vil du bare lade dig inspirere, er kategorierne et godt sted at begynde. Vi henter nye priser og lagertal hver dag.</p>
 
-<h2>Personen bag siden</h2>
+<h2>Købsguider til køkkenet</h2>
+<p>Godt udstyr gør madlavningen sjovere, men det kan være svært at gennemskue forskellen på to pander, der ligner hinanden. Derfor skriver vi <a href="/koebsguide/">købsguider</a>, der forklarer materialer, størrelser og funktioner i et sprog, alle kan følge, og viser vores bud på de bedste valg.</p>
+
+<h2>Historien og manden bag</h2>
 {WHO}
-<p>Kitzhen begyndte som en blog om køkkenudstyr. I 2026 byggede Frederik Jensen den om, så guiderne og butikkernes varer nu hænger sammen. Han er redaktør og driver siden gennem sin virksomhed Mondae.</p>
+<p>Kitzhen begyndte som en blog om køkkenudstyr. I 2026 blev siden bygget om, så guiderne og butikkernes varer nu hænger sammen. Frederik Jensen er redaktør og driver Kitzhen gennem sin virksomhed, Mondae.</p>
 
-<h2>Tre ting, vi gerne vil være ærlige om</h2>
-<p><strong>Vi har ikke stået med udstyret i hånden.</strong> Valgene i guiderne bygger på produktdata, pris og andres anmeldelser, når de findes. Metoden er beskrevet under <a href="/saadan-vaelger-vi-produkter/">Sådan vælger vi produkter</a>.</p>
-<p><strong>Vi får provision.</strong> Klikker du videre og handler, betaler butikken os en andel. Prisen for dig er den samme. Det kan du læse mere om i <a href="/saadan-tjener-vi-penge/">Sådan tjener vi penge</a>.</p>
-<p><strong>AI skriver med.</strong> Den laver udkast til guider og produkttekster ud fra butikkernes oplysninger. Frederik Jensen er ansvarlig for indholdet.</p>
+<h2>Når du vil købe</h2>
+<p>Du handler altid direkte hos butikken, som også sørger for betaling og levering. Det koster ikke noget at bruge Kitzhen. Butikken giver os en provision, når et køb starter her på siden. Du kan læse, <a href="/saadan-vaelger-vi-produkter/">hvordan produkterne bliver valgt til guiderne</a>, og <a href="/saadan-tjener-vi-penge/">hvordan siden tjener penge</a>.</p>
 
-<h2>Skriv til os</h2>
-<p>Vi vil gerne høre fra dig, hvis noget er forkert eller mangler. Adressen er {MAIL}. Spørgsmål til en pakke eller en reklamation skal sendes til den butik, du har købt hos.</p>
+<h2>Sig hej</h2>
+<p>Savner du en guide, eller har du fundet noget, vi skal rette? Send en mail til {MAIL}.</p>
 {FACTS}
 HTML,
 ];
